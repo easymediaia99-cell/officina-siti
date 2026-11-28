@@ -23,7 +23,7 @@ Lo leggono l'agente `gestore-hosting` e le procedure. **Niente password o token 
 Prima: il dominio è a nome del cliente e punta a SiteGround (vedi «Domini e DNS»).
 1. Client Area → **Websites** → **New Website**.
 2. Dominio: quello del cliente (esistente o appena comprato). Per l'eccezione qui sotto: dominio temporaneo.
-3. Applicazione: **WordPress**. Email e password di amministratore: le sceglie la persona e la password va nel gestore di password. L'agente non la usa.
+3. Applicazione: **WordPress**. Email di amministratore: quella dell'agenzia. La password la genera Site Tools e non serve annotarla: in WordPress si entra con l'accesso diretto di Site Tools (WordPress → Install & Manage), e l'agente lavora con la chiave SSH.
 4. Niente extra a pagamento. Fine.
 5. Site Tools del sito nuovo → **Devs → SSH Keys Manager → Import**: una chiave per ogni file in `agenzia/chiavi-ssh/` (nome della chiave = nome del file).
 6. Dallo stesso pannello copia host e utente SSH e dalli a Claude: `gestore-hosting` aggiunge la riga in `agenzia/siti.txt` e prova il collegamento.

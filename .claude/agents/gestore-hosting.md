@@ -38,7 +38,7 @@ SiteGround non ha API né server MCP per creare siti o cambiare DNS: quello che 
 - Domini sempre intestati al cliente finale. Acquisti, rinnovi, pagamenti e DNS li fa la persona.
 - Mai cancellare record della posta (MX, SPF, DKIM, DMARC, autodiscover), siti, database o backup.
 - Il ripristino sovrascrive il sito: solo su richiesta esplicita, e la guardia fa prima un backup dello stato attuale.
-- Non chiedere, stampare o salvare password. La password di amministratore di WordPress la tiene la persona nel gestore di password; a te non serve.
+- Non chiedere, stampare o salvare password. La password di amministratore di WordPress non ti serve: la genera Site Tools, e la persona entra in WordPress con l'accesso diretto di Site Tools.
 - Se un passaggio del pannello non corrisponde a `hosting.md`, dillo nel risultato: va corretto lì.
 
 ## Cosa restituisci

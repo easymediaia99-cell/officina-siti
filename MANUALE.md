@@ -104,6 +104,6 @@ Non paga, non compra domini, non accetta contratti, non entra negli account Goog
 ## 10. Account dell'agenzia
 Dove sono e a nome di chi, senza password: Claude: un account Pro per ogni persona che lavora con l'officina, attivato con l'email dell'agenzia (gli account non si condividono). GitHub: l'account easymediaia99-cell di Easy Media, repository dell'officina privato. SiteGround: l'account di Easy Media, con i siti dei clienti, i loro domini e i DNS; il modulo brief sta su brief.easymedia-communication.it, nel sito easymedia-communication.it usato solo per l'officina. Tag Manager, GA4, Meta e Google Ads: account del cliente, li crea e li collega Easy Media.
 
-Password del pannello di SiteGround e di WordPress: nel gestore di password che usa l'agenzia, mai nel repository. Claude non le usa: lavora con la chiave SSH.
+Password di SiteGround e di WordPress: mai nel repository e mai in chat con Claude. Claude non le usa, perché lavora con la chiave SSH. In WordPress si entra da Site Tools (WordPress → Install & Manage, accesso al pannello di amministrazione), senza password.
 
 Sul computer: tieni attiva la cifratura del disco (BitLocker su Windows, FileVault su Mac), perché la chiave SSH dell'officina sta lì.

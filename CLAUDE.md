@@ -49,7 +49,7 @@ Siti nuovi su SiteGround, domini, DNS, certificati, backup, stato dei siti, modu
 4. **Niente pagine senza foto vere** del cliente, salvo accordo scritto in `note.md`. Niente foto di repertorio generiche nella prima schermata. Unica deroga: le bozze di trattativa, dove ogni foto di repertorio o presa dal web va in «Da sistemare prima di pubblicare» di `note.md`.
 5. **Non inventare dati del cliente**: anni di attività, numeri, premi, recensioni, certificazioni. Se mancano, scrivi `[DA CHIEDERE]` e chiedili.
 6. **Plugin**: solo quelli dello Stack. Ogni plugin in più va approvato da Lara e scritto in `note.md`.
-7. **Segreti mai nei file**: password, chiavi private e token stanno nel gestore di password dell'agenzia o sul computer. Se ne trovi uno in un file del repository, fermati e dillo. Le chiavi SSH pubbliche in `agenzia/chiavi-ssh/` non sono segreti.
+7. **Segreti mai nei file**: password, chiavi private e token non vanno mai nei file del repository né in chat. Se ne trovi uno in un file del repository, fermati e dillo. Le chiavi SSH pubbliche in `agenzia/chiavi-ssh/` non sono segreti.
 8. **Domini e account a nome del cliente finale** (Google, Meta). Acquisti, pagamenti, DNS e operazioni nel pannello di SiteGround li fa sempre una persona, con i passaggi che le dai tu.
 9. **La SEO è dell'agenzia.** Installi Yoast con le impostazioni di base e curi solo la parte tecnica (un H1 per pagina, dati dell'attività, mappa del sito, niente `noindex` dopo la pubblicazione). Titoli, descrizioni e parole chiave non li scrivi tu.
 10. Testi in italiano corretto e naturale, senza frasi fatte («Benvenuti nel nostro sito», «soluzioni a 360 gradi», «la tua soddisfazione è la nostra priorità»).
