@@ -14,3 +14,4 @@
 #
 # Esempio (con # davanti non vale):
 # pizzeria-rossi|sito|ssh.esempio.siteground.biz|u123-abcdefgh|18765|~/www/pizzeriarossi.it/public_html
+_brief|brief|gnldm1132.siteground.biz|u424-cfwqysuzb8wh|18765|~/www/brief.easymedia-communication.it/public_html
