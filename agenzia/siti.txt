@@ -1,0 +1,16 @@
+# Registro dei siti dell'officina. Niente password né chiavi: solo dove stanno i siti.
+# Lo legge strumenti/sito.sh (e strumenti/brief.sh per il modulo brief). Lo aggiorna l'agente gestore-hosting.
+#
+# Una riga per sito:  cliente|ambiente|host|utente|porta|percorso
+#   cliente   nome della cartella in clienti/ (per il modulo brief: _brief)
+#   ambiente  sito        sito del cliente sul suo dominio
+#             provvisorio sito sul dominio temporaneo di SiteGround (cliente con un sito già online)
+#                         o bozza di trattativa su un sottodominio dell'agenzia (agenzia/trattative.md)
+#             brief       il modulo brief
+#   host      host SSH di Site Tools
+#   utente    utente SSH del sito
+#   porta     18765 su SiteGround
+#   percorso  cartella pubblica del sito, es. ~/www/pizzeriarossi.it/public_html
+#
+# Esempio (con # davanti non vale):
+# pizzeria-rossi|sito|ssh.esempio.siteground.biz|u123-abcdefgh|18765|~/www/pizzeriarossi.it/public_html

@@ -1,0 +1,12 @@
+/*
+Theme Name: Officina · esempio
+Template: officina-base
+Author: Sharp Metrics Agency
+Description: Tema figlio di esempio: da copiare in clienti/<cliente>/tema/ e rinominare. Qui sta solo l'aspetto del cliente (theme.json, caratteri, cliente.css); tutto il resto lo fa il tema padre officina-base.
+Version: 0.1.0
+Requires at least: 6.6
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: officina-esempio
+*/

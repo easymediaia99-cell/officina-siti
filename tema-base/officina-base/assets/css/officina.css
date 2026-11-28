@@ -1,0 +1,571 @@
+/*
+ * Officina base: i componenti che theme.json non copre.
+ * Colori, caratteri e misure arrivano dai preset di theme.json (--wp--preset--*, --wp--custom--*):
+ * il tema figlio cambia il suo theme.json e qui non serve toccare niente.
+ * Ritocchi di un solo cliente: assets/css/cliente.css del tema figlio.
+ */
+
+:root {
+	--officina-raggio: var(--wp--custom--raggio, 8px);
+	--officina-errore: #b3261e;
+}
+
+.screen-reader-text {
+	border: 0;
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute !important;
+	width: 1px;
+	word-wrap: normal !important;
+}
+
+:where(a, button, input, select, textarea, summary):focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+img {
+	height: auto;
+	max-width: 100%;
+}
+
+/* ---------- Intestazione ---------- */
+
+.officina-intestazione {
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+
+.officina-intestazione .wp-block-site-logo img {
+	max-height: 56px;
+	width: auto;
+}
+
+@media (max-width: 599px) {
+	.officina-intestazione .officina-intestazione__chiama {
+		display: none;
+	}
+}
+
+/* ---------- Contenuto ---------- */
+
+.officina-principale {
+	padding-block: var(--wp--preset--spacing--50);
+}
+
+/* Le sezioni a tutta larghezza si toccano: lo spazio lo danno i loro margini interni. */
+.officina-sezioni .wp-block-post-content > .alignfull {
+	margin-block: 0;
+}
+
+/* Nei modelli a sezioni la prima sezione tocca l'intestazione (senza, resta una striscia di 16 px dello sfondo). */
+main.officina-sezioni {
+	margin-block-start: 0;
+}
+
+/* Nelle sezioni larghe 1200 px l'introduzione (più stretta) parte allineata al titolo, non al centro. */
+.is-layout-constrained.sezione-servizi > .officina-introduzione {
+	margin-left: max(0px, calc((100% - 1200px) / 2)) !important;
+}
+
+.officina-introduzione {
+	color: var(--wp--preset--color--testo-tenue);
+	font-size: var(--wp--preset--font-size--medio);
+	max-width: 40em;
+}
+
+.is-style-sezione-scura .officina-introduzione,
+.is-style-sezione-primaria .officina-introduzione,
+.wp-block-cover .officina-introduzione {
+	color: inherit;
+}
+
+/* Schede (servizi, recensioni) */
+.officina-scheda {
+	background: var(--wp--preset--color--sfondo);
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: var(--officina-raggio);
+	color: var(--wp--preset--color--testo);
+	padding: var(--wp--preset--spacing--30);
+}
+
+.officina-scheda > :first-child {
+	margin-top: 0;
+}
+
+.officina-scheda .wp-block-heading {
+	font-size: var(--wp--preset--font-size--medio);
+}
+
+.officina-recensione {
+	margin: 0;
+}
+
+.officina-recensione cite {
+	color: var(--wp--preset--color--testo-tenue);
+	display: block;
+	font-size: var(--wp--preset--font-size--piccolo);
+	font-style: normal;
+	margin-top: var(--wp--preset--spacing--20);
+}
+
+/* Pulsanti a contorno: niente riempimento al passaggio, solo la sottolineatura */
+.wp-block-button.is-style-outline > .wp-block-button__link:hover {
+	text-decoration: underline;
+}
+
+/* ---------- Contatti, orari, mappa ---------- */
+
+.officina-contatti {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.officina-contatti li {
+	padding-block: 0.4rem;
+}
+
+.officina-contatti__etichetta {
+	color: var(--wp--preset--color--testo-tenue);
+	display: block;
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+
+.is-style-sezione-scura .officina-contatti__etichetta,
+.is-style-sezione-primaria .officina-contatti__etichetta {
+	color: inherit;
+	opacity: 0.85;
+}
+
+.officina-contatti a,
+.officina-contatto {
+	display: inline-block;
+	padding-block: 0.15rem;
+}
+
+.officina-orari {
+	border-collapse: collapse;
+	width: 100%;
+}
+
+.officina-orari th,
+.officina-orari td {
+	padding: 0.4rem 1rem 0.4rem 0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.officina-orari th {
+	font-weight: 600;
+}
+
+.officina-orari tr + tr {
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+
+.officina-orari .is-chiuso td {
+	color: var(--wp--preset--color--testo-tenue);
+}
+
+.officina-orari__nota {
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+
+.officina-mappa {
+	align-content: center;
+	aspect-ratio: 4 / 3;
+	background: var(--wp--preset--color--superficie);
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: var(--officina-raggio);
+	color: var(--wp--preset--color--testo);
+	display: grid;
+	overflow: hidden;
+	padding: var(--wp--preset--spacing--30);
+	text-align: center;
+}
+
+.officina-mappa__indirizzo {
+	font-weight: 600;
+}
+
+.officina-mappa__nota {
+	color: var(--wp--preset--color--testo-tenue);
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+
+.officina-mappa .wp-element-button {
+	border: 0;
+	cursor: pointer;
+	font-family: inherit;
+}
+
+.officina-mappa.is-caricata {
+	padding: 0;
+}
+
+.officina-mappa iframe {
+	border: 0;
+	height: 100%;
+	width: 100%;
+}
+
+/* ---------- Modulo (Contact Form 7) ---------- */
+
+.wpcf7 form p {
+	margin-block: 0 var(--wp--preset--spacing--20);
+}
+
+.wpcf7 label {
+	display: block;
+	font-weight: 600;
+}
+
+.wpcf7 input[type="text"],
+.wpcf7 input[type="email"],
+.wpcf7 input[type="tel"],
+.wpcf7 input[type="url"],
+.wpcf7 input[type="number"],
+.wpcf7 input[type="date"],
+.wpcf7 select,
+.wpcf7 textarea {
+	background: var(--wp--preset--color--sfondo);
+	border: 1px solid var(--wp--preset--color--testo-tenue);
+	border-radius: var(--officina-raggio);
+	box-sizing: border-box;
+	color: var(--wp--preset--color--testo);
+	display: block;
+	font: inherit;
+	font-weight: 400;
+	margin-top: 0.35rem;
+	padding: 0.75rem 0.9rem;
+	width: 100%;
+}
+
+.wpcf7 textarea {
+	min-height: 8rem;
+	resize: vertical;
+}
+
+.wpcf7 input:focus-visible,
+.wpcf7 textarea:focus-visible,
+.wpcf7 select:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primario);
+	outline-offset: 1px;
+}
+
+.wpcf7 .wpcf7-submit {
+	background: var(--wp--preset--color--primario);
+	border: 0;
+	border-radius: var(--wp--custom--raggio-pulsante, 8px);
+	color: var(--wp--preset--color--su-primario);
+	cursor: pointer;
+	font: inherit;
+	font-weight: 600;
+	padding: 0.85rem 1.5rem;
+}
+
+.wpcf7 .wpcf7-submit:hover {
+	background: var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--sfondo);
+}
+
+.officina-modulo__nota {
+	color: var(--wp--preset--color--testo-tenue);
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+
+.wpcf7 .officina-modulo__privacy label,
+.wpcf7 .wpcf7-acceptance label {
+	align-items: flex-start;
+	display: flex;
+	font-weight: 400;
+	gap: 0.5rem;
+}
+
+.wpcf7 .wpcf7-acceptance input {
+	flex: none;
+	height: 1.25rem;
+	margin-top: 0.15rem;
+	width: 1.25rem;
+}
+
+.wpcf7 .wpcf7-list-item {
+	margin: 0;
+}
+
+.wpcf7 .wpcf7-not-valid-tip {
+	color: var(--officina-errore);
+	font-size: var(--wp--preset--font-size--piccolo);
+	font-weight: 600;
+	margin-top: 0.25rem;
+}
+
+.is-style-sezione-scura .wpcf7 .wpcf7-not-valid-tip,
+.is-style-sezione-primaria .wpcf7 .wpcf7-not-valid-tip {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.wpcf7 form .wpcf7-response-output {
+	border-radius: var(--officina-raggio);
+	margin: var(--wp--preset--spacing--20) 0 0;
+	padding: 0.75rem 1rem;
+}
+
+.officina-hp {
+	height: 1px;
+	left: -10000px;
+	overflow: hidden;
+	position: absolute !important;
+	width: 1px;
+}
+
+.officina-avviso {
+	background: var(--wp--preset--color--superficie);
+	border-left: 4px solid var(--wp--preset--color--primario);
+	padding: 0.75rem 1rem;
+}
+
+/* ---------- Piè di pagina ---------- */
+
+.officina-piede {
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+
+.officina-piede .wp-block-heading {
+	font-size: var(--wp--preset--font-size--normale);
+	margin-bottom: 0.5rem;
+}
+
+.officina-piede .officina-orari th,
+.officina-piede .officina-orari td {
+	padding-block: 0.25rem;
+}
+
+.officina-piede .officina-orari tr + tr {
+	border-top-color: rgb(127 127 127 / 0.35);
+}
+
+.officina-piede .officina-orari .is-chiuso td,
+.officina-piede .officina-contatti__etichetta {
+	color: inherit;
+	opacity: 0.85;
+}
+
+.officina-link-legali a,
+.officina-link-cookie {
+	display: inline-block;
+	padding-block: 0.5rem;
+}
+
+.officina-link-cookie {
+	background: none;
+	border: 0;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	padding-inline: 0;
+	text-decoration: underline;
+}
+
+/* ---------- Barra dei contatti su telefono ---------- */
+
+.officina-barra-mobile {
+	display: none;
+}
+
+@media (max-width: 781px) {
+	.officina-barra-mobile {
+		background: var(--wp--preset--color--sfondo);
+		border-top: 1px solid var(--wp--preset--color--bordo);
+		bottom: 0;
+		box-shadow: 0 -4px 16px rgb(0 0 0 / 0.08);
+		box-sizing: border-box;
+		display: block;
+		left: 0;
+		padding: 0.5rem var(--wp--preset--spacing--20) calc(0.5rem + env(safe-area-inset-bottom, 0px));
+		position: fixed;
+		right: 0;
+		z-index: 50;
+	}
+
+	.officina-barra-mobile .wp-block-buttons {
+		flex-wrap: nowrap;
+		gap: 0.5rem;
+	}
+
+	.officina-barra-mobile .wp-block-button {
+		flex: 1 1 0;
+	}
+
+	.officina-barra-mobile .wp-block-button__link {
+		box-sizing: border-box;
+		text-align: center;
+		width: 100%;
+	}
+
+	body:has(.officina-barra-mobile a[href]) {
+		padding-bottom: var(--wp--custom--altezza-barra-mobile, 64px);
+	}
+}
+
+.officina-barra-mobile:not(:has(a[href])) {
+	display: none !important;
+}
+
+/* ---------- Banner dei cookie ---------- */
+
+.officina-cookie {
+	background: var(--wp--preset--color--sfondo);
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: var(--officina-raggio);
+	bottom: var(--wp--preset--spacing--20);
+	box-shadow: 0 8px 32px rgb(0 0 0 / 0.2);
+	box-sizing: border-box;
+	color: var(--wp--preset--color--testo);
+	display: none;
+	font-size: var(--wp--preset--font-size--piccolo);
+	left: var(--wp--preset--spacing--20);
+	line-height: 1.5;
+	max-height: calc(100vh - 2rem);
+	max-width: 30rem;
+	overflow: auto;
+	padding: var(--wp--preset--spacing--30);
+	position: fixed;
+	right: var(--wp--preset--spacing--20);
+	z-index: 100000;
+}
+
+html[data-consenso="da-chiedere"] .officina-cookie,
+.officina-cookie.is-aperto {
+	display: block;
+}
+
+@media (min-width: 600px) {
+	.officina-cookie {
+		left: auto;
+		right: var(--wp--preset--spacing--30);
+		bottom: var(--wp--preset--spacing--30);
+	}
+}
+
+.officina-cookie p {
+	margin: 0 0 0.75rem;
+}
+
+.officina-cookie a {
+	color: inherit;
+}
+
+.officina-cookie__titolo {
+	font-size: var(--wp--preset--font-size--normale);
+	font-weight: 700;
+	padding-right: 2.5rem;
+}
+
+.officina-cookie__scelte label {
+	align-items: flex-start;
+	border-top: 1px solid var(--wp--preset--color--bordo);
+	display: flex;
+	gap: 0.6rem;
+	padding: 0.6rem 0;
+}
+
+.officina-cookie__scelte input {
+	accent-color: var(--wp--preset--color--primario);
+	flex: none;
+	height: 1.25rem;
+	margin: 0.1rem 0 0;
+	width: 1.25rem;
+}
+
+.officina-cookie__pulsanti {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	margin-top: 0.75rem;
+}
+
+.officina-cookie__pulsanti button {
+	background: var(--wp--preset--color--primario);
+	border: 2px solid var(--wp--preset--color--primario);
+	border-radius: var(--wp--custom--raggio-pulsante, 8px);
+	color: var(--wp--preset--color--su-primario);
+	cursor: pointer;
+	flex: 1 1 auto;
+	font: inherit;
+	font-weight: 600;
+	min-height: 2.75rem;
+	padding: 0.55rem 1rem;
+}
+
+.officina-cookie__pulsanti [data-cookie="personalizza"] {
+	background: transparent;
+	color: var(--wp--preset--color--primario);
+}
+
+.officina-cookie__pulsanti button[hidden] {
+	display: none;
+}
+
+.officina-cookie__chiudi {
+	background: transparent;
+	border: 0;
+	color: var(--wp--preset--color--testo);
+	cursor: pointer;
+	font-size: 1.6rem;
+	height: 2.75rem;
+	line-height: 1;
+	position: absolute;
+	right: 0.35rem;
+	top: 0.35rem;
+	width: 2.75rem;
+}
+
+/* ---------- Anteprima e copertura ---------- */
+
+/* Striscia in cima alla pagina, solo per chi guarda dal link di anteprima. */
+.officina-avviso-anteprima {
+	background: var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--sfondo);
+	font-size: 0.8125rem;
+	margin: 0;
+	padding: 0.4rem var(--wp--preset--spacing--20);
+	text-align: center;
+}
+
+.officina-avviso-anteprima a {
+	color: inherit;
+}
+
+.wp-block-group.officina-copertura {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	min-height: 100vh;
+	min-height: 100dvh;
+	padding-block: var(--wp--preset--spacing--50);
+	text-align: center;
+}
+
+.officina-copertura .wp-block-site-logo {
+	display: flex;
+	justify-content: center;
+}
+
+/* ---------- Movimento ridotto ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	::before,
+	::after {
+		animation: none !important;
+		scroll-behavior: auto !important;
+		transition: none !important;
+	}
+}

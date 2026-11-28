@@ -1,0 +1,6 @@
+# Trattative con bozza
+
+Una riga per ogni bozza fatta con la procedura `bozza-trattativa`, che la aggiorna. Ogni bozza occupa un sito su SiteGround: `manutenzione` segnala quelle senza esito da più di 30 giorni. Il link di anteprima sta in `clienti/<cliente>/note.md`, non qui.
+
+| Aperta il | Cliente | La segue | Indirizzo della bozza | Esito | Data dell'esito |
+|---|---|---|---|---|---|

@@ -1,0 +1,10 @@
+/*
+ * Ritocchi solo per questo cliente. Prima si prova con theme.json; qui ciò che theme.json non fa.
+ * Usare i preset (var(--wp--preset--color--primario) …), mai colori scritti a mano.
+ */
+
+/* Titoli su più righe con le righe di lunghezza simile. */
+.sezione-prima-schermata h1,
+.sezione-intestazione-pagina h1 {
+	text-wrap: balance;
+}

@@ -1,0 +1,77 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bash strumenti/sito.sh elenco)",
+      "Bash(bash strumenti/sito.sh dns *)",
+      "Bash(bash strumenti/sito.sh * stato)",
+      "Bash(bash strumenti/sito.sh * esterno)",
+      "Bash(bash strumenti/sito.sh * backup)",
+      "Bash(bash strumenti/sito.sh * leggi *)",
+      "Bash(bash strumenti/sito.sh * bozza *)",
+      "Bash(bash strumenti/brief.sh elenco)",
+      "Bash(bash strumenti/brief.sh nuovo *)",
+      "Bash(bash strumenti/brief.sh scarica *)",
+      "Bash(bash strumenti/brief.sh squadra)",
+      "Bash(bash strumenti/brief.sh richieste)",
+      "Bash(bash strumenti/brief.sh scarica-richiesta *)",
+      "Bash(bash strumenti/scarica-immagini.sh *)",
+      "WebSearch",
+      "WebFetch",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Bash(git pull --ff-only*)",
+      "Bash(git pull --rebase*)",
+      "Bash(git push)",
+      "Bash(git fetch*)"
+    ],
+    "ask": [
+      "Bash(bash strumenti/sito.sh * online *)",
+      "Bash(strumenti/sito.sh *)",
+      "Bash(./strumenti/sito.sh *)",
+      "Bash(bash strumenti/brief.sh chiudi *)",
+      "Bash(bash strumenti/brief.sh cancella *)",
+      "Bash(bash strumenti/brief.sh installa*)",
+      "Bash(bash strumenti/brief.sh squadra nuovo)",
+      "Bash(ssh *)",
+      "Bash(scp *)",
+      "Bash(sftp *)",
+      "Bash(rsync *)",
+      "Bash(git push *)",
+      "Bash(git rebase *)",
+      "Bash(git checkout *)",
+      "Bash(git restore *)"
+    ],
+    "deny": [
+      "Bash(rm -rf *)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git reset --hard*)",
+      "Bash(git clean *)",
+      "Bash(wp db drop*)",
+      "Bash(wp db reset*)",
+      "Bash(wp site empty*)",
+      "Read(./**/.env)",
+      "Read(./**/*.pem)",
+      "Read(./**/*.key)",
+      "Read(~/.ssh/officina_ed25519)",
+      "Read(~/.ssh/id_*)"
+    ]
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume|clear",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash \"$CLAUDE_PROJECT_DIR/strumenti/inizio-sessione.sh\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agenzia": "Easy Media",
+  "url_modulo": "https://brief.easymedia-communication.it",
+  "logo": "logo.svg",
+  "colore": "#ED1C24",
+  "privacy_url": "https://easy-media.it/private-policy/",
+  "email_notifica": "lara@easy-media.it",
+  "email_mittente": "brief@easymedia-communication.it",
+  "contatto": {
+    "whatsapp": "",
+    "telefono": "",
+    "email": ""
+  },
+  "prodotto_agenzia": {
+    "attivo": false,
+    "nome": "",
+    "domanda": "",
+    "spiegazione": ""
+  },
+  "limiti": {
+    "mb_file": 15,
+    "file_max": 60
+  }
+}

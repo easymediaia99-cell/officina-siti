@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+	"version": 3,
+	"title": "Sezione scura",
+	"slug": "sezione-scura",
+	"blockTypes": [ "core/group", "core/columns", "core/column" ],
+	"styles": {
+		"color": {
+			"background": "var:preset|color|scuro",
+			"text": "var:preset|color|su-scuro"
+		},
+		"elements": {
+			"link": {
+				"color": { "text": "var:preset|color|su-scuro" },
+				":hover": { "color": { "text": "var:preset|color|su-scuro" } }
+			},
+			"button": {
+				"color": {
+					"background": "var:preset|color|su-scuro",
+					"text": "var:preset|color|scuro"
+				},
+				":hover": {
+					"color": {
+						"background": "var:preset|color|superficie",
+						"text": "var:preset|color|scuro"
+					}
+				}
+			}
+		}
+	}
+}

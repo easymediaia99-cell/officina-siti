@@ -1,0 +1,5 @@
+# Gli script e il registro dei siti restano con fine riga Unix anche su Windows: bash non legge le righe CRLF.
+*.sh text eol=lf
+agenzia/siti.txt text eol=lf
+*.php text eol=lf
+*.json text eol=lf

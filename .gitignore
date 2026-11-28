@@ -1,0 +1,23 @@
+# Foto e documenti dei clienti: restano sul server del brief e poi nel sito, non su GitHub.
+clienti/*/materiali/
+clienti/*/brief-ricevuto*/materiali/
+clienti/*/.brief-in-arrivo/
+clienti/*/.richiesta-in-arrivo/
+# Backup e archivi scaricati dai siti
+clienti/*/backup/
+*.sql
+*.sql.gz
+*.tar.gz
+*.zip
+# Dati veri del modulo brief: solo sul server
+brief/dati/*
+!brief/dati/.gitignore
+# Chiavi e segreti: mai qui
+*.pem
+*.key
+.env
+officina_ed25519
+# Impostazioni personali di Claude e file di sistema
+.claude/settings.local.json
+.DS_Store
+Thumbs.db

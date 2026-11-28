@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="same-origin">
+<title>Brief del sito</title>
+<link rel="stylesheet" href="stile.css">
+<script src="modulo.js" defer></script>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al modulo</a>
+
+<header class="testata">
+  <div class="testata__marchio" id="marchio"><span class="marchio__nome">Brief del sito</span></div>
+  <p class="testata__per" id="brief-per" hidden></p>
+  <p class="testata__stato" id="salvataggio" aria-live="polite"></p>
+</header>
+
+<div class="impaginato" id="impaginato">
+  <nav class="indice" aria-label="Passi del brief">
+    <ol class="indice__passi" id="indice-passi"></ol>
+    <div class="indice__aiuto" id="aiuto" hidden>
+      <p>Hai un dubbio?</p>
+      <p id="aiuto-contatti"></p>
+    </div>
+  </nav>
+
+  <main id="contenuto" class="foglio">
+    <div class="avanzamento" aria-hidden="true"><div class="avanzamento__barra" id="barra"></div></div>
+    <p class="passo-mobile" id="passo-mobile"></p>
+
+    <form id="brief" novalidate autocomplete="on">
+
+      <!-- 1 ─ Benvenuto -->
+      <section class="passo" data-passo="benvenuto" data-titolo="Chi compila">
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h1 class="passo__titolo" tabindex="-1">Raccontaci la tua attività</h1>
+        <p class="passo__intro">Da queste risposte nasce la prima versione del tuo sito. Ci vogliono circa quindici minuti e puoi fermarti quando vuoi: <span id="dove-salva">quello che scrivi resta salvato e riprendi dallo stesso link</span>.</p>
+        <div class="promemoria">
+          <p class="promemoria__titolo">Tieni a portata di mano</p>
+          <ul>
+            <li>il logo</li>
+            <li>qualche foto dell'attività</li>
+            <li>gli orari di apertura</li>
+            <li>i dati di fatturazione</li>
+          </ul>
+        </div>
+        <div class="campi">
+          <div class="campo">
+            <label for="f-chi-nome">Il tuo nome e cognome</label>
+            <input id="f-chi-nome" name="compilato_da.nome" type="text" autocomplete="name" data-obbligatorio>
+          </div>
+          <div class="campo">
+            <label for="f-chi-ruolo">Il tuo ruolo</label>
+            <select id="f-chi-ruolo" name="compilato_da.ruolo">
+              <option value="">Scegli</option>
+              <option value="titolare">Titolare</option>
+              <option value="socio">Socio o socia</option>
+              <option value="dipendente">Dipendente</option>
+              <option value="collaboratore">Collaboratore esterno</option>
+              <option value="altro">Altro</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="f-chi-email">Email</label>
+            <input id="f-chi-email" name="compilato_da.email" type="email" autocomplete="email" inputmode="email" data-uno-tra="compilato_da.email,compilato_da.telefono">
+          </div>
+          <div class="campo">
+            <label for="f-chi-tel">Telefono</label>
+            <input id="f-chi-tel" name="compilato_da.telefono" type="tel" autocomplete="tel" inputmode="tel">
+            <p class="aiuto">Ti chiamiamo solo se qualcosa non è chiaro. Serve almeno uno tra email e telefono.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 ─ L'attività -->
+      <section class="passo" data-passo="attivita" data-titolo="L'attività" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">L'attività</h2>
+        <p class="passo__intro">Le basi: chi sei, dove lavori, cosa fai meglio degli altri.</p>
+        <div class="campi">
+          <div class="campo">
+            <label for="f-att-nome">Nome dell'attività</label>
+            <input id="f-att-nome" name="attivita.nome" type="text" autocomplete="organization" data-obbligatorio>
+            <p class="aiuto">Come deve comparire sul sito, per esempio «Trattoria Il Ponte».</p>
+          </div>
+          <div class="campo">
+            <label for="f-att-settore">Settore</label>
+            <select id="f-att-settore" name="attivita.settore" data-obbligatorio>
+              <option value="">Scegli</option>
+              <option value="ristorazione">Ristorante, pizzeria, bar</option>
+              <option value="ospitalita">B&amp;B, hotel, case vacanza</option>
+              <option value="bellezza">Parrucchiere, estetica, benessere</option>
+              <option value="salute">Studio medico, dentista, fisioterapia</option>
+              <option value="professionisti">Studio professionale, consulenza</option>
+              <option value="casa">Artigiani e servizi per la casa</option>
+              <option value="auto">Auto e moto</option>
+              <option value="negozio">Negozio</option>
+              <option value="sport">Sport e palestre</option>
+              <option value="formazione">Scuole e formazione</option>
+              <option value="eventi">Eventi e fotografia</option>
+              <option value="altro">Altro</option>
+            </select>
+          </div>
+          <div class="campo" data-mostra-se="attivita.settore:altro">
+            <label for="f-att-settore-altro">Quale settore?</label>
+            <input id="f-att-settore-altro" name="attivita.settore_altro" type="text">
+          </div>
+          <div class="campo">
+            <label for="f-att-citta">Città o zona principale</label>
+            <input id="f-att-citta" name="attivita.citta" type="text" autocomplete="address-level2" data-obbligatorio>
+            <p class="aiuto">Dove ti cercano i clienti: «Lucca», «Versilia», «Milano, zona Navigli».</p>
+          </div>
+          <div class="campo">
+            <label for="f-att-descr">Cosa fai, con parole tue</label>
+            <textarea id="f-att-descr" name="attivita.descrizione" rows="4"></textarea>
+            <p class="aiuto">Come lo spiegheresti a un cliente nuovo al telefono. Anche due righe vanno bene.</p>
+          </div>
+          <div class="campo">
+            <label for="f-att-forza">Perché un cliente dovrebbe scegliere te?</label>
+            <textarea id="f-att-forza" name="attivita.punti_di_forza" rows="4"></textarea>
+            <p class="aiuto">Due o tre cose vere: l'esperienza, un materiale, la rapidità, un servizio che fanno in pochi.</p>
+          </div>
+          <fieldset class="gruppo">
+            <legend>I tuoi clienti</legend>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="privati"><span>Privati</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="famiglie"><span>Famiglie</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="aziende"><span>Aziende</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="professionisti"><span>Professionisti</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="turisti"><span>Turisti</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="giovani"><span>Giovani</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.clienti_tipo" value="over60"><span>Over 60</span></label>
+            </div>
+            <label class="sottocampo" for="f-att-clienti-altro">Altri, o più nel dettaglio</label>
+            <input id="f-att-clienti-altro" name="attivita.clienti_altro" type="text">
+          </fieldset>
+          <div class="campo campo--corto">
+            <label for="f-att-anno">Da che anno esiste l'attività?</label>
+            <input id="f-att-anno" name="attivita.anno_apertura" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}">
+            <p class="aiuto">Lo scriviamo sul sito solo se ce lo dici tu.</p>
+          </div>
+          <fieldset class="gruppo" data-massimo="2">
+            <legend>Come vuoi che parli il sito?</legend>
+            <p class="aiuto">Scegline al massimo due.</p>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="professionale"><span>Professionale</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="familiare"><span>Caldo e familiare</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="elegante"><span>Elegante</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="tecnico"><span>Tecnico e preciso</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="diretto"><span>Diretto e giovane</span></label>
+              <label class="spunta"><input type="checkbox" name="attivita.tono" value="rassicurante"><span>Rassicurante</span></label>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 3 ─ Servizi -->
+      <section class="passo" data-passo="servizi" data-titolo="Servizi" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Servizi e obiettivo</h2>
+        <p class="passo__intro">Cosa offri e cosa vuoi che faccia chi visita il sito.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>I tuoi servizi o prodotti</legend>
+            <p class="aiuto">Uno per riga. Segna quello che conta di più per te.</p>
+            <div class="ripeti" data-ripeti="servizi.elenco" data-minimo="1" data-massimo="12" data-nome-riga="Servizio"></div>
+            <template id="riga-servizi.elenco">
+              <div class="riga">
+                <p class="riga__titolo"></p>
+                <div class="campo">
+                  <label>Nome</label>
+                  <input type="text" data-campo="nome">
+                </div>
+                <div class="campo">
+                  <label>In due parole</label>
+                  <textarea rows="2" data-campo="descrizione"></textarea>
+                </div>
+                <div class="campo campo--corto">
+                  <label>Prezzo da mostrare</label>
+                  <input type="text" data-campo="prezzo">
+                  <p class="aiuto">Facoltativo: «da 25 €», «su preventivo».</p>
+                </div>
+                <label class="scelta scelta--piccola"><input type="checkbox" data-campo="principale"><span>È il più importante</span></label>
+                <button type="button" class="collegamento riga__togli">Togli</button>
+              </div>
+            </template>
+            <button type="button" class="pulsante pulsante--leggero" data-aggiungi="servizi.elenco">Aggiungi un servizio</button>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Cosa vuoi che faccia, per prima cosa, chi visita il sito?</legend>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="servizi.azione" value="chiamata"><span>Mi chiama</span></label>
+              <label class="scelta"><input type="radio" name="servizi.azione" value="whatsapp"><span>Mi scrive su WhatsApp</span></label>
+              <label class="scelta"><input type="radio" name="servizi.azione" value="modulo"><span>Compila il modulo di contatto</span></label>
+              <label class="scelta"><input type="radio" name="servizi.azione" value="prenotazione"><span>Prenota online</span></label>
+              <label class="scelta"><input type="radio" name="servizi.azione" value="visita"><span>Viene in sede o in negozio</span></label>
+            </div>
+          </fieldset>
+          <div class="campo" data-mostra-se="servizi.azione:prenotazione">
+            <label for="f-serv-pren">Link della prenotazione</label>
+            <input id="f-serv-pren" name="servizi.link_prenotazione" type="url" inputmode="url">
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 ─ Contatti -->
+      <section class="passo" data-passo="contatti" data-titolo="Contatti e orari" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Contatti, sede e orari</h2>
+        <p class="passo__intro">Questi dati finiscono sul sito e su Google: controllali bene.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>Ricevi i clienti in una sede?</legend>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="contatti.sede" value="sede"><span>Sì, in una sede o in negozio</span></label>
+              <label class="scelta"><input type="radio" name="contatti.sede" value="fuori"><span>No, vado io dai clienti</span></label>
+              <label class="scelta"><input type="radio" name="contatti.sede" value="entrambe"><span>Tutte e due le cose</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo" data-mostra-se="contatti.sede:sede|entrambe">
+            <legend>Indirizzo</legend>
+            <div class="campo">
+              <label class="sottocampo" for="f-ind-via">Via e numero civico</label>
+              <input id="f-ind-via" name="contatti.indirizzo.via" type="text" autocomplete="address-line1">
+            </div>
+            <div class="campi-fila">
+              <div class="campo campo--cap">
+                <label class="sottocampo" for="f-ind-cap">CAP</label>
+                <input id="f-ind-cap" name="contatti.indirizzo.cap" type="text" inputmode="numeric" maxlength="5" autocomplete="postal-code">
+              </div>
+              <div class="campo">
+                <label class="sottocampo" for="f-ind-citta">Città</label>
+                <input id="f-ind-citta" name="contatti.indirizzo.citta" type="text" autocomplete="address-level2">
+              </div>
+              <div class="campo campo--prov">
+                <label class="sottocampo" for="f-ind-prov">Provincia</label>
+                <input id="f-ind-prov" name="contatti.indirizzo.provincia" type="text" maxlength="2" autocomplete="address-level1">
+              </div>
+            </div>
+          </fieldset>
+          <div class="campo" data-mostra-se="contatti.sede:fuori|entrambe">
+            <label for="f-zone">Zone in cui lavori</label>
+            <input id="f-zone" name="contatti.zone_servite" type="text">
+            <p class="aiuto">Per esempio: «Lucca e provincia, fino a 30 km».</p>
+          </div>
+          <div class="campo">
+            <label for="f-tel">Telefono da mostrare sul sito</label>
+            <input id="f-tel" name="contatti.telefono" type="tel" inputmode="tel">
+          </div>
+          <fieldset class="gruppo">
+            <legend>WhatsApp</legend>
+            <div class="scelte scelte--fila">
+              <label class="scelta"><input type="radio" name="contatti.whatsapp_uso" value="stesso"><span>Stesso numero</span></label>
+              <label class="scelta"><input type="radio" name="contatti.whatsapp_uso" value="altro"><span>Un altro numero</span></label>
+              <label class="scelta"><input type="radio" name="contatti.whatsapp_uso" value="no"><span>Non lo uso</span></label>
+            </div>
+            <div class="campo" data-mostra-se="contatti.whatsapp_uso:altro">
+              <label class="sottocampo" for="f-wa">Numero WhatsApp</label>
+              <input id="f-wa" name="contatti.whatsapp" type="tel" inputmode="tel">
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="f-email-rich">Email per le richieste dal sito</label>
+            <input id="f-email-rich" name="contatti.email_richieste" type="email" inputmode="email">
+            <p class="aiuto">Qui arrivano i messaggi del modulo di contatto.</p>
+          </div>
+          <fieldset class="gruppo">
+            <legend>Orari di apertura</legend>
+            <label class="scelta scelta--piccola"><input type="checkbox" name="contatti.solo_appuntamento" value="si" data-singolo><span>Ricevo solo su appuntamento</span></label>
+            <div data-mostra-se="contatti.solo_appuntamento:!si">
+              <div class="orari" id="orari"></div>
+              <button type="button" class="collegamento" id="copia-orari">Copia il lunedì sugli altri giorni feriali</button>
+            </div>
+            <label class="sottocampo" for="f-orari-note">Note sugli orari</label>
+            <input id="f-orari-note" name="contatti.note_orari" type="text">
+            <p class="aiuto">Chiusure, orari estivi, festivi.</p>
+          </fieldset>
+          <div class="campo">
+            <label for="f-maps">Link alla tua scheda su Google Maps</label>
+            <input id="f-maps" name="contatti.link_google" type="url" inputmode="url">
+            <p class="aiuto">Apri Google Maps, cerca la tua attività, premi «Condividi» e incolla qui il link.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 ─ Online -->
+      <section class="passo" data-passo="online" data-titolo="Dove sei online" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Dove sei già online</h2>
+        <p class="passo__intro">Così sappiamo da cosa partire e cosa collegare.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>Hai già un sito?</legend>
+            <div class="scelte scelte--fila">
+              <label class="scelta"><input type="radio" name="online.sito_esiste" value="si"><span>Sì</span></label>
+              <label class="scelta"><input type="radio" name="online.sito_esiste" value="no"><span>No</span></label>
+            </div>
+            <div data-mostra-se="online.sito_esiste:si">
+              <label class="sottocampo" for="f-sito">Indirizzo del sito attuale</label>
+              <input id="f-sito" name="online.sito_attuale" type="url" inputmode="url">
+              <label class="sottocampo" for="f-sito-tenere">Cosa vuoi tenere del sito attuale?</label>
+              <textarea id="f-sito-tenere" name="online.da_tenere" rows="2"></textarea>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Il dominio</legend>
+            <p class="aiuto">È l'indirizzo del sito, per esempio trattoriailponte.it.</p>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="online.dominio.stato" value="ho"><span>Ho già un dominio</span></label>
+              <label class="scelta"><input type="radio" name="online.dominio.stato" value="non_ho"><span>Non ce l'ho ancora</span></label>
+              <label class="scelta"><input type="radio" name="online.dominio.stato" value="non_so"><span>Non lo so</span></label>
+            </div>
+            <div data-mostra-se="online.dominio.stato:ho">
+              <label class="sottocampo" for="f-dom">Quale?</label>
+              <input id="f-dom" name="online.dominio.nome" type="text" inputmode="url" autocapitalize="off">
+              <label class="sottocampo" for="f-dom-reg">Dove l'hai registrato?</label>
+              <input id="f-dom-reg" name="online.dominio.registrato_presso" type="text">
+              <p class="aiuto">Aruba, Register, SiteGround… Se non lo sai, lascia vuoto.</p>
+            </div>
+            <div data-mostra-se="online.dominio.stato:non_ho">
+              <label class="sottocampo" for="f-dom-pref">Che nome ti piacerebbe?</label>
+              <input id="f-dom-pref" name="online.dominio.preferenze" type="text" autocapitalize="off">
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Usi un'email con il tuo dominio?</legend>
+            <p class="aiuto">Come info@trattoriailponte.it.</p>
+            <div class="scelte scelte--fila">
+              <label class="scelta"><input type="radio" name="online.email_dominio" value="si"><span>Sì</span></label>
+              <label class="scelta"><input type="radio" name="online.email_dominio" value="no"><span>No</span></label>
+              <label class="scelta"><input type="radio" name="online.email_dominio" value="non_so"><span>Non so</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Profili social</legend>
+            <p class="aiuto">Basta il link o il nome del profilo.</p>
+            <div class="campi-coppie">
+              <label class="sottocampo" for="f-ig">Instagram</label><input id="f-ig" name="online.social.instagram" type="text" autocapitalize="off">
+              <label class="sottocampo" for="f-fb">Facebook</label><input id="f-fb" name="online.social.facebook" type="text" autocapitalize="off">
+              <label class="sottocampo" for="f-tt">TikTok</label><input id="f-tt" name="online.social.tiktok" type="text" autocapitalize="off">
+              <label class="sottocampo" for="f-li">LinkedIn</label><input id="f-li" name="online.social.linkedin" type="text" autocapitalize="off">
+              <label class="sottocampo" for="f-yt">YouTube</label><input id="f-yt" name="online.social.youtube" type="text" autocapitalize="off">
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Hai una scheda Google con recensioni?</legend>
+            <div class="scelte scelte--fila">
+              <label class="scelta"><input type="radio" name="online.scheda_google" value="si"><span>Sì</span></label>
+              <label class="scelta"><input type="radio" name="online.scheda_google" value="no"><span>No</span></label>
+              <label class="scelta"><input type="radio" name="online.scheda_google" value="non_so"><span>Non so</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo" id="blocco-prodotto" hidden>
+            <legend id="prodotto-domanda"></legend>
+            <p class="aiuto" id="prodotto-spiegazione"></p>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="online.prodotto_agenzia" value="si"><span>Sì, mi interessa</span></label>
+              <label class="scelta"><input type="radio" name="online.prodotto_agenzia" value="info"><span>Vorrei saperne di più</span></label>
+              <label class="scelta"><input type="radio" name="online.prodotto_agenzia" value="no"><span>No, grazie</span></label>
+            </div>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 6 ─ Stile -->
+      <section class="passo" data-passo="stile" data-titolo="Il tuo stile" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Il tuo stile</h2>
+        <p class="passo__intro">Non serve essere esperti: ci bastano qualche preferenza e il tuo logo.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>Il logo</legend>
+            <div class="carica" data-carica="logo">
+              <input id="f-logo" class="carica__input" type="file" accept="image/*,.svg,.pdf">
+              <label for="f-logo" class="pulsante pulsante--leggero">Carica il logo</label>
+              <p class="aiuto">Meglio in buona qualità: PNG con sfondo trasparente, SVG o PDF.</p>
+            </div>
+            <ul class="miniature" data-elenco="logo"></ul>
+            <label class="scelta scelta--piccola"><input type="checkbox" name="stile.logo_assente" value="si" data-singolo><span>Non ho un logo</span></label>
+            <p class="aiuto" data-mostra-se="stile.logo_assente:si">Nessun problema: useremo il nome dell'attività scritto con un carattere scelto per te.</p>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>I colori</legend>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="stile.colori_scelta" value="logo"><span>Prendeteli dal logo</span></label>
+              <label class="scelta"><input type="radio" name="stile.colori_scelta" value="precisi"><span>Ho dei colori precisi</span></label>
+              <label class="scelta"><input type="radio" name="stile.colori_scelta" value="nessuna"><span>Nessuna preferenza</span></label>
+            </div>
+            <div class="colori" data-mostra-se="stile.colori_scelta:precisi">
+              <label class="colore"><input type="color" name="stile.colore_1" value="#1e1c19" data-solo-se-toccato><span>Primo</span></label>
+              <label class="colore"><input type="color" name="stile.colore_2" value="#c9b79c" data-solo-se-toccato><span>Secondo</span></label>
+              <label class="colore"><input type="color" name="stile.colore_3" value="#f5f2ec" data-solo-se-toccato><span>Terzo</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo" data-massimo="2">
+            <legend>Che atmosfera ti somiglia?</legend>
+            <p class="aiuto">Scegline una o due. Sono solo punti di partenza: la grafica la disegniamo su di te.</p>
+            <div class="umori">
+              <label class="umore umore--essenziale">
+                <input type="checkbox" name="stile.atmosfera" value="essenziale">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Essenziale</b> Luminoso, ordinato, molto spazio.</span>
+              </label>
+              <label class="umore umore--artigianale">
+                <input type="checkbox" name="stile.atmosfera" value="artigianale">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Caldo e artigianale</b> Toni di terra, carta, dettagli fatti a mano.</span>
+              </label>
+              <label class="umore umore--elegante">
+                <input type="checkbox" name="stile.atmosfera" value="elegante">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Elegante</b> Caratteri raffinati, contrasti morbidi, pochi accenti.</span>
+              </label>
+              <label class="umore umore--deciso">
+                <input type="checkbox" name="stile.atmosfera" value="deciso">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Deciso</b> Titoli grandi, colori pieni, energia.</span>
+              </label>
+              <label class="umore umore--classico">
+                <input type="checkbox" name="stile.atmosfera" value="classico">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Classico e affidabile</b> Ordinato, chiaro, rassicurante.</span>
+              </label>
+              <label class="umore umore--naturale">
+                <input type="checkbox" name="stile.atmosfera" value="naturale">
+                <span class="umore__campione" aria-hidden="true"><span class="umore__nome-attivita" data-nome-attivita></span><span class="umore__colori"><i></i><i></i><i></i><i></i></span></span>
+                <span class="umore__testo"><b>Naturale</b> Verdi e toni morbidi, foto piene di luce.</span>
+              </label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Siti che ti piacciono</legend>
+            <p class="aiuto">Anche di altri settori. Fino a tre.</p>
+            <div class="ripeti" data-ripeti="stile.siti_piaciuti" data-minimo="1" data-massimo="3" data-nome-riga="Sito"></div>
+            <template id="riga-stile.siti_piaciuti">
+              <div class="riga riga--compatta">
+                <p class="riga__titolo"></p>
+                <div class="campo">
+                  <label>Indirizzo</label>
+                  <input type="url" inputmode="url" data-campo="url">
+                </div>
+                <div class="campo">
+                  <label>Cosa ti piace</label>
+                  <input type="text" data-campo="perche">
+                </div>
+                <button type="button" class="collegamento riga__togli">Togli</button>
+              </div>
+            </template>
+            <button type="button" class="pulsante pulsante--leggero" data-aggiungi="stile.siti_piaciuti">Aggiungi un sito</button>
+          </fieldset>
+          <div class="campo">
+            <label for="f-evitare">C'è qualcosa che non vuoi vedere?</label>
+            <textarea id="f-evitare" name="stile.da_evitare" rows="3"></textarea>
+            <p class="aiuto">Un colore, uno stile, quello che fanno tutti i tuoi concorrenti.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 ─ Foto e materiali -->
+      <section class="passo" data-passo="materiali" data-titolo="Foto e materiali" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Foto e materiali</h2>
+        <p class="passo__intro">Le foto vere fanno la differenza più di ogni altra cosa. Vanno bene anche quelle del telefono, se sono luminose e a fuoco.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>Le foto</legend>
+            <p class="aiuto">Meglio otto-quindici foto: il locale, le persone al lavoro, i lavori fatti o i prodotti. Le alleggeriamo noi prima dell'invio.</p>
+            <div class="carica carica--zona" data-carica="foto">
+              <input id="f-foto" class="carica__input" type="file" accept="image/*" multiple>
+              <label for="f-foto" class="pulsante pulsante--leggero">Scegli le foto</label>
+              <p class="carica__trascina">oppure trascinale qui</p>
+            </div>
+            <ul class="miniature" data-elenco="foto"></ul>
+            <label class="scelta scelta--piccola"><input type="checkbox" name="materiali.stock_ok" value="si" data-singolo><span>Se servono, potete usare immagini di repertorio di qualità nelle sezioni secondarie</span></label>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Altri materiali</legend>
+            <p class="aiuto">Listino, brochure, certificazioni, loghi dei marchi che tratti.</p>
+            <div class="carica" data-carica="documento">
+              <input id="f-doc" class="carica__input" type="file" accept=".pdf,.doc,.docx,.txt,image/*" multiple>
+              <label for="f-doc" class="pulsante pulsante--leggero">Carica i file</label>
+            </div>
+            <ul class="miniature miniature--file" data-elenco="documento"></ul>
+          </fieldset>
+          <div class="campo">
+            <label for="f-video">Video</label>
+            <input id="f-video" name="materiali.video" type="text" inputmode="url">
+            <p class="aiuto">Link a YouTube o Vimeo, se ne hai.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 ─ Pagine e testi -->
+      <section class="passo" data-passo="contenuti" data-titolo="Pagine e testi" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Pagine e testi</h2>
+        <p class="passo__intro">Come è fatto il sito e chi scrive i testi.</p>
+        <div class="campi">
+          <fieldset class="gruppo">
+            <legend>Cosa vorresti nel sito</legend>
+            <p class="aiuto">Presentazione, servizi e contatti ci sono sempre. Segna il resto che ti interessa: decidiamo noi se farne una sezione o una pagina.</p>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="contenuti.pagine" value="chi_siamo"><span>Chi siamo</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.pagine" value="galleria"><span>Galleria o lavori</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.pagine" value="servizio_principale"><span>Una pagina sul servizio principale</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.pagine" value="faq"><span>Domande frequenti</span></label>
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="f-pag-note">Vuoi aggiungere qualcos'altro?</label>
+            <input id="f-pag-note" name="contenuti.pagine_note" type="text">
+          </div>
+          <fieldset class="gruppo">
+            <legend>Chi scrive i testi?</legend>
+            <div class="scelte">
+              <label class="scelta"><input type="radio" name="contenuti.testi" value="voi"><span>Scriveteli voi, partendo dalle mie risposte</span></label>
+              <label class="scelta"><input type="radio" name="contenuti.testi" value="miei"><span>Ho già dei testi</span></label>
+              <label class="scelta"><input type="radio" name="contenuti.testi" value="misto"><span>Un po' e un po'</span></label>
+            </div>
+            <div data-mostra-se="contenuti.testi:miei|misto">
+              <label class="sottocampo" for="f-testi">Incolla qui i tuoi testi</label>
+              <textarea id="f-testi" name="contenuti.testi_incollati" rows="6"></textarea>
+              <p class="aiuto">Puoi anche caricarli come file nel passo «Foto e materiali».</p>
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="f-storia">La tua storia</label>
+            <textarea id="f-storia" name="contenuti.storia" rows="4"></textarea>
+            <p class="aiuto">Come è nata l'attività, chi c'è dietro. Poche righe sincere valgono più di una pagina.</p>
+          </div>
+          <fieldset class="gruppo">
+            <legend>Le persone da presentare</legend>
+            <p class="aiuto">Solo se vuoi presentarle. Ci servirà il loro consenso.</p>
+            <div class="ripeti" data-ripeti="contenuti.team" data-minimo="0" data-massimo="12" data-nome-riga="Persona"></div>
+            <template id="riga-contenuti.team">
+              <div class="riga riga--compatta">
+                <p class="riga__titolo"></p>
+                <div class="campo">
+                  <label>Nome</label>
+                  <input type="text" data-campo="nome">
+                </div>
+                <div class="campo">
+                  <label>Ruolo</label>
+                  <input type="text" data-campo="ruolo">
+                </div>
+                <button type="button" class="collegamento riga__togli">Togli</button>
+              </div>
+            </template>
+            <button type="button" class="pulsante pulsante--leggero" data-aggiungi="contenuti.team">Aggiungi una persona</button>
+          </fieldset>
+          <div class="campo">
+            <label for="f-faq">Le domande che ti fanno più spesso</label>
+            <textarea id="f-faq" name="contenuti.faq" rows="4"></textarea>
+            <p class="aiuto">Una per riga. Diventano la sezione delle domande frequenti.</p>
+          </div>
+          <div class="campo">
+            <label for="f-testim">Frasi di clienti da mostrare</label>
+            <textarea id="f-testim" name="contenuti.testimonianze" rows="3"></textarea>
+            <p class="aiuto">Solo frasi vere, con il nome o le iniziali di chi le ha scritte.</p>
+          </div>
+          <fieldset class="gruppo">
+            <legend>Lingue del sito</legend>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="contenuti.lingue" value="it" checked><span>Italiano</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.lingue" value="en"><span>Inglese</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.lingue" value="de"><span>Tedesco</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.lingue" value="fr"><span>Francese</span></label>
+              <label class="spunta"><input type="checkbox" name="contenuti.lingue" value="es"><span>Spagnolo</span></label>
+            </div>
+            <p class="aiuto">Le lingue oltre l'italiano si aggiungono con un servizio di traduzione automatica.</p>
+          </fieldset>
+        </div>
+      </section>
+
+      <!-- 9 ─ Dati legali -->
+      <section class="passo" data-passo="legale" data-titolo="Dati legali" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Dati per il piè di pagina e la privacy</h2>
+        <p class="passo__intro">Servono per legge: la partita IVA va sul sito, e le informative su privacy e cookie riportano i dati di chi ne è responsabile.</p>
+        <div class="campi">
+          <div class="campo">
+            <label for="f-rs">Ragione sociale</label>
+            <input id="f-rs" name="legale.ragione_sociale" type="text">
+            <p class="aiuto">Per esempio «Il Ponte S.n.c. di Rossi Mario &amp; C.», oppure nome e cognome se sei una ditta individuale.</p>
+          </div>
+          <div class="campo campo--medio">
+            <label for="f-piva">Partita IVA</label>
+            <input id="f-piva" name="legale.piva" type="text" inputmode="numeric" maxlength="13" autocomplete="off" data-controllo="piva">
+            <p class="aiuto aiuto--avviso" id="piva-avviso" hidden>Controlla la partita IVA: le cifre non tornano.</p>
+          </div>
+          <div class="campo campo--medio">
+            <label for="f-cf">Codice fiscale, se diverso dalla partita IVA</label>
+            <input id="f-cf" name="legale.codice_fiscale" type="text" maxlength="16" autocapitalize="characters" autocomplete="off">
+          </div>
+          <fieldset class="gruppo">
+            <legend>Sede legale</legend>
+            <label class="scelta scelta--piccola"><input type="checkbox" name="legale.sede_diversa" value="si" data-singolo><span>È diversa dall'indirizzo dei contatti</span></label>
+            <div data-mostra-se="legale.sede_diversa:si">
+              <label class="sottocampo" for="f-sede-legale">Indirizzo della sede legale</label>
+              <input id="f-sede-legale" name="legale.sede_legale" type="text">
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="f-pec">PEC</label>
+            <input id="f-pec" name="legale.pec" type="email" inputmode="email">
+          </div>
+          <div class="campo">
+            <label for="f-email-priv">Email per le richieste sulla privacy</label>
+            <input id="f-email-priv" name="legale.email_privacy" type="email" inputmode="email">
+            <p class="aiuto">Dove le persone possono scriverti per i loro dati. Spesso è la stessa email dell'attività.</p>
+          </div>
+          <div class="campo campo--medio">
+            <label for="f-rea">Numero REA</label>
+            <input id="f-rea" name="legale.rea" type="text">
+            <p class="aiuto">Se l'attività è iscritta al Registro delle imprese. Facoltativo.</p>
+          </div>
+          <fieldset class="gruppo">
+            <legend>Nel sito userai uno di questi servizi?</legend>
+            <p class="aiuto">Ci serve per scrivere bene la cookie policy.</p>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="newsletter"><span>Newsletter</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="prenotazioni"><span>Prenotazioni online</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="chat"><span>Chat o WhatsApp</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="mappa"><span>Mappa di Google</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="video"><span>Video da YouTube o Vimeo</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.servizi_esterni" value="nessuno"><span>Nessuno di questi</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="gruppo">
+            <legend>Fai o farai pubblicità online?</legend>
+            <div class="spunte">
+              <label class="spunta"><input type="checkbox" name="legale.pubblicita" value="google"><span>Google</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.pubblicita" value="meta"><span>Facebook e Instagram</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.pubblicita" value="no"><span>Non ancora</span></label>
+              <label class="spunta"><input type="checkbox" name="legale.pubblicita" value="non_so"><span>Non so</span></label>
+            </div>
+          </fieldset>
+          <details class="avanzate">
+            <summary>Hai già Tag Manager, Analytics o il pixel di Meta?</summary>
+            <p class="aiuto">Se non sai cosa sono, salta questa parte: ci pensiamo noi.</p>
+            <div class="campi-coppie">
+              <label class="sottocampo" for="f-gtm">Google Tag Manager</label><input id="f-gtm" name="legale.gtm_id" type="text" placeholder="GTM-XXXXXXX" autocapitalize="characters">
+              <label class="sottocampo" for="f-ga4">Google Analytics 4</label><input id="f-ga4" name="legale.ga4_id" type="text" placeholder="G-XXXXXXXXXX" autocapitalize="characters">
+              <label class="sottocampo" for="f-pixel">Pixel di Meta</label><input id="f-pixel" name="legale.meta_pixel_id" type="text" inputmode="numeric">
+            </div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 10 ─ Riepilogo -->
+      <section class="passo" data-passo="riepilogo" data-titolo="Controlla e invia" hidden>
+        <p class="passo__numero" aria-hidden="true"></p>
+        <h2 class="passo__titolo" tabindex="-1">Controlla e invia</h2>
+        <p class="passo__intro">Ecco le tue risposte. Puoi cambiare qualsiasi cosa prima di inviare.</p>
+        <div class="mancanze" id="mancanze" hidden>
+          <p class="mancanze__titolo">Mancano ancora</p>
+          <ul id="mancanze-elenco"></ul>
+          <p class="aiuto">Puoi inviare lo stesso: ti chiederemo noi quello che serve.</p>
+        </div>
+        <div class="sommario" id="sommario"></div>
+        <div class="campi">
+          <div class="campo">
+            <label for="f-note">Vuoi aggiungere qualcosa?</label>
+            <textarea id="f-note" name="note_finali" rows="3"></textarea>
+          </div>
+          <label class="scelta scelta--consenso"><input type="checkbox" name="consenso_privacy" value="si" data-singolo data-obbligatorio><span id="consenso-testo">Ho letto l'informativa privacy e acconsento al trattamento dei miei dati per la realizzazione del sito.</span></label>
+        </div>
+      </section>
+    </form>
+
+    <section class="esito" id="esito" hidden tabindex="-1">
+      <h2 class="esito__titolo" id="esito-titolo">Grazie, abbiamo ricevuto tutto.</h2>
+      <p id="esito-testo">Ti scriviamo noi per i prossimi passi. Se ti viene in mente altro, riapri questo link: puoi cambiare le risposte e inviarle di nuovo.</p>
+      <button type="button" class="pulsante pulsante--leggero" id="riapri">Torna alle risposte</button>
+    </section>
+
+    <section class="esito" id="blocco" hidden tabindex="-1">
+      <h2 class="esito__titolo">Il modulo si apre dal tuo link personale</h2>
+      <p id="blocco-testo">Usa il link che ti abbiamo mandato. Se non lo trovi più, scrivici e te lo rimandiamo.</p>
+    </section>
+  </main>
+</div>
+
+<footer class="comandi" id="comandi">
+  <div class="comandi__dentro">
+    <button type="button" class="pulsante pulsante--secondario" id="indietro">Indietro</button>
+    <p class="comandi__errore" id="errore-passo" aria-live="assertive"></p>
+    <button type="button" class="pulsante" id="avanti">Avanti</button>
+  </div>
+</footer>
+</body>
+</html>

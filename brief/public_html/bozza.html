@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="same-origin">
+<title>Richiesta di bozza</title>
+<link rel="stylesheet" href="stile.css">
+<script src="bozza.js" defer></script>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al modulo</a>
+
+<header class="testata">
+  <div class="testata__marchio" id="marchio"><span class="marchio__nome">Officina siti</span></div>
+  <p class="testata__per">Uso interno</p>
+</header>
+
+<div class="impaginato impaginato--semplice">
+  <main id="contenuto" class="foglio">
+
+    <section id="non-valido" hidden>
+      <h1 class="passo__titolo" tabindex="-1">Link non valido</h1>
+      <p class="passo__intro">Questo modulo si apre solo con il link del team. Chiedi il link aggiornato a chi gestisce l'officina.</p>
+    </section>
+
+    <form id="richiesta" novalidate autocomplete="on" hidden>
+      <h1 class="passo__titolo" tabindex="-1">Bozza per una trattativa</h1>
+      <p class="passo__intro">Bastano poche cose: il resto Claude lo cerca online. Se l'attività ha già un sito, scrivi l'indirizzo: da lì prende servizi, contatti, orari, testi, logo e foto.</p>
+
+      <div class="campi">
+        <div class="campo">
+          <label for="nome">Nome dell'attività *</label>
+          <input type="text" id="nome" name="nome" required maxlength="120" autocomplete="organization">
+        </div>
+        <div class="campo">
+          <label for="settore">Settore, cosa fa *</label>
+          <input type="text" id="settore" name="settore" required maxlength="160" placeholder="Es. pizzeria al taglio, studio dentistico">
+        </div>
+        <div class="campo campo--medio">
+          <label for="citta">Città o zona *</label>
+          <input type="text" id="citta" name="citta" required maxlength="120">
+        </div>
+        <div class="campo">
+          <label for="sito">Sito attuale</label>
+          <input type="url" id="sito" name="sito" maxlength="300" inputmode="url" placeholder="www.esempio.it">
+          <p class="aiuto">Se c'è, è la fonte principale della bozza.</p>
+        </div>
+        <div class="campo">
+          <label for="profili">Instagram, Facebook, scheda Google</label>
+          <textarea id="profili" name="profili" rows="2" maxlength="800" placeholder="Link o nomi dei profili, uno per riga"></textarea>
+        </div>
+        <div class="campo">
+          <label for="note">Cosa ha detto il cliente</label>
+          <textarea id="note" name="note" rows="5" maxlength="4000" placeholder="Cosa vuole mettere in evidenza, a chi si rivolge, servizi principali, cosa non gli piace del sito che ha"></textarea>
+        </div>
+        <div class="campo">
+          <label for="stile">Gusti, se li conosci</label>
+          <textarea id="stile" name="stile" rows="2" maxlength="800" placeholder="Colori, siti che gli piacciono, atmosfera"></textarea>
+        </div>
+        <div class="campo">
+          <label for="logo">Logo</label>
+          <input type="file" id="logo" name="logo" accept="image/*,.svg,.pdf">
+          <p class="aiuto">Facoltativo. Se non c'è, Claude usa quello del sito o dei profili.</p>
+        </div>
+        <div class="campo">
+          <label for="foto">Foto</label>
+          <input type="file" id="foto" name="foto" accept="image/*" multiple>
+          <p class="aiuto" id="aiuto-foto">Facoltative: del locale, dei lavori, delle persone. Le foto si alleggeriscono prima di partire.</p>
+        </div>
+        <div class="campo campo--medio">
+          <label for="chi">Chi la chiede *</label>
+          <input type="text" id="chi" name="chi" required maxlength="80" autocomplete="name" placeholder="Il tuo nome">
+        </div>
+      </div>
+
+      <p class="campo__errore" id="errore" role="alert" hidden></p>
+      <p class="invio">
+        <button type="submit" class="pulsante" id="invia">Invia la richiesta</button>
+        <span class="aiuto" id="stato" aria-live="polite"></span>
+      </p>
+    </form>
+
+    <section id="fatto" hidden>
+      <h1 class="passo__titolo" tabindex="-1">Richiesta inviata</h1>
+      <p class="passo__intro" id="fatto-testo"></p>
+      <p><button type="button" class="pulsante pulsante--secondario" id="altra">Chiedi un'altra bozza</button></p>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
