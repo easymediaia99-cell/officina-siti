@@ -12,7 +12,7 @@ Easy Media è un'agenzia web e marketing. Lavora in WordPress su SiteGround e co
 
 ## Come è organizzato
 - `clienti/<cliente>/` — un cliente per cartella: `CLAUDE.md` (contesto e stato), `brief.md`, `note.md` (la memoria: decisioni, preferenze, accessi senza password), `cantiere.md` (fasi di `crea-sito`), `tema/` (tema figlio), `controlli/`, `handoff/`. Le foto stanno in `materiali/` e `brief-ricevuto/materiali/`, che non vanno su GitHub. Un cliente nuovo si apre con `nuovo-cliente`.
-- `agenzia/` — listino, hosting, registro dei siti (`siti.txt`), registro degli stili, trattative con bozza (`trattative.md`), chiavi SSH pubbliche delle persone.
+- `agenzia/` — listino, hosting, registro dei siti (`siti.txt`), registro degli stili, trattative con bozza (`trattative.md`), segnalazioni (`segnalazioni.md`: quando la persona dice «annota nelle segnalazioni», una riga nella tabella), chiavi SSH pubbliche delle persone.
 - `tema-base/` — il tema padre `officina-base` (`tema-base/officina-base/`: moduli, eventi di tracciamento, dati dell'attività per Google, banner dei cookie, copertura «presto online», pagine legali, velocità) e il modello del tema figlio (`tema-base/figlio-modello/`). Leggere `tema-base/LEGGIMI.md`.
 - `tracciamento/` — il contenitore Google Tag Manager da importare e i nomi degli eventi.
 - `brief/` — il modulo brief online che compila il cliente finale (`brief/LEGGIMI.md`).

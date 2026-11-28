@@ -3,7 +3,7 @@
 Ambiente di lavoro AI per i siti vetrina WordPress dell'agenzia.
 
 - Per iniziare su un computer: `INSTALLAZIONE.md`
-- Per le persone: `MANUALE.md`
+- Per le persone: `MANUALE.md` (il lavoro di tutti i giorni) e `COME-FUNZIONA.md` (per il referente: dove stanno le cose, sicurezza, persone)
 - Regole per Claude: `CLAUDE.md`
 - Clienti: `clienti/` (modello in `clienti/_modello/`)
 - Decisioni dell'agenzia, hosting e registro dei siti: `agenzia/`

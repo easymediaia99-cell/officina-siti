@@ -22,7 +22,7 @@ Parla semplice: chi la usa può non aver mai aperto un terminale. Un passo alla 
 
 ## 4. Chiave SSH
 1. Se esiste `~/.ssh/officina_ed25519.pub`, usa quella e salta al punto 3.
-2. Altrimenti, dopo aver detto cosa fai: `mkdir -p ~/.ssh` e `ssh-keygen -t ed25519 -N "" -f ~/.ssh/officina_ed25519 -C "officina-<nome>-<computer>"` (nome della persona e nome del computer, minuscole, senza spazi). Senza frase segreta: la protegge l'accesso al computer, con il disco cifrato (`MANUALE.md` § 10).
+2. Altrimenti, dopo aver detto cosa fai: `mkdir -p ~/.ssh` e `ssh-keygen -t ed25519 -N "" -f ~/.ssh/officina_ed25519 -C "officina-<nome>-<computer>"` (nome della persona e nome del computer, minuscole, senza spazi). Senza frase segreta: la protegge l'accesso al computer, con il disco cifrato (`COME-FUNZIONA.md`, «Sicurezza»).
 3. Copia la chiave pubblica in `agenzia/chiavi-ssh/<nome>-<computer>.pub` (solo il file `.pub`, mai l'altro).
 4. Di' alla persona dove importarla, sito per sito, per ogni riga di `agenzia/siti.txt` su cui lavorerà: Site Tools del sito → Devs → SSH Keys Manager → Import, nome `<nome>-<computer>`, incolla il contenuto del file `.pub`. Mostrale il contenuto con `cat`.
 5. La chiave privata `~/.ssh/officina_ed25519` non si copia, non si manda, non si mette nel repository.
