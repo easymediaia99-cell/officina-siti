@@ -47,7 +47,8 @@ Il brief scaricato si legge in `clienti/<cliente>/brief.md`. Se vuoi leggerlo pr
 1. **La richiesta**: chi segue la trattativa compila il modulo interno «Richiesta di bozza», anche dal telefono. Bastano nome, settore, città e chi la chiede; se ci sono, il sito attuale, i profili, cosa ha detto il cliente e qualche foto. Arriva l'email «Richiesta di bozza: …». Senza modulo va bene lo stesso: scrivi le stesse cose a Claude.
    - Il link del modulo è uno per tutto il team: tienilo tra i preferiti del telefono. Se lo perdi, «dammi il link per le richieste di bozza» e Claude lo ristampa.
 2. In Claude: «bozza per Pizzeria Rossi». Claude scarica la richiesta e cerca il resto online. Se l'attività ha già un sito, prende da lì servizi, contatti, orari, testi, logo e foto. Non inventa niente, e usa foto di repertorio solo se mancano quelle vere.
-3. Tu crei il sito su `pizzeria-rossi.easy-media.it` con i passaggi che ti dà Claude (5 minuti).
+3. Tu crei il sito su `pizzeria-rossi.easy-media.it` con i passaggi che ti dà Claude (5 minuti). Alla fine scrivi «ho creato il sito» e incolli il riquadro **Credenziali SSH** del sito, così com'è: Claude ci trova dove collegarsi.
+   - Se il sito l'hai già creato prima, dillo subito: «bozza per Pizzeria Rossi, il sito è già creato», con il riquadro. Claude salta i passaggi del pannello.
 4. Claude ti dà il messaggio con il link di anteprima: lo manda chi segue la trattativa. La bozza resta coperta, la vede solo chi ha il link.
 5. **Se il cliente compra**, «trattativa chiusa con Pizzeria Rossi». Due strade, anche una dopo l'altra:
    - **come la bozza**: chiedi le modifiche a parole («modifiche di Pizzeria Rossi: …»), e Claude prepara il messaggio per farsi mandare quello che manca (dati legali, foto vere, conferma di contatti e orari);

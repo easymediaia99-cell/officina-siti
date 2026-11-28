@@ -20,6 +20,7 @@ SiteGround non ha API né server MCP per creare siti o cambiare DNS: quello che 
 
 **Sito per una bozza di trattativa** (procedura `bozza-trattativa`)
 1. Passaggi di «Bozze di trattativa» di `hosting.md`: sito nuovo sul sottodominio `<cliente>.easy-media.it`, WordPress, email di amministratore dell'agenzia, lara@easy-media.it (le richieste arrivate dal modulo della bozza le vede il team), chiavi da `agenzia/chiavi-ssh/`.
+   Se la richiesta dice che il sito c'è già, salta i passaggi del pannello: servono solo le credenziali SSH (nome host e nome utente), se non sono già nella richiesta.
 2. Riga in `agenzia/siti.txt` con ambiente `provvisorio` e prova come per un sito nuovo. In `note.md`, «Accessi»: l'indirizzo della bozza.
 
 **Togliere il sito di una bozza** (trattativa persa, solo se la richiesta lo dice): dai alla persona i passaggi per cancellare il sito dal pannello (`hosting.md`, «Bozze di trattativa»). Quando ti dice che ha finito, togli la riga da `siti.txt` e controlla con `bash strumenti/sito.sh <cliente> esterno` che l'indirizzo non risponda più. Tu non cancelli niente sul server.

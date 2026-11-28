@@ -26,7 +26,7 @@ Prima: il dominio è a nome del cliente e punta a SiteGround (vedi «Domini e DN
 3. Applicazione: **WordPress**. Email di amministratore: quella dell'agenzia. La password la genera Site Tools e non serve annotarla: in WordPress si entra con l'accesso diretto di Site Tools (WordPress → Install & Manage), e l'agente lavora con la chiave SSH.
 4. Niente extra a pagamento. Fine.
 5. Site Tools del sito nuovo → **Devs → SSH Keys Manager → Import**: una chiave per ogni file in `agenzia/chiavi-ssh/` (nome della chiave = nome del file).
-6. Dallo stesso pannello copia host e utente SSH e dalli a Claude: `gestore-hosting` aggiunge la riga in `agenzia/siti.txt` e prova il collegamento.
+6. Nello stesso pannello, nel menu ⋮ di una delle chiavi → **Credenziali SSH** (*SSH Credentials*): la persona copia il riquadro (nome host e nome utente) e lo incolla a Claude così com'è. `gestore-hosting` aggiunge la riga in `agenzia/siti.txt` e prova il collegamento.
 
 I nomi dei pulsanti possono cambiare: se non li trovi, cerca la voce più simile e dillo, così si corregge qui.
 
@@ -60,7 +60,7 @@ Non si usa: il sito nasce coperto sul suo dominio. SiteGround ha uno strumento d
 ## Bozze di trattativa
 Procedura `bozza-trattativa`. Una bozza è un sito come gli altri, coperto, su un sottodominio dell'agenzia: se il cliente compra, si porta sul suo dominio con l'eccezione qui sopra, senza rifare niente.
 1. Client Area → **Websites** → **New Website** → dominio: sottodominio `<cliente>.easy-media.it` (lo stesso nome della cartella del cliente). Se il pannello chiede di aggiungere il record DNS del sottodominio, la persona lo fa dove sono i DNS di `easy-media.it`.
-2. Applicazione **WordPress**; email di amministratore: quella dell'agenzia, lara@easy-media.it, così le richieste arrivate dal modulo della bozza le vede il team. Poi chiavi SSH e riga in `siti.txt` con ambiente `provvisorio`, come per ogni sito.
+2. Applicazione **WordPress**; email di amministratore: quella dell'agenzia, lara@easy-media.it, così le richieste arrivate dal modulo della bozza le vede il team. Poi, come per ogni sito, la persona importa le chiavi e incolla a Claude il riquadro delle credenziali SSH (passi 5-6 qui sopra); l'agente aggiunge la riga in `siti.txt` con ambiente `provvisorio`.
 3. Alla vendita: «Eccezione: cliente con un sito già online», passi 2-4, dal sottodominio al dominio del cliente.
 4. Trattativa persa: la persona cancella il sito (Client Area → Websites → menu ⋯ del sito → **Delete**), l'agente toglie la riga da `siti.txt`. Ogni bozza occupa spazio sul piano: quelle ferme si segnalano in `manutenzione`.
 - Da verificare al collaudo: sito nuovo su un sottodominio di `easy-media.it` (DNS e certificato); Change Primary Domain da quel sottodominio a un altro dominio; nome esatto della voce per cancellare un sito. Se New Website non accetta il sottodominio, ripiego: sito nuovo con il dominio temporaneo di SiteGround, poi Change Primary Domain alla vendita. Mai sottodomini creati dentro Site Tools di un altro sito: condividerebbero accessi e chiave SSH con quel sito.

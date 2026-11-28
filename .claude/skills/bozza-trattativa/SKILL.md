@@ -25,7 +25,7 @@ Se la persona chiede il link del modulo interno: `bash strumenti/brief.sh squadr
    - In `clienti/<cliente>/CLAUDE.md`: «Fase: trattativa», chi la segue, data.
    - In `cantiere.md`, sotto il titolo: «Origine: bozza di trattativa del <data>».
 2. Una riga in `agenzia/trattative.md`.
-3. Agente `gestore-hosting`, «sito per la bozza di <cliente>»: sottodominio `<cliente>.easy-media.it`, ambiente `provvisorio` in `siti.txt`. Mentre la persona lo crea nel pannello, vai avanti con il passo 3.
+3. Agente `gestore-hosting`, «sito per la bozza di <cliente>»: sottodominio `<cliente>.easy-media.it`, ambiente `provvisorio` in `siti.txt`. Mentre la persona lo crea nel pannello, vai avanti con il passo 3. Se la persona dice che il sito c'è già, o incolla già le credenziali SSH, niente passaggi del pannello: solo la riga in `siti.txt` e la prova.
 
 ### 3. Raccogliere quello che è online
 Il materiale principale della bozza è quello che l'attività ha già pubblicato. Più ne trovi, meno la bozza sembra generica.
