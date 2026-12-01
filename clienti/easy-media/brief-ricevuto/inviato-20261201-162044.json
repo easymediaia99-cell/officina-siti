@@ -1,0 +1,158 @@
+{
+    "versione": 1,
+    "meta": {
+        "cliente": "easy-media",
+        "nome": "Easy Media",
+        "compilato_il": "2026-12-01T15:20:44.093Z",
+        "modo": "server",
+        "inviato_il": "2026-12-01T16:20:44+01:00"
+    },
+    "compilato_da": {
+        "nome": "Esy Media",
+        "ruolo": "titolare",
+        "email": "francesco@easy-media.it",
+        "telefono": "3882577005"
+    },
+    "attivita": {
+        "nome": "Easy Media",
+        "settore": "altro",
+        "settore_altro": "Marketing, Comuncazione, Social MEdia",
+        "citta": "Orvieto",
+        "descrizione": "Ci occupiamo di incrementare il fatturato dei clienti e la loro visibilità tramite azioni di marketing online, social e digital marketing, Google Ads, Digiltal Ads  e reputazione online e Automazioni Online",
+        "punti_di_forza": "abbiamo 27 anni di esperienza e profili specializzati per ogni settore",
+        "clienti_tipo": [
+            "privati",
+            "famiglie",
+            "aziende",
+            "professionisti",
+            "turisti"
+        ],
+        "clienti_altro": "Fornitori,",
+        "anno_apertura": "1997",
+        "tono": [
+            "professionale",
+            "diretto"
+        ]
+    },
+    "servizi": {
+        "azione": "modulo",
+        "elenco": [
+            {
+                "nome": "Marketing Online",
+                "descrizione": "Tutto ciò che serve per la tua visibilità online"
+            },
+            {
+                "nome": "Google Ads",
+                "descrizione": "Realizziamo Campagne  e Annunci su search, display, competitors per essere sempe presenti in ogni ricerca, per eommerce e siti web"
+            },
+            {
+                "nome": "Social Media Ads e Manegement",
+                "descrizione": "Realizzaimo Campagne Avanzate per eommerce e aziende su Meta e gestione dei profili"
+            },
+            {
+                "nome": "Reputation",
+                "descrizione": "Aumentiamo la tua reputazione e la raccolta di recensioni elevando il tuo posizionamento su Google e su tutte le AI"
+            },
+            {
+                "nome": "Siti Web",
+                "descrizione": "Realizziamo Siti web e ecommerce per aiende e attività"
+            }
+        ]
+    },
+    "contatti": {
+        "sede": "sede",
+        "indirizzo": {
+            "via": "Via Angelo Costanzi 98, Orvieto Scalo",
+            "cap": "05018",
+            "citta": "Orvieto",
+            "provincia": "TR"
+        },
+        "telefono": "0763393024",
+        "email_richieste": "info@easy-media.it",
+        "orari": {
+            "lun": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "13:00",
+                "dalle2": "15:00",
+                "alle2": "18:00"
+            },
+            "mar": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "13:00",
+                "dalle2": "15:00",
+                "alle2": "18:00"
+            },
+            "mer": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "13:00",
+                "dalle2": "15:00",
+                "alle2": "18:00"
+            },
+            "gio": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "13:00",
+                "dalle2": "15:00",
+                "alle2": "18:00"
+            },
+            "ven": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "13:00",
+                "dalle2": "15:00",
+                "alle2": "18:00"
+            }
+        }
+    },
+    "online": {
+        "sito_esiste": "si",
+        "sito_attuale": "https://easy-media.it/",
+        "dominio": {
+            "stato": "non_so"
+        },
+        "email_dominio": "non_so",
+        "social": {
+            "instagram": "easymediasrl",
+            "facebook": "https://www.facebook.com/easymediadigital"
+        },
+        "scheda_google": "si"
+    },
+    "contenuti": {
+        "pagine": [
+            "chi_siamo",
+            "servizio_principale"
+        ],
+        "pagine_note": "servizi che facciamo",
+        "testi": "voi",
+        "lingue": [
+            "it"
+        ]
+    },
+    "legale": {
+        "ragione_sociale": "EasyMedia srl",
+        "piva": "01269920557",
+        "servizi_esterni": [
+            "mappa"
+        ],
+        "pubblicita": [
+            "google",
+            "meta"
+        ]
+    },
+    "consenso_privacy": true,
+    "materiali": {
+        "file": [
+            {
+                "id": "ff845698e96849be",
+                "nome": "Easy way.png",
+                "tipo": "logo",
+                "categoria": "",
+                "mime": "image/png",
+                "dimensione": 93682
+            }
+        ]
+    }
+}

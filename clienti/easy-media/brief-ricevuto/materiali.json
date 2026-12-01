@@ -1,0 +1,42 @@
+{
+    "ff845698e96849be": {
+        "id": "ff845698e96849be",
+        "nome": "Easy way.png",
+        "tipo": "logo",
+        "categoria": "",
+        "mime": "image/png",
+        "dimensione": 93682,
+        "file": "ff845698e96849be.png",
+        "caricato_il": "2026-12-01T16:17:27+01:00"
+    },
+    "c2fc94f63c50b9c2": {
+        "id": "c2fc94f63c50b9c2",
+        "nome": "BrochureEasymediaDEF.pdf",
+        "tipo": "documento",
+        "categoria": "",
+        "mime": "application/pdf",
+        "dimensione": 2873178,
+        "file": "c2fc94f63c50b9c2.pdf",
+        "caricato_il": "2026-12-01T16:21:27+01:00"
+    },
+    "b9a6f6dc26f8e57f": {
+        "id": "b9a6f6dc26f8e57f",
+        "nome": "custom-service.webp",
+        "tipo": "foto",
+        "categoria": "altro",
+        "mime": "image/webp",
+        "dimensione": 15998,
+        "file": "b9a6f6dc26f8e57f.webp",
+        "caricato_il": "2026-12-01T16:23:40+01:00"
+    },
+    "4e41fecf0624cf04": {
+        "id": "4e41fecf0624cf04",
+        "nome": "easymedia.webp",
+        "tipo": "foto",
+        "categoria": "altro",
+        "mime": "image/webp",
+        "dimensione": 89346,
+        "file": "4e41fecf0624cf04.webp",
+        "caricato_il": "2026-12-01T16:23:40+01:00"
+    }
+}
