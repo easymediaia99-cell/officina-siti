@@ -4,3 +4,4 @@ Una riga per ogni bozza fatta con la procedura `bozza-trattativa`, che la aggior
 
 | Aperta il | Cliente | La segue | Indirizzo della bozza | Esito | Data dell'esito |
 |---|---|---|---|---|---|
+| 2026-12-01 | falegnameria-bianchi | Lara Udini | falegnameria-bianchi.easymedia-communication.it | bozza mandata, in attesa | — |

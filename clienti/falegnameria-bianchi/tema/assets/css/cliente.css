@@ -1,0 +1,97 @@
+/*
+ * Falegnameria Bianchi — "il metro sul banco".
+ * Dettaglio distintivo: sotto i titoli di sezione una riga da metro da falegname (tacche).
+ * Solo preset del tema, niente colori scritti a mano.
+ */
+
+.sezione-prima-schermata h1,
+.sezione-intestazione-pagina h1 {
+	text-wrap: balance;
+}
+
+/* Prima schermata: testo a sinistra, in basso, come appoggiato sul banco. */
+.wp-block-cover.sezione-prima-schermata .wp-block-cover__inner-container {
+	box-sizing: border-box;
+	/* !important: il blocco Copertina con posizione «in basso a sinistra» forza width:auto e margin:0 */
+	width: 100% !important;
+	max-width: 1200px;
+	margin-inline: auto !important;
+	padding-inline: var(--wp--style--root--padding-left, 1.5rem) var(--wp--style--root--padding-right, 1.5rem);
+}
+.sezione-prima-schermata .wp-block-cover__inner-container > * {
+	margin-left: 0 !important;
+	margin-right: auto !important;
+}
+.sezione-prima-schermata h1 {
+	max-width: 14ch;
+	font-size: clamp(2.4rem, 6vw, 4.6rem);
+}
+.sezione-prima-schermata .officina-introduzione {
+	max-width: 40ch;
+}
+
+/* Il metro: tacche corte ogni 8px, una lunga ogni 40px. */
+main h2.wp-block-heading:not(.sezione-invito h2):not(.has-text-align-center) {
+	padding-bottom: 0.9rem;
+	background-image:
+		repeating-linear-gradient(90deg, var(--wp--preset--color--primario) 0 1px, transparent 1px 40px),
+		repeating-linear-gradient(90deg, var(--wp--preset--color--bordo) 0 1px, transparent 1px 8px),
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo));
+	background-size: 12rem 12px, 12rem 6px, 12rem 1px;
+	background-position: left bottom, left bottom, left bottom;
+	background-repeat: no-repeat;
+}
+.is-style-sezione-scura h2.wp-block-heading {
+	background-image:
+		repeating-linear-gradient(90deg, var(--wp--preset--color--su-scuro) 0 1px, transparent 1px 40px),
+		repeating-linear-gradient(90deg, var(--wp--preset--color--testo-tenue) 0 1px, transparent 1px 8px),
+		linear-gradient(var(--wp--preset--color--testo-tenue), var(--wp--preset--color--testo-tenue));
+}
+
+/* Schede dei lavori: niente riquadri, una foto e un filo sopra il titolo. */
+.sezione-servizi .officina-scheda {
+	background: none;
+	border: 0;
+	padding: 0;
+}
+.sezione-servizi .officina-scheda img {
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+	width: 100%;
+	border-radius: var(--wp--custom--raggio);
+}
+.sezione-servizi .officina-scheda h3 {
+	border-top: 1px solid var(--wp--preset--color--bordo);
+	padding-top: 0.75rem;
+	margin-top: 1rem;
+}
+
+/* Come nasce un mobile: passaggi numerati come quote di un disegno. */
+.fb-passaggi {
+	counter-reset: passo;
+}
+.fb-passaggi .fb-passo {
+	counter-increment: passo;
+	border-left: 1px solid var(--wp--preset--color--testo-tenue);
+	padding-left: 1.25rem;
+}
+.fb-passaggi .fb-passo h3::before {
+	content: counter(passo, decimal-leading-zero);
+	display: block;
+	font-family: var(--wp--preset--font-family--testo);
+	font-size: 0.85rem;
+	letter-spacing: 0.12em;
+	opacity: 0.75;
+	margin-bottom: 0.4rem;
+}
+
+.sezione-chi-siamo img {
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+	border-radius: var(--wp--custom--raggio);
+}
+
+/* Piè di pagina: una colonna con solo il titolo (es. «Orari» senza orari) non si mostra. */
+footer .wp-block-column:has(> h2:only-child) {
+	display: none;
+}

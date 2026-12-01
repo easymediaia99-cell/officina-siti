@@ -1,0 +1,11 @@
+{
+  "nome": "Falegnameria Bianchi",
+  "tipo": "HomeAndConstructionBusiness",
+  "descrizione": "Falegnameria a Orvieto: mobili su misura progettati e costruiti in laboratorio.",
+  "indirizzo": { "via": "", "cap": "", "citta": "Orvieto", "provincia": "TR", "paese": "IT" },
+  "zona_servita": "Orvieto e dintorni",
+  "telefono": "",
+  "whatsapp": "",
+  "email": "",
+  "gtm_id": ""
+}
