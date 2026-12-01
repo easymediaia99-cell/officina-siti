@@ -5,3 +5,4 @@ Una riga per ogni sito, scritta da `design-su-misura` quando si sceglie la direz
 | Data | Cliente | Settore | Caratteri (titoli / testo) | Palette | Struttura della home | Dettaglio distintivo |
 |---|---|---|---|---|---|---|
 | — | modello del tema figlio | — | Instrument Serif / Instrument Sans | carta #FBF8F3, ruggine #8A3B1F, testo #2A2420 | sezioni dei pattern in ordine (foto scura a tutta larghezza, schede dei servizi) | nessuno: è il punto di partenza, non si usa così com'è |
+| 2026-12-01 | pizzeria-rossi | pizzeria, Orvieto | Bodoni Moda / Archivo | travertino #F3EDE2, basalto #1D1A17, tufo #C49A5B, pomodoro #B0341F, cenere #6F6A63 | apertura tipografica scura senza foto, impasti e formati, ingredienti, asporto, chi siamo, orari, prenota | fasce alternate basalto/travertino come il Duomo, filo tufo sotto i titoli |
