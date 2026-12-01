@@ -1,0 +1,29 @@
+# Easy Media — contesto per Claude
+
+Attività: agenzia web e marketing (è il sito dell'agenzia stessa), Orvieto Scalo (TR)
+Sito: quello tipo di `agenzia/listino.md`; aggiunte concordate: nessuna
+Referente: Francesco, titolare (dal brief)
+Fase: sito interno dell'agenzia, aperto il 2026-12-01
+
+## Dominio
+- Dominio: [DA CHIEDERE] — nel repository compaiono `easy-media.it` (sottodomini delle bozze, email del team) e `easymedia-communication.it` (modulo brief); quale dei due ospita il sito va confermato — intestato a: [DA CHIEDERE] — registrato presso: [DA CHIEDERE], accesso di: [DA CHIEDERE]
+- Sito già online da tenere acceso fino alla pubblicazione: sì, https://easy-media.it/ (dal brief) → si lavora sul dominio temporaneo — `agenzia/hosting.md` parla di un «sito principale dell'agenzia» già su SiteGround: se è online e va tenuto acceso, vale l'eccezione del dominio temporaneo
+- Posta sul dominio: [DA CHIEDERE] — su `easy-media.it` c'è posta (indirizzi del team)
+
+## Stato
+- 2026-12-01: cliente aperto.
+- 2026-12-01: link del brief creato (in `note.md`), da compilare per l'agenzia.
+- 2026-12-01: brief arrivato e scaricato, `brief.md` scritto; foto di uffici e team prese dal sito attuale easy-media.it.
+- 2026-12-01: fase 1 fatta, stile «deciso — la stella che orienta» approvato. Sito su SiteGround non ancora creato.
+- Prossimo passo: una persona crea il sito su SiteGround sul dominio temporaneo e incolla credenziali SSH e dominio temporaneo con «continua il sito di Easy Media»; poi fase 2. Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
+
+## File
+- `brief.md` — chi è il cliente e cosa vuole. Si cambia solo con informazioni nuove del cliente.
+- `note.md` — memoria: decisioni, stile scelto, accessi (senza password), cose da non fare.
+- `cantiere.md` — fasi di `crea-sito`, spuntate man mano.
+- `attivita.json` — dati dell'attività caricati nel sito (nome, indirizzo, telefono, orari, ID Tag Manager).
+- `brief-ricevuto/` — le risposte del modulo brief, originali. Le foto qui e in `materiali/` non vanno su GitHub.
+- `design/` — anteprime delle direzioni di stile, se fatte.
+- `tema/` — il tema figlio del sito, sempre in git. `pagine/` — il contenuto delle pagine in blocchi.
+- `controlli/` — esiti di `controllo-qualita` e rapporti, uno per data.
+- `handoff/` — un file per sessione, il più recente in fondo all'elenco.

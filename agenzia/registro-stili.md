@@ -5,3 +5,4 @@ Una riga per ogni sito, scritta da `design-su-misura` quando si sceglie la direz
 | Data | Cliente | Settore | Caratteri (titoli / testo) | Palette | Struttura della home | Dettaglio distintivo |
 |---|---|---|---|---|---|---|
 | — | modello del tema figlio | — | Instrument Serif / Instrument Sans | carta #FBF8F3, ruggine #8A3B1F, testo #2A2420 | sezioni dei pattern in ordine (foto scura a tutta larghezza, schede dei servizi) | nessuno: è il punto di partenza, non si usa così com'è |
+| 2026-12-01 | easy-media | agenzia web e marketing | Archivo larga extra-bold / Public Sans | nero #141414, rosso #ED1C24, rosso scuro #C8102E, bianco #FFFFFF, grigio #F2F1EF | foto uffici a tutta larghezza → servizi in righe numerate su blocco nero → dal 1997 con volti del team → uffici, mappa, modulo | stella a quattro punte del logo come segno di elenco e separatore |
