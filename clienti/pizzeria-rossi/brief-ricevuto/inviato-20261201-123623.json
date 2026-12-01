@@ -1,0 +1,125 @@
+{
+    "versione": 1,
+    "meta": {
+        "cliente": "pizzeria-rossi",
+        "nome": "Pizzeria Rossi",
+        "compilato_il": "2026-12-01T11:36:23.025Z",
+        "modo": "server",
+        "inviato_il": "2026-12-01T12:36:23+01:00"
+    },
+    "compilato_da": {
+        "nome": "Mario Rossi",
+        "ruolo": "titolare",
+        "email": "lara@easy-media.it",
+        "telefono": "3405120071"
+    },
+    "attivita": {
+        "nome": "Pizzeria Rossi",
+        "settore": "ristorazione",
+        "citta": "Orvieto",
+        "descrizione": "Pizzeria con vari impasti, tradizionali e non.Vari formati di pizza tonda e alla pala",
+        "punti_di_forza": "perchè la pizza è fata con ingredienti genuini e a filiera zero",
+        "clienti_tipo": [
+            "privati",
+            "famiglie"
+        ],
+        "anno_apertura": "1981",
+        "tono": [
+            "elegante"
+        ]
+    },
+    "servizi": {
+        "azione": "prenotazione",
+        "elenco": [
+            {
+                "nome": "Asporto",
+                "descrizione": "offriamo il servizio di asporto nel raggio di 25km",
+                "prezzo": "5 euro"
+            }
+        ]
+    },
+    "contatti": {
+        "sede": "sede",
+        "indirizzo": {
+            "via": "Via Angelo Costanzi, 98",
+            "cap": "05018",
+            "citta": "Orvieto",
+            "provincia": "TR"
+        },
+        "whatsapp_uso": "stesso",
+        "orari": {
+            "lun": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "22:00"
+            },
+            "mar": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "22:00"
+            },
+            "mer": {
+                "stato": "chiuso"
+            },
+            "gio": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "22:00"
+            },
+            "ven": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "22:00"
+            },
+            "sab": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "23:00"
+            },
+            "dom": {
+                "stato": "aperto",
+                "dalle1": "09:00",
+                "alle1": "22:00"
+            }
+        }
+    },
+    "online": {
+        "sito_esiste": "no",
+        "dominio": {
+            "stato": "non_ho"
+        },
+        "email_dominio": "no"
+    },
+    "stile": {
+        "logo_assente": true,
+        "colori_scelta": "nessuna",
+        "atmosfera": [
+            "deciso",
+            "classico"
+        ]
+    },
+    "materiali": {
+        "stock_ok": true,
+        "file": []
+    },
+    "contenuti": {
+        "pagine": [
+            "chi_siamo",
+            "galleria"
+        ],
+        "testi": "voi",
+        "lingue": [
+            "it"
+        ]
+    },
+    "legale": {
+        "ragione_sociale": "Mario Rossi S.n.c",
+        "piva": "0123469102",
+        "servizi_esterni": [
+            "newsletter",
+            "prenotazioni",
+            "chat"
+        ]
+    },
+    "consenso_privacy": true
+}
