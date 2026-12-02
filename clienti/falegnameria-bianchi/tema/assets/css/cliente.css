@@ -161,7 +161,8 @@ em {
 .fb-manifesto p.fb-manifesto__testo {
 	max-width: 26ch;
 	margin-left: auto !important;
-	margin-right: 0 !important;
+	margin-right: auto !important;
+	text-align: center;
 	font-family: var(--wp--preset--font-family--titoli);
 	font-size: clamp(1.75rem, 3.4vw, 2.9rem);
 	font-weight: 500;
@@ -435,9 +436,6 @@ footer .wp-block-column:has(> h2:only-child) {
 	.fb-hero .fb-foto {
 		min-height: 0;
 		aspect-ratio: 4 / 3;
-	}
-	.fb-manifesto p.fb-manifesto__testo {
-		margin-left: 0 !important;
 	}
 	.fb-griglia,
 	.fb-sezione-titolo,
