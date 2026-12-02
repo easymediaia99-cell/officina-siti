@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direzione C — Plancia · Easy Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;600&family=IBM+Plex+Mono:wght@400&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--nebbia:#E9EAEC;--carta:#F6F6F7;--antracite:#121418;--acciaio:#5B6470;--filo:#C6C9CF;--stella:#ED1C24;--rosso:#C8102E}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--nebbia);color:var(--antracite);font:400 17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.mono{font:400 12px/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--acciaio)}
+.guscio{max-width:1280px;margin:0 auto;border-left:1px solid var(--filo);border-right:1px solid var(--filo);background:var(--carta);position:relative;min-height:100vh}
+.mirino{position:absolute;width:9px;height:9px;border:1px solid var(--antracite);background:var(--carta)}
+.m1{left:-5px;top:-5px}.m2{right:-5px;top:-5px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px clamp(18px,3vw,36px);border-bottom:1px solid var(--filo)}
+.logo{font:600 17px Sora;display:flex;gap:10px;align-items:center}
+.logo svg{width:18px;height:18px}
+nav{display:none;gap:28px}nav a{color:inherit;text-decoration:none;font-size:14px}
+@media(min-width:900px){nav{display:flex}}
+.hero{padding:clamp(40px,7vw,96px) clamp(18px,3vw,36px) 36px;display:grid;gap:24px}
+@media(min-width:960px){.hero{grid-template-columns:7fr 5fr;align-items:end}}
+h1{font:300 clamp(38px,6.6vw,96px)/1.02 Sora;letter-spacing:-.035em}
+h1 b{font-weight:600}
+.hero p{color:var(--acciaio);max-width:40ch;margin-bottom:22px}
+.btn{display:inline-flex;gap:14px;align-items:center;padding:14px 20px;background:var(--rosso);color:#fff;text-decoration:none;border-radius:6px;font-weight:500}
+.btn span{font:12px "IBM Plex Mono"}
+.dati{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--filo);border-bottom:1px solid var(--filo)}
+.dati div{padding:14px clamp(18px,3vw,36px);border-right:1px solid var(--filo)}.dati div:last-child{border:0}
+.dati strong{display:block;font:600 15px Sora;margin-top:4px}
+.blocco{margin:clamp(16px,3vw,36px);background:var(--antracite);color:#EDEEF0;border-radius:22px;padding:clamp(16px,2.4vw,28px);display:grid;gap:clamp(16px,2.4vw,28px)}
+@media(min-width:960px){.blocco{grid-template-columns:5fr 7fr}}
+.blocco .foto{border-radius:14px;overflow:hidden;min-height:320px;position:relative}
+.blocco .foto img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:saturate(.7) contrast(1.05)}
+.blocco h2{font:300 clamp(28px,3.6vw,46px)/1.08 Sora;letter-spacing:-.02em;margin:12px 0 24px}
+.blocco .mono{color:#9AA1AC}
+.moduli{display:grid;gap:10px}
+@media(min-width:640px){.moduli{grid-template-columns:1fr 1fr}}
+.mod{border:1px solid #2B3038;border-radius:12px;padding:18px;background:#181B21;transition:border-color .25s}
+.mod:hover{border-color:var(--stella)}
+.mod .testa{display:flex;justify-content:space-between;align-items:center}
+.mod .led{width:7px;height:7px;border-radius:50%;background:#3A404A}.mod:hover .led{background:var(--stella)}
+.mod h3{font:600 18px/1.25 Sora;margin:10px 0 6px}
+.mod p{font-size:14px;color:#A7ADB7}
+.nota{position:fixed;bottom:12px;right:12px;background:#000;color:#fff;font:12px monospace;padding:8px 12px;border-radius:8px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="guscio">
+  <span class="mirino m1"></span><span class="mirino m2"></span>
+  <header>
+    <div class="logo"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1 L12 8 L19 10 L12 12 L10 19 L8 12 L1 10 L8 8 Z" fill="#ED1C24"/></svg>Easy Media</div>
+    <nav><a href="#">Servizi</a><a href="#">Chi siamo</a><a href="#">Contatti</a></nav>
+  </header>
+  <section class="hero">
+    <h1>Il tuo marketing online, <b>sotto controllo</b>.</h1>
+    <div>
+      <p>Google Ads, social, reputazione e siti web, seguiti da profili specializzati per ogni settore. Misuriamo tutto, per far crescere il tuo fatturato.</p>
+      <a class="btn" href="#">Richiedi un incontro <span>→</span></a>
+    </div>
+  </section>
+  <div class="dati">
+    <div><span class="mono">Dal</span><strong>1997</strong></div>
+    <div><span class="mono">Sede</span><strong>Orvieto Scalo</strong></div>
+    <div><span class="mono">Orari</span><strong>Lun–ven</strong></div>
+  </div>
+  <section class="blocco">
+    <div class="foto"><img src="../materiali/foto-uffici-02.jpg" alt="La sala d'attesa con la stella del logo Easy Media sulla parete"></div>
+    <div>
+      <p class="mono">Servizi / 05</p>
+      <h2>Ogni leva ha il suo specialista.</h2>
+      <div class="moduli">
+        <div class="mod"><div class="testa"><span class="mono">01</span><i class="led"></i></div><h3>Marketing online</h3><p>Tutto ciò che serve per la tua visibilità online.</p></div>
+        <div class="mod"><div class="testa"><span class="mono">02</span><i class="led"></i></div><h3>Google Ads</h3><p>Ricerca, display e concorrenti, in ogni ricerca.</p></div>
+        <div class="mod"><div class="testa"><span class="mono">03</span><i class="led"></i></div><h3>Social Ads e gestione</h3><p>Facebook e Instagram, campagne e profili.</p></div>
+        <div class="mod"><div class="testa"><span class="mono">04</span><i class="led"></i></div><h3>Reputazione</h3><p>Recensioni e posizionamento su Google e sulle AI.</p></div>
+        <div class="mod"><div class="testa"><span class="mono">05</span><i class="led"></i></div><h3>Siti web</h3><p>Siti ed e-commerce per aziende e attività.</p></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div class="nota">Anteprima C — Plancia</div>
+</body>
+</html>

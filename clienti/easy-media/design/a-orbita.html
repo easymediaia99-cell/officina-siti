@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direzione A — Orbita · Easy Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400&family=Geist:wght@400;500&family=Geist+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{--notte:#0B0D12;--grafite:#161A22;--luna:#EDEBE6;--polvere:#8C929C;--stella:#ED1C24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--notte);color:var(--luna);font:400 17px/1.6 Geist,system-ui,sans-serif}
+.mono{font-family:"Geist Mono",monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--polvere)}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,5vw,64px)}
+.logo{font:400 15px Unbounded;letter-spacing:.02em}.logo b{color:var(--stella);font-weight:400}
+nav{display:none;gap:32px}nav a{color:var(--luna);text-decoration:none;font-size:14px;opacity:.8}
+@media(min-width:900px){nav{display:flex}}
+.hero{position:relative;min-height:88vh;padding:0 clamp(20px,5vw,64px) 48px;display:grid;align-content:end;overflow:hidden}
+.orbita{position:absolute;right:-30vw;top:-10vh;width:110vw;max-width:1100px;aspect-ratio:1;opacity:.9;pointer-events:none}
+@media(min-width:900px){.orbita{right:-8vw;width:62vw}}
+.orbita circle{fill:none;stroke:#2A303B;stroke-width:1}
+.orbita .giro{transform-origin:50% 50%;animation:gira 90s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.orbita .giro{animation:none}}
+h1{position:relative;font:300 clamp(40px,8.4vw,120px)/1.02 Unbounded;letter-spacing:-.03em;max-width:12ch}
+h1 em{font-style:normal;color:var(--stella)}
+.sotto{position:relative;display:grid;gap:24px;margin-top:40px;max-width:1100px}
+@media(min-width:900px){.sotto{grid-template-columns:1fr 1fr;align-items:end}}
+.sotto p{max-width:42ch;color:#C9CBD0}
+.btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;background:var(--luna);color:var(--notte);text-decoration:none;font-weight:500;justify-self:start}
+.btn::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--stella)}
+.foto{margin:0 clamp(20px,5vw,64px);border-radius:28px;overflow:hidden;aspect-ratio:16/8;position:relative}
+.foto img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05) brightness(.8)}
+.foto::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(11,13,18,.85))}
+.foto span{position:absolute;left:24px;bottom:20px;z-index:1}
+section.servizi{padding:clamp(64px,10vw,140px) clamp(20px,5vw,64px)}
+.servizi h2{font:300 clamp(28px,4vw,52px)/1.1 Unbounded;letter-spacing:-.02em;max-width:18ch;margin:16px 0 48px}
+.riga{display:grid;grid-template-columns:48px 1fr;gap:8px 16px;padding:26px 0;border-top:1px solid #262B35}
+.riga:last-child{border-bottom:1px solid #262B35}
+.riga h3{font:400 clamp(20px,2.4vw,30px)/1.2 Unbounded;letter-spacing:-.01em}
+.riga p{grid-column:2;color:var(--polvere);max-width:52ch}
+@media(min-width:900px){.riga{grid-template-columns:80px 1fr 1fr;align-items:baseline}.riga p{grid-column:3}}
+.riga:hover h3{color:var(--stella)}
+.nota{position:fixed;bottom:12px;right:12px;background:#000;color:#fff;font:12px "Geist Mono";padding:8px 12px;border-radius:8px;opacity:.85}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">Easy Media <b>✦</b></div>
+  <nav><a href="#">Servizi</a><a href="#">Chi siamo</a><a href="#">Contatti</a></nav>
+</header>
+
+<section class="hero">
+  <svg class="orbita" viewBox="0 0 600 600" aria-hidden="true">
+    <circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="220"/><circle cx="300" cy="300" r="150"/>
+    <g class="giro"><circle cx="300" cy="10" r="5" style="fill:#ED1C24;stroke:none"/></g>
+    <path d="M300 236 L312 288 L364 300 L312 312 L300 364 L288 312 L236 300 L288 288 Z" fill="none" stroke="#ED1C24" stroke-width="1.2"/>
+  </svg>
+  <p class="mono" style="position:relative;margin-bottom:28px">Marketing online · Orvieto Scalo · dal 1997</p>
+  <h1>Più visibilità. Più <em>clienti</em>.</h1>
+  <div class="sotto">
+    <p>Google Ads, social, reputazione online e siti web: profili specializzati per ogni settore, un unico gruppo che lavora sul tuo fatturato.</p>
+    <a class="btn" href="#">Parliamo del tuo progetto</a>
+  </div>
+</section>
+
+<div class="foto"><img src="../materiali/foto-uffici-04.jpg" alt="La sala grande degli uffici Easy Media, con le vetrate sul giardino"><span class="mono">Gli uffici · Via Angelo Costanzi 98</span></div>
+
+<section class="servizi">
+  <p class="mono">Servizi</p>
+  <h2>Cinque modi per farti trovare.</h2>
+  <div class="riga"><span class="mono">01</span><h3>Marketing online</h3><p>Tutto ciò che serve per la tua visibilità online.</p></div>
+  <div class="riga"><span class="mono">02</span><h3>Google Ads</h3><p>Campagne su ricerca, display e concorrenti, per essere presenti in ogni ricerca.</p></div>
+  <div class="riga"><span class="mono">03</span><h3>Social Ads e gestione</h3><p>Campagne su Facebook e Instagram e gestione dei profili.</p></div>
+  <div class="riga"><span class="mono">04</span><h3>Reputazione</h3><p>Più recensioni e un posizionamento migliore su Google e sulle AI.</p></div>
+  <div class="riga"><span class="mono">05</span><h3>Siti web</h3><p>Siti ed e-commerce per aziende e attività.</p></div>
+</section>
+<div class="nota">Anteprima A — Orbita</div>
+</body>
+</html>

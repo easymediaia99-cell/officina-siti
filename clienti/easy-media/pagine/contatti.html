@@ -1,0 +1,71 @@
+<!-- wp:group {"align":"full","className":"sezione-intestazione-pagina is-style-sezione-tenue","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull sezione-intestazione-pagina is-style-sezione-tenue" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 1} -->
+<h1 class="wp-block-heading">Contatti</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"officina-introduzione"} -->
+<p class="officina-introduzione">Scrivici con il modulo o chiamaci: siamo in ufficio dal lunedì al venerdì.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align": "full", "className": "sezione-contatti", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}, "layout": {"type": "constrained", "contentSize": "1200px"}, "anchor": "modulo"} -->
+<div id="modulo" class="wp-block-group alignfull sezione-contatti" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Come trovarci</h2>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[officina_contatti]
+<!-- /wp:shortcode -->
+
+<!-- wp:heading {"level": 3, "fontSize": "medio", "className": "has-medio-font-size"} -->
+<h3 class="wp-block-heading has-medio-font-size">Orari</h3>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[officina_orari]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading -->
+<h2 class="wp-block-heading">Scrivici</h2>
+<!-- /wp:heading -->
+
+<!-- wp:shortcode -->
+[officina_modulo]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align": "full", "className": "sezione-mappa is-style-sezione-tenue", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}, "layout": {"type": "constrained", "contentSize": "1200px"}} -->
+<div class="wp-block-group alignfull sezione-mappa is-style-sezione-tenue" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading -->
+<h2 class="wp-block-heading">Dove siamo</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns"><!-- wp:column -->
+<div class="wp-block-column"><!-- wp:shortcode -->
+[officina_mappa]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column -->
+
+<!-- wp:column -->
+<div class="wp-block-column"><!-- wp:heading {"level": 3, "fontSize": "medio", "className": "has-medio-font-size"} -->
+<h3 class="wp-block-heading has-medio-font-size">Indirizzo</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"officina/attivita","args":{"key":"indirizzo"}}}}} -->
+<p></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline","metadata":{"bindings":{"url":{"source":"officina/attivita","args":{"key":"link_mappa"}}}}} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" target="_blank" rel="noreferrer noopener">Indicazioni stradali</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direzione D — Vetrina · Easy Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bianco:#FFFFFF;--nebbia:#F5F5F7;--grafite:#1D1D1F;--cenere:#6E6E73;--rosso:#C8102E;--stella:#ED1C24}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bianco);color:var(--grafite);font:400 17px/1.47 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.barra{position:sticky;top:0;z-index:5;height:48px;display:flex;align-items:center;justify-content:center;gap:clamp(16px,4vw,40px);background:rgba(255,255,255,.8);backdrop-filter:saturate(1.8) blur(18px);-webkit-backdrop-filter:saturate(1.8) blur(18px);border-bottom:1px solid rgba(0,0,0,.08);font-size:12px}
+.barra a{color:var(--grafite);text-decoration:none;opacity:.85}
+.barra .marchio{font-weight:500;opacity:1;display:flex;gap:6px;align-items:center}
+.barra .marchio svg{width:12px;height:12px}
+.n{display:none}@media(min-width:700px){.n{display:inline}}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+.apertura{text-align:center;padding:clamp(48px,8vw,88px) 20px 0}
+.apertura h1{font-size:clamp(40px,7vw,80px);line-height:1.05}
+.apertura .sotto{font-size:clamp(19px,2.2vw,28px);line-height:1.2;color:var(--grafite);margin:12px auto 0;max-width:28ch;letter-spacing:-.01em}
+.azioni{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.pill{display:inline-block;padding:11px 22px;border-radius:980px;background:var(--rosso);color:#fff;text-decoration:none;font-size:17px}
+.pill.vuota{background:transparent;color:var(--rosso);box-shadow:inset 0 0 0 1px var(--rosso)}
+.foto-grande{margin:clamp(32px,5vw,56px) auto 0;max-width:1440px;padding:0 0}
+.foto-grande img{width:100%;display:block;aspect-ratio:16/8;object-fit:cover}
+@media(max-width:700px){.foto-grande img{aspect-ratio:4/5}}
+.riquadri{display:grid;gap:12px;padding:12px;max-width:1440px;margin:0 auto}
+@media(min-width:800px){.riquadri{grid-template-columns:1fr 1fr}}
+.riq{background:var(--nebbia);border-radius:22px;text-align:center;padding:clamp(40px,5vw,56px) 24px;min-height:clamp(340px,40vw,520px);display:flex;flex-direction:column;align-items:center;overflow:hidden}
+.riq h2{font-size:clamp(30px,3.6vw,48px);line-height:1.08}
+.riq p{font-size:clamp(17px,1.6vw,21px);margin-top:8px;max-width:30ch;color:var(--grafite)}
+.riq .link{margin-top:16px;color:var(--rosso);text-decoration:none}
+.riq .link::after{content:" ›"}
+.riq.scuro{background:#000;color:#F5F5F7}.riq.scuro p{color:#F5F5F7}.riq.scuro .link{color:#FF5A5F}
+.riq.largo{grid-column:1/-1}
+.volti{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:auto;padding-top:32px;max-width:640px}
+.volti span{width:64px;height:64px;border-radius:50%;background:#2a2a2d center/cover}
+.anno{font:600 clamp(64px,10vw,140px)/1 "Inter Tight";letter-spacing:-.04em;background:linear-gradient(180deg,#fff,#8a8a8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nota{position:fixed;bottom:12px;right:12px;background:#000;color:#fff;font:12px monospace;padding:8px 12px;border-radius:8px;opacity:.85;z-index:9}
+</style>
+</head>
+<body>
+<nav class="barra">
+  <a class="marchio" href="#"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0C10.7 6.3 13.7 9.3 20 10C13.7 10.7 10.7 13.7 10 20C9.3 13.7 6.3 10.7 0 10C6.3 9.3 9.3 6.3 10 0Z" fill="#ED1C24"/></svg>Easy Media</a>
+  <a href="#">Servizi</a><a href="#">Chi siamo</a><a href="#">Contatti</a><a class="n" href="#">0763 393024</a>
+</nav>
+
+<section class="apertura">
+  <h1>Più clienti da Google, dai social e dalle recensioni.</h1>
+  <p class="sotto">Marketing online a Orvieto Scalo, dal 1997.</p>
+  <div class="azioni"><a class="pill" href="#">Chiedi un preventivo</a><a class="pill vuota" href="#">Chiama</a></div>
+</section>
+<figure class="foto-grande"><img src="../materiali/foto-uffici-01.jpg" alt="L'ingresso degli uffici Easy Media con le colonne di palloncini bianchi, rossi e neri"></figure>
+
+<div class="riquadri">
+  <div class="riq largo"><h2>Marketing online</h2><p>Tutto ciò che serve per la tua visibilità online.</p><a class="link" href="#">Scopri il servizio</a></div>
+  <div class="riq"><h2>Google Ads</h2><p>Ricerca, display e concorrenti: presenti in ogni ricerca.</p><a class="link" href="#">Scopri il servizio</a></div>
+  <div class="riq"><h2>Social Ads e gestione</h2><p>Campagne su Facebook e Instagram e gestione dei profili.</p><a class="link" href="#">Scopri il servizio</a></div>
+  <div class="riq"><h2>Reputazione</h2><p>Più recensioni, più in alto su Google e sulle AI.</p><a class="link" href="#">Scopri il servizio</a></div>
+  <div class="riq"><h2>Siti web</h2><p>Siti ed e-commerce per aziende e attività.</p><a class="link" href="#">Scopri il servizio</a></div>
+  <div class="riq scuro largo">
+    <div class="anno">Dal 1997</div>
+    <h2 style="margin-top:8px">Un profilo specializzato per ogni settore.</h2>
+    <a class="link" href="#">Conosci il team</a>
+    <div class="volti">
+      <span style="background-image:url(../materiali/foto-team-tiziano.jpg)"></span><span style="background-image:url(../materiali/foto-team-claudio.jpg)"></span><span style="background-image:url(../materiali/foto-team-simone.jpg)"></span><span style="background-image:url(../materiali/foto-team-cristina.jpg)"></span><span style="background-image:url(../materiali/foto-team-leandro.jpg)"></span><span style="background-image:url(../materiali/foto-team-letizia.jpg)"></span><span style="background-image:url(../materiali/foto-team-silvia.jpg)"></span>
+    </div>
+  </div>
+</div>
+<div class="nota">Anteprima D — Vetrina</div>
+</body>
+</html>

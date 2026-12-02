@@ -16,3 +16,4 @@
 # pizzeria-rossi|sito|ssh.esempio.siteground.biz|u123-abcdefgh|18765|~/www/pizzeriarossi.it/public_html
 _brief|brief|gnldm1132.siteground.biz|u424-cfwqysuzb8wh|18765|~/www/brief.easymedia-communication.it/public_html
 falegnameria-bianchi|provvisorio|gnldm1105.siteground.biz|u2674-dp8xekojluna|18765|~/www/falegnameria-bianchi.easymedia-communication.it/public_html
+easy-media|provvisorio|ssh.demo.easymedia-communication.it|u50-scn585glxibb|18765|~/www/demo.easymedia-communication.it/public_html

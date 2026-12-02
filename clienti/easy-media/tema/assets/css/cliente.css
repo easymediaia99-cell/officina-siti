@@ -1,0 +1,239 @@
+/*
+ * Easy Media — «Orbita»: la stella del logo al centro di un'orbita. Solo quello che theme.json non fa; sempre con i preset.
+ */
+
+:root {
+	--em-orbita: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%232A303B'%3E%3Ccircle cx='300' cy='300' r='299'/%3E%3Ccircle cx='300' cy='300' r='220'/%3E%3Ccircle cx='300' cy='300' r='150'/%3E%3C/g%3E%3Cpath d='M300 236 312 288 364 300 312 312 300 364 288 312 236 300 288 288Z' fill='none' stroke='%23ED1C24' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+/* Titoli su più righe con le righe di lunghezza simile. */
+h1, h2 { text-wrap: balance; }
+
+/* Link sottolineati a filo: il colore dei link è quello del testo. */
+a:where(:not(.wp-element-button)) {
+	text-decoration-thickness: 1px;
+	text-underline-offset: 0.2em;
+}
+a:where(:not(.wp-element-button)):hover { text-decoration-color: var(--wp--preset--color--stella); }
+
+/* Il logo è nero su trasparente: sul fondo notte diventa chiaro, la stella resta rossa. */
+.wp-block-site-logo { flex-shrink: 0; }
+.officina-intestazione .wp-block-site-logo img,
+.wp-block-site-logo img {
+	width: clamp(130px, 30vw, 170px);
+	max-width: none;
+	height: auto;
+	filter: invert(1) hue-rotate(180deg);
+}
+
+/* Etichette piccole in Geist Mono. */
+.em-occhiello,
+.em-riga__numero {
+	font-family: var(--wp--preset--font-family--mono);
+	font-size: 0.75rem;
+	font-weight: 400;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--testo-tenue);
+}
+
+/* Prima schermata: fondo notte e orbite a filo attorno alla stella. */
+.sezione-prima-schermata.em-orbita {
+	position: relative;
+	overflow: hidden;
+	min-height: min(88vh, 900px);
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	isolation: isolate;
+}
+.em-orbita::before,
+.em-orbita::after {
+	content: "";
+	position: absolute;
+	z-index: -1;
+	pointer-events: none;
+	width: min(110vw, 1100px);
+	aspect-ratio: 1;
+	right: -38vw;
+	top: -8vh;
+}
+.em-orbita::before { background: var(--em-orbita) center / contain no-repeat; }
+/* Il punto rosso sull'orbita esterna: un giro ogni 90 secondi. */
+.em-orbita::after {
+	background: radial-gradient(circle at 50% 0.5%, var(--wp--preset--color--stella) 0 5px, transparent 6px);
+	animation: em-giro 90s linear infinite;
+}
+@keyframes em-giro { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .em-orbita::after { animation: none; } }
+@media (min-width: 900px) {
+	.em-orbita::before,
+	.em-orbita::after { width: 62vw; right: -8vw; top: -10vh; }
+}
+.em-orbita h1 {
+	font-size: var(--wp--preset--font-size--enorme);
+	max-width: 13ch;
+}
+.em-orbita .officina-introduzione {
+	max-width: 44ch;
+	color: color-mix(in srgb, var(--wp--preset--color--testo) 80%, transparent);
+}
+
+/* Bottoni a pillola chiari con il punto rosso. */
+.wp-block-button:not(.is-style-outline) .wp-element-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75em;
+}
+.wp-block-button:not(.is-style-outline) .wp-element-button::after {
+	content: "";
+	width: 0.5em;
+	height: 0.5em;
+	border-radius: 50%;
+	background: var(--wp--preset--color--stella);
+}
+.wp-block-button.is-style-outline .wp-element-button {
+	border: 1px solid var(--wp--preset--color--bordo);
+	color: var(--wp--preset--color--testo);
+	background: transparent;
+}
+.wp-block-button.is-style-outline .wp-element-button:hover { border-color: var(--wp--preset--color--testo); }
+
+/* Foto in bianco e nero, sfumate verso il fondo notte. */
+.em-foto-notte { position: relative; overflow: hidden; border-radius: var(--wp--custom--raggio); }
+.em-foto-notte img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16 / 8;
+	object-fit: cover;
+	filter: grayscale(1) contrast(1.05) brightness(0.8);
+}
+.em-foto-notte::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: linear-gradient(180deg, transparent 45%, color-mix(in srgb, var(--wp--preset--color--sfondo) 85%, transparent));
+	pointer-events: none;
+}
+@media (max-width: 600px) { .em-foto-notte img { aspect-ratio: 4 / 3; } }
+
+/* La stella a quattro punte del logo: segno di elenco e separatore. */
+:root {
+	--em-stella: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.8 7.6 16.4 11.2 24 12C16.4 12.8 12.8 16.4 12 24C11.2 16.4 7.6 12.8 0 12C7.6 11.2 11.2 7.6 12 0Z'/%3E%3C/svg%3E");
+}
+
+.is-style-stella {
+	list-style: none;
+	padding-left: 0;
+}
+.is-style-stella > li {
+	position: relative;
+	padding-left: 1.75em;
+}
+.is-style-stella > li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.3em;
+	width: 0.85em;
+	height: 0.85em;
+	background: var(--wp--preset--color--stella);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}
+
+.wp-block-separator.is-style-stella {
+	border: 0;
+	height: 1.25rem;
+	width: 100%;
+	max-width: none;
+	background:
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) left center / calc(50% - 1.25rem) 1px no-repeat,
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) right center / calc(50% - 1.25rem) 1px no-repeat;
+	position: relative;
+	opacity: 1;
+}
+.wp-block-separator.is-style-stella::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: 1.25rem;
+	height: 1.25rem;
+	transform: translateX(-50%);
+	background: var(--wp--preset--color--stella);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}
+
+/* «Dal 1997»: anno grande, sottile, rosso. */
+.em-anno {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 300;
+	font-size: var(--wp--preset--font-size--enorme);
+	letter-spacing: -0.04em;
+	line-height: 1;
+	color: var(--wp--preset--color--stella);
+	margin-bottom: 0;
+}
+
+/* Servizi come righe numerate tra fili sottili. */
+.em-righe {
+	margin-top: var(--wp--preset--spacing--50);
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+.em-riga {
+	display: grid;
+	grid-template-columns: 5rem minmax(0, 1fr) minmax(0, 1.2fr);
+	gap: var(--wp--preset--spacing--20) var(--wp--preset--spacing--40);
+	align-items: baseline;
+	padding: var(--wp--preset--spacing--40) 0;
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+.em-riga > * { margin: 0; }
+.em-riga h3 { font-size: var(--wp--preset--font-size--grande); transition: color 0.2s; }
+.em-riga > p:last-child { color: var(--wp--preset--color--testo-tenue); }
+.em-riga:hover h3 { color: var(--wp--preset--color--stella); }
+@media (max-width: 781px) {
+	.em-riga { grid-template-columns: 3rem minmax(0, 1fr); }
+	.em-riga > p:last-child { grid-column: 2; }
+}
+
+/* Striscia dei volti del team e schede delle persone. */
+.em-volti { gap: 0.5rem; }
+.em-volti .wp-block-image { margin: 0; width: calc((100% - 3rem) / 7); }
+.em-volti img,
+.em-persona__foto img {
+	border-radius: 50%;
+	aspect-ratio: 1;
+	object-fit: cover;
+	width: 100%;
+	height: auto;
+}
+.em-persona { text-align: center; }
+.em-persona__foto { max-width: 9rem; margin: 0 auto var(--wp--preset--spacing--20); }
+.em-persona h3 { font-size: var(--wp--preset--font-size--medio); margin: 0; }
+.em-persona__ruolo { color: var(--wp--preset--color--testo-tenue); font-size: var(--wp--preset--font-size--piccolo); margin-top: 0.25rem; }
+@media (max-width: 600px) {
+	.em-volti .wp-block-image { width: calc((100% - 2rem) / 5); }
+}
+@media (max-width: 600px) {
+	.em-team__griglia { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+	.em-persona__foto { max-width: 6.5rem; }
+}
+
+/* Volti del team in scala di grigi, a colori sotto il puntatore. */
+.em-volti img,
+.em-persona__foto img { filter: grayscale(1); transition: filter 0.3s; }
+.em-volti .wp-block-image:hover img,
+.em-persona:hover .em-persona__foto img { filter: none; }
+
+/* Il logo contiene già il nome: il titolo del sito accanto resta solo per i lettori di schermo. */
+.wp-block-site-logo ~ .wp-block-site-title {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
