@@ -15,7 +15,8 @@ Fase: sito interno dell'agenzia, aperto il 2026-12-01
 - 2026-12-01: link del brief creato (in `note.md`), da compilare per l'agenzia.
 - 2026-12-01: brief arrivato e scaricato, `brief.md` scritto; foto di uffici e team prese dal sito attuale easy-media.it.
 - 2026-12-01: fase 1 fatta, stile «deciso — la stella che orienta» approvato. Sito su SiteGround non ancora creato.
-- Prossimo passo: una persona crea il sito su SiteGround sul dominio temporaneo e incolla credenziali SSH e dominio temporaneo con «continua il sito di Easy Media»; poi fase 2. Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
+- 2026-12-02: sito creato su demo.easymedia-communication.it, coperto; fase 2 fatta (tema, dati, pulizia).
+- Prossimo passo: fase 3, pagine e testi («continua il sito di Easy Media»). Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
 
 ## File
 - `brief.md` — chi è il cliente e cosa vuole. Si cambia solo con informazioni nuove del cliente.

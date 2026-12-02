@@ -1,0 +1,64 @@
+/*
+ * Easy Media — «la stella che orienta». Solo quello che theme.json non fa; sempre con i preset.
+ */
+
+/* Titoli in Archivo larga: la larghezza non passa da theme.json. */
+h1, h2, h3, h4, h5, h6,
+.wp-block-site-title {
+	font-stretch: 125%;
+}
+
+/* Titoli su più righe con le righe di lunghezza simile. */
+.sezione-prima-schermata h1,
+.sezione-intestazione-pagina h1 {
+	text-wrap: balance;
+}
+
+/* La stella a quattro punte del logo: segno di elenco e separatore. */
+:root {
+	--em-stella: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.8 7.6 16.4 11.2 24 12C16.4 12.8 12.8 16.4 12 24C11.2 16.4 7.6 12.8 0 12C7.6 11.2 11.2 7.6 12 0Z'/%3E%3C/svg%3E");
+}
+
+.is-style-stella {
+	list-style: none;
+	padding-left: 0;
+}
+.is-style-stella > li {
+	position: relative;
+	padding-left: 1.75em;
+}
+.is-style-stella > li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.3em;
+	width: 0.85em;
+	height: 0.85em;
+	background: var(--wp--preset--color--stella);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}
+
+.wp-block-separator.is-style-stella {
+	border: 0;
+	height: 1.25rem;
+	width: 100%;
+	max-width: none;
+	background:
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) left center / calc(50% - 1.25rem) 1px no-repeat,
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) right center / calc(50% - 1.25rem) 1px no-repeat;
+	position: relative;
+	opacity: 1;
+}
+.wp-block-separator.is-style-stella::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: 1.25rem;
+	height: 1.25rem;
+	transform: translateX(-50%);
+	background: var(--wp--preset--color--stella);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}

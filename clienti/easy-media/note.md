@@ -29,7 +29,7 @@ Approvata da Francesco il 2026-12-01.
 - `foto-altro-01.webp` del brief è un'immagine di repertorio, non dell'agenzia. `foto-altro-02.webp` è l'ufficio, ma ha in basso a destra il simbolo ✦ tipico delle immagini modificate con l'AI: chiedere se è ritoccata.
 
 ## Cose da non fare
-- 
+- 2026-12-02: tolti i plugin di SiteGround fuori dallo Stack (SG AI Studio, WordPress Starter); restano Optimizer e Security.
 
 ## Da sistemare prima di pubblicare
 Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, dati presi da fonti pubbliche e non confermati dal cliente, dati che mancano. `pubblica` non parte finché qui c'è qualcosa.
@@ -38,9 +38,9 @@ Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, 
 ## Accessi (senza password)
 - Dominio: [DA CHIEDERE]
 - Link del brief (creato il 2026-12-01): https://brief.easymedia-communication.it/?c=a2b3474c7b94fc0c2512643361531c30
-- Indirizzo temporaneo (cliente con un sito già online, o bozza di trattativa): 
-- Link di anteprima: 
-- Riga in `agenzia/siti.txt`: aggiunta il 
+- Indirizzo temporaneo (cliente con un sito già online, o bozza di trattativa): https://demo.easymedia-communication.it (sito SiteGround a sé, creato il 2026-12-02; un primo tentativo era un sottodominio dentro il sito del brief: da verificare che sia stato tolto da Site Tools del brief)
+- Link di anteprima: https://demo.easymedia-communication.it/?anteprima=laetpy4uurf98qht
+- Riga in `agenzia/siti.txt`: aggiunta il 2026-12-02 (ambiente provvisorio)
 - Link del brief: 
 - ID Google Tag Manager: 
 - Plugin in più approvati: 
