@@ -17,7 +17,9 @@ Fase: sito interno dell'agenzia, aperto il 2026-12-01
 - 2026-12-01: fase 1 fatta, stile «deciso — la stella che orienta» approvato. Sito su SiteGround non ancora creato.
 - 2026-12-02: sito creato su demo.easymedia-communication.it, coperto; fase 2 fatta (tema, dati, pulizia).
 - 2026-12-02: fasi 3 e 4 fatte: quattro pagine, menu, pagine legali, foto, logo.
-- Prossimo passo: fase 5, modulo, cookie, Yoast, Tag Manager («continua il sito di Easy Media»). Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
+- 2026-12-02: grafica rifatta con lo stile «Orbita» (scuro, Unbounded / Geist): tema figlio 2.0.0, nuova apertura della home con le orbite e foto-uffici-04 in bianco e nero.
+- 2026-12-02: proposta in sospeso lo stile «Vetrina» ispirato ad apple.com (anteprima in `design/`), da approvare prima di applicarlo.
+- Prossimo passo: decidere Orbita o Vetrina; poi controllo qualità e fase 5, modulo, cookie, Yoast, Tag Manager («continua il sito di Easy Media»). Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
 
 ## File
 - `brief.md` — chi è il cliente e cosa vuole. Si cambia solo con informazioni nuove del cliente.

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direzione B — Sfere · Easy Media</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--latte:#F7F6F3;--bianco:#FFFFFF;--inchiostro:#101012;--argento:#C9CCD1;--stella:#ED1C24;--rosso:#C8102E;--muto:#5E626A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--latte);color:var(--inchiostro);font:400 17px/1.6 Manrope,system-ui,sans-serif}
+.wrap{max-width:1320px;margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0}
+.logo{font:700 18px Syne;letter-spacing:-.01em;display:flex;gap:10px;align-items:center}
+.sfere{display:inline-flex;gap:4px}.sfere i{width:10px;height:10px;border-radius:50%;display:block}
+.s1{background:var(--inchiostro)}.s2{background:var(--stella)}.s3{background:var(--bianco);box-shadow:inset 0 0 0 1px var(--argento)}
+nav{display:none;gap:28px;font-size:14px;font-weight:600}nav a{color:inherit;text-decoration:none}
+@media(min-width:900px){nav{display:flex}}
+.hero{display:grid;gap:28px;padding:clamp(32px,7vw,96px) 0 40px}
+@media(min-width:980px){.hero{grid-template-columns:repeat(12,1fr)}}
+.etichetta{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muto)}
+.hero .etichetta{grid-column:1/4;align-self:start}
+h1{font:700 clamp(44px,8.8vw,132px)/.96 Syne;letter-spacing:-.04em;grid-column:1/-1}
+@media(min-width:980px){h1{grid-column:3/13}}
+h1 .punto{display:inline-block;width:.42em;height:.42em;border-radius:50%;background:var(--stella);vertical-align:.08em;margin-left:.06em}
+.lato{grid-column:1/-1;display:grid;gap:20px;max-width:40ch}
+@media(min-width:980px){.lato{grid-column:9/13}}
+.lato p{color:var(--muto)}
+.btn{justify-self:start;display:inline-block;padding:15px 24px;border-radius:14px;background:var(--rosso);color:#fff;text-decoration:none;font-weight:600}
+.panorama{border-radius:36px;overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--bianco)}
+@media(min-width:700px){.panorama{aspect-ratio:21/9}}
+.panorama img{width:100%;height:100%;object-fit:cover}
+.panorama .badge{position:absolute;left:20px;bottom:20px;background:rgba(255,255,255,.92);border-radius:999px;padding:10px 16px;font-size:13px;font-weight:600;display:flex;gap:10px;align-items:center}
+.servizi{background:var(--bianco);border-radius:40px 40px 0 0;margin-top:-28px;position:relative;padding:clamp(56px,8vw,120px) 0}
+.servizi h2{font:700 clamp(30px,4.6vw,60px)/1.02 Syne;letter-spacing:-.03em;max-width:14ch;margin:14px 0 48px}
+.griglia{display:grid;gap:1px;background:#E7E7E9;border:1px solid #E7E7E9;border-radius:24px;overflow:hidden}
+@media(min-width:700px){.griglia{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1080px){.griglia{grid-template-columns:repeat(5,1fr)}}
+.serv{background:var(--bianco);padding:28px 24px 32px;display:grid;gap:14px;align-content:start;min-height:230px;transition:background .3s}
+.serv:hover{background:var(--latte)}
+.serv .sfere i{width:9px;height:9px}
+.serv h3{font:700 22px/1.15 Syne;letter-spacing:-.01em}
+.serv p{font-size:15px;color:var(--muto)}
+.nota{position:fixed;bottom:12px;right:12px;background:#000;color:#fff;font:12px monospace;padding:8px 12px;border-radius:8px;opacity:.85}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><span class="sfere"><i class="s1"></i><i class="s2"></i><i class="s3"></i></span>Easy Media</div>
+    <nav><a href="#">Servizi</a><a href="#">Chi siamo</a><a href="#">Contatti</a></nav>
+  </header>
+  <section class="hero">
+    <p class="etichetta">Orvieto Scalo — dal 1997</p>
+    <h1>Ti facciamo trovare online<span class="punto" aria-hidden="true"></span></h1>
+    <div class="lato">
+      <p>Marketing online, Google Ads, social, reputazione e siti web. Profili specializzati per ogni settore, con un obiettivo: più visibilità e più fatturato.</p>
+      <a class="btn" href="#">Scrivici</a>
+    </div>
+  </section>
+  <div class="panorama">
+    <img src="../materiali/foto-uffici-01.jpg" alt="L'ingresso degli uffici Easy Media con le colonne di palloncini bianchi, rossi e neri">
+    <span class="badge"><span class="sfere"><i class="s1"></i><i class="s2"></i><i class="s3"></i></span>I nostri uffici, via Angelo Costanzi 98</span>
+  </div>
+</div>
+<section class="servizi">
+  <div class="wrap">
+    <p class="etichetta">Servizi</p>
+    <h2>Cinque leve, un solo gruppo.</h2>
+    <div class="griglia">
+      <div class="serv"><span class="sfere"><i class="s2"></i><i class="s3"></i><i class="s3"></i><i class="s3"></i><i class="s3"></i></span><h3>Marketing online</h3><p>Tutto ciò che serve per la tua visibilità online.</p></div>
+      <div class="serv"><span class="sfere"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s3"></i><i class="s3"></i></span><h3>Google Ads</h3><p>Ricerca, display, concorrenti: presenti in ogni ricerca.</p></div>
+      <div class="serv"><span class="sfere"><i class="s1"></i><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s3"></i></span><h3>Social Ads e gestione</h3><p>Campagne su Facebook e Instagram e gestione dei profili.</p></div>
+      <div class="serv"><span class="sfere"><i class="s1"></i><i class="s1"></i><i class="s1"></i><i class="s2"></i><i class="s3"></i></span><h3>Reputazione</h3><p>Più recensioni, più in alto su Google e sulle AI.</p></div>
+      <div class="serv"><span class="sfere"><i class="s1"></i><i class="s1"></i><i class="s1"></i><i class="s1"></i><i class="s2"></i></span><h3>Siti web</h3><p>Siti ed e-commerce per aziende e attività.</p></div>
+    </div>
+  </div>
+</section>
+<div class="nota">Anteprima B — Sfere</div>
+</body>
+</html>

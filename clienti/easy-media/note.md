@@ -3,13 +3,14 @@
 La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai password o token.
 
 ## Stile scelto
-Approvata da Francesco il 2026-12-01.
-- Direzione: «deciso» — la stella che orienta: la stella a quattro punte del logo come bussola; Easy Media, dal 1997 a Orvieto Scalo, il punto fermo per chi vuole farsi trovare online. Tono diretto.
-- Caratteri: Archivo larga ed extra-bold (titoli) / Public Sans (testo), in locale nel tema
-- Palette: nero inchiostro #141414, rosso stella #ED1C24 (solo accenti e titoli grandi), rosso scuro #C8102E (bottoni e link, contrasto AA con il bianco), bianco #FFFFFF, grigio pavimento #F2F1EF
-- Struttura della home: apertura con foto-uffici-01 (palloni del marchio), titolo grande e bottone al modulo → 5 servizi come righe numerate su blocco nero → «Dal 1997» e profili specializzati con la striscia dei volti del team → uffici, orari, mappa, modulo
-- Dettaglio distintivo: la stella del logo come segno di elenco e separatore tra le sezioni, punto rosso sul servizio attivo
-- Evita: barre con percentuali, icone generiche nei servizi, gradienti, foto di repertorio
+Approvata da Francesco il 2026-12-02 (direzione A di `design/`, scelta tra tre; sostituisce «deciso», approvato il 2026-12-01).
+- Direzione: «Orbita» — la stella del logo come punto fermo al centro di un'orbita: Easy Media, dal 1997 a Orvieto Scalo, il centro attorno a cui gira la visibilità online dei clienti. Elegante, scura, futuristica senza effetti speciali. Tono diretto.
+- Caratteri: Unbounded 300/400 (titoli, grandi e sottili) / Geist 400/500 (testo) / Geist Mono 400 (piccole etichette maiuscole), in locale nel tema
+- Palette: notte #0B0D12 (fondo), grafite #161A22 (blocchi), luna #EDEBE6 (testo e bottoni), polvere #8C929C (testo secondario e etichette), rosso stella #ED1C24 (solo una parola nei titoli grandi, la stella e il punto dell'orbita: mai testo piccolo)
+- Struttura della home: apertura scura con l'orbita a filo e la stella, etichetta «Marketing online · Orvieto Scalo · dal 1997», titolo grande e bottone chiaro al modulo → foto-uffici-04 a tutta larghezza in bianco e nero, angoli 28 px → 5 servizi in righe numerate tra fili sottili → «Dal 1997» e profili specializzati con i volti del team in scala di grigi → uffici, orari, mappa, modulo
+- Dettaglio distintivo: orbite a filo sottile con un punto rosso che gira lentissimo (fermo con «riduci movimento»); bottoni a pillola chiari con il punto rosso
+- Evita: gradienti colorati, bagliori, effetto vetro, icone generiche, barre con percentuali, foto di repertorio
+- Anteprima: `design/a-orbita.html` (le alternative B «Sfere» e C «Plancia» restano in `design/`)
 
 ## Decisioni e preferenze del cliente
 - 2026-12-01: sito tipo del listino, nessuna aggiunta (Francesco).
@@ -18,6 +19,8 @@ Approvata da Francesco il 2026-12-01.
 - 2026-12-01: atmosfera non indicata, la propone Claude partendo dal logo; serve l'ok di una persona prima della fase 2.
 - 2026-12-02: ruoli del team presi dal sito attuale (Cristina «Amministrazione» ricavato dalla descrizione); da far rileggere a Francesco con la bozza.
 - 2026-12-02: testi dei servizi riscritti dalle descrizioni del brief, senza aggiunte; «Social Media Ads» = Facebook e Instagram.
+- 2026-12-02: grafica più elegante, moderna e futuristica: scelta la direzione «Orbita» al posto di «deciso»; testi e foto restano (Francesco).
+- 2026-12-02: chiesto poi uno stile «come apple.com»: preparata l'anteprima `design/d-vetrina.html` (fondo bianco, tutto centrato, barra semitrasparente, foto grande, servizi in riquadri grigi arrotondati, Inter Tight / Inter, rosso scuro #C8102E per bottoni e link). NON ancora approvata né applicata: sul sito resta «Orbita». Da decidere con Francesco; se sì, sostituisce Orbita (note, registro, tema).
 - Blog, loghi dei clienti, certificazioni e recensioni del sito attuale: nessuna scelta. [DA CHIEDERE] a Lara prima di `pubblica`: con il nuovo sito gli articoli del blog spariscono.
 
 ## Dal sito attuale (https://easy-media.it/, letto il 2026-12-01)
