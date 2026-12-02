@@ -1,97 +1,503 @@
 /*
- * Falegnameria Bianchi — "il metro sul banco".
- * Dettaglio distintivo: sotto i titoli di sezione una riga da metro da falegname (tacche).
- * Solo preset del tema, niente colori scritti a mano.
+ * Falegnameria Bianchi — «Bottega, in silenzio».
+ * Composizione editoriale: avorio e sabbia, noce come unico accento, antracite per il testo e per il finale.
+ * Niente schede, niente ombre, angoli vivi. Le foto comandano; i titoli in Cormorant, il testo in Manrope.
+ * Solo preset del tema. Le classi fb-* sono di questo sito.
  */
 
-.sezione-prima-schermata h1,
-.sezione-intestazione-pagina h1 {
+/* ---------- Base ---------- */
+body {
+	font-size: 1.0625rem;
+	line-height: 1.7;
+	-webkit-font-smoothing: antialiased;
+}
+:where(main) :where(h1, h2, h3) {
 	text-wrap: balance;
 }
-
-/* Prima schermata: testo a sinistra, in basso, come appoggiato sul banco. */
-.wp-block-cover.sezione-prima-schermata .wp-block-cover__inner-container {
-	box-sizing: border-box;
-	/* !important: il blocco Copertina con posizione «in basso a sinistra» forza width:auto e margin:0 */
-	width: 100% !important;
-	max-width: 1200px;
-	margin-inline: auto !important;
-	padding-inline: var(--wp--style--root--padding-left, 1.5rem) var(--wp--style--root--padding-right, 1.5rem);
+:where(main) p {
+	text-wrap: pretty;
 }
-.sezione-prima-schermata .wp-block-cover__inner-container > * {
-	margin-left: 0 !important;
-	margin-right: auto !important;
+em {
+	font-style: italic;
 }
-.sezione-prima-schermata h1 {
-	max-width: 14ch;
-	font-size: clamp(2.4rem, 6vw, 4.6rem);
+:where(main) h1 em,
+:where(main) h2 em {
+	color: var(--wp--preset--color--primario);
 }
-.sezione-prima-schermata .officina-introduzione {
-	max-width: 40ch;
+.is-style-sezione-scura h2 em {
+	color: inherit;
 }
 
-/* Il metro: tacche corte ogni 8px, una lunga ogni 40px. */
-main h2.wp-block-heading:not(.sezione-invito h2):not(.has-text-align-center) {
-	padding-bottom: 0.9rem;
-	background-image:
-		repeating-linear-gradient(90deg, var(--wp--preset--color--primario) 0 1px, transparent 1px 40px),
-		repeating-linear-gradient(90deg, var(--wp--preset--color--bordo) 0 1px, transparent 1px 8px),
-		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo));
-	background-size: 12rem 12px, 12rem 6px, 12rem 1px;
-	background-position: left bottom, left bottom, left bottom;
-	background-repeat: no-repeat;
+/* Intestazione: sottile, il nome in serif, voci piccole e spaziate. */
+.officina-intestazione {
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
 }
-.is-style-sezione-scura h2.wp-block-heading {
-	background-image:
-		repeating-linear-gradient(90deg, var(--wp--preset--color--su-scuro) 0 1px, transparent 1px 40px),
-		repeating-linear-gradient(90deg, var(--wp--preset--color--testo-tenue) 0 1px, transparent 1px 8px),
-		linear-gradient(var(--wp--preset--color--testo-tenue), var(--wp--preset--color--testo-tenue));
+.officina-intestazione .wp-block-site-title {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.6rem;
+	font-weight: 500;
+	letter-spacing: 0.01em;
+}
+.officina-intestazione .wp-block-site-title a {
+	text-decoration: none;
+}
+.officina-intestazione .wp-block-navigation {
+	font-size: 0.78rem;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+.officina-intestazione .wp-block-navigation a {
+	text-decoration: none;
 }
 
-/* Schede dei lavori: niente riquadri, una foto e un filo sopra il titolo. */
-.sezione-servizi .officina-scheda {
-	background: none;
-	border: 0;
-	padding: 0;
+/* Le griglie fb-* gestiscono da sole gli spazi. */
+.fb-griglia > *,
+.fb-hero > *,
+.fb-hero__testo > *,
+.fb-lavoro > *,
+.fb-materia > *,
+.fb-fasi > * {
+	margin-block-start: 0 !important;
+	max-width: none !important;
 }
-.sezione-servizi .officina-scheda img {
-	aspect-ratio: 4 / 3;
-	object-fit: cover;
+
+/* Etichetta piccola: si usa poco, solo dove orienta. */
+.fb-etichetta {
+	font-size: 0.75rem !important;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--testo-tenue);
+}
+.is-style-sezione-scura .fb-etichetta {
+	color: inherit;
+	opacity: 0.7;
+}
+
+/* Invito testuale con freccia: discreto ma chiaro. */
+.fb-invito a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.75rem;
+	padding-block: 0.5rem;
+	border-bottom: 1px solid currentColor;
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	text-decoration: none;
+	transition: gap 0.4s ease, color 0.3s ease;
+}
+.fb-invito a::after {
+	content: "\2192";
+	font-size: 1rem;
+	letter-spacing: 0;
+}
+.fb-invito a:hover,
+.fb-invito a:focus-visible {
+	gap: 1.25rem;
+	color: var(--wp--preset--color--primario);
+}
+.is-style-sezione-scura .fb-invito a:hover {
+	color: inherit;
+}
+
+/* Foto: angoli vivi, niente ombre, il taglio lo decide il contenitore. */
+.fb-foto {
+	margin: 0 !important;
+	overflow: hidden;
+}
+.fb-foto img {
+	display: block;
 	width: 100%;
-	border-radius: var(--wp--custom--raggio);
+	height: 100%;
+	object-fit: cover;
 }
-.sezione-servizi .officina-scheda h3 {
-	border-top: 1px solid var(--wp--preset--color--bordo);
-	padding-top: 0.75rem;
+.fb-foto figcaption {
+	margin-top: 0.75rem;
+	font-size: 0.8rem;
+	color: var(--wp--preset--color--testo-tenue);
+	text-align: left;
+}
+
+/* ---------- 1. Prima schermata: testo stretto a sinistra, foto grande a destra ---------- */
+.fb-hero {
+	display: grid;
+	grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+	min-height: min(88svh, 860px);
+	padding: 0 !important;
+}
+.fb-hero__testo {
+	display: flex;
+	flex-direction: column;
+	justify-content: flex-end;
+	gap: 1.75rem;
+	padding: clamp(2rem, 5vw, 5rem) clamp(1.5rem, 4vw, 4.5rem) clamp(2.5rem, 6vw, 5.5rem) max(var(--wp--style--root--padding-left, 1.5rem), calc((100vw - 1200px) / 2));
+}
+.fb-hero h1 {
+	font-size: clamp(2.9rem, 5.6vw, 5.75rem);
+	line-height: 0.98;
+	letter-spacing: -0.015em;
+}
+.fb-hero .officina-introduzione {
+	max-width: 34ch;
+	font-size: 1.0625rem;
+	color: var(--wp--preset--color--testo-tenue);
+}
+.fb-hero .fb-foto {
+	height: 100%;
+	min-height: 60svh;
+}
+.fb-hero .fb-foto img {
+	animation: fb-respiro 1.8s cubic-bezier(0.2, 0.6, 0.2, 1) both;
+}
+@keyframes fb-respiro {
+	from { opacity: 0; transform: scale(1.04); }
+}
+
+/* ---------- 2. Manifesto ---------- */
+.fb-manifesto {
+	padding-block: clamp(5rem, 12vw, 10rem) !important;
+}
+.fb-manifesto p.fb-manifesto__testo {
+	max-width: 26ch;
+	margin-left: auto !important;
+	margin-right: 0 !important;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(1.75rem, 3.4vw, 2.9rem);
+	font-weight: 500;
+	line-height: 1.22;
+}
+
+/* ---------- Griglia a 12 colonne per le sezioni editoriali ---------- */
+.fb-griglia {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: clamp(1rem, 2.5vw, 2rem);
+	row-gap: clamp(2rem, 5vw, 4rem);
+	align-items: start;
+}
+
+/* ---------- 3. Storia: foto alta, testo spostato, foto piccola sfalsata ---------- */
+.fb-storia .fb-foto--grande {
+	grid-column: 1 / 7;
+	grid-row: 1 / 3;
+	aspect-ratio: 4 / 5;
+}
+.fb-storia .fb-storia__testo {
+	grid-column: 8 / 12;
+	padding-top: clamp(0rem, 6vw, 6rem);
+}
+.fb-storia .fb-storia__testo > * + * {
+	margin-top: 1.25rem;
+}
+.fb-storia .fb-foto--piccola {
+	grid-column: 9 / 13;
+	aspect-ratio: 3 / 2;
+}
+.fb-storia h2,
+.fb-sezione-titolo h2 {
+	font-size: clamp(2.3rem, 4.4vw, 3.75rem);
+}
+
+/* ---------- 4. Lavorazioni: righe alternate, foto grandi, proporzioni diverse ---------- */
+.fb-sezione-titolo {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: clamp(1rem, 2.5vw, 2rem);
+	align-items: end;
+	margin-bottom: clamp(3rem, 7vw, 6rem);
+}
+.fb-sezione-titolo > * {
+	margin-block-start: 0 !important;
+}
+.fb-sezione-titolo h2 {
+	grid-column: 1 / 7;
+}
+.fb-sezione-titolo p {
+	grid-column: 8 / 13;
+	color: var(--wp--preset--color--testo-tenue);
+}
+.fb-lavori {
+	display: flex;
+	flex-direction: column;
+	gap: clamp(4rem, 10vw, 8rem);
+}
+.fb-lavori > * {
+	margin-block-start: 0 !important;
+}
+.fb-lavoro {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: clamp(1rem, 2.5vw, 2rem);
+	align-items: end;
+}
+.fb-lavoro .fb-foto {
+	grid-column: 1 / 8;
+	aspect-ratio: 3 / 2;
+}
+.fb-lavoro .fb-lavoro__testo {
+	grid-column: 9 / 13;
+	padding-bottom: 0.5rem;
+}
+.fb-lavoro:nth-child(even) .fb-foto {
+	grid-column: 6 / 13;
+	grid-row: 1;
+	aspect-ratio: 4 / 5;
+}
+.fb-lavoro:nth-child(even) .fb-lavoro__testo {
+	grid-column: 1 / 5;
+	grid-row: 1;
+}
+.fb-lavoro:nth-child(3) .fb-foto {
+	grid-column: 1 / 9;
+	aspect-ratio: 16 / 10;
+}
+.fb-lavoro__testo > * + * {
 	margin-top: 1rem;
 }
+.fb-numero {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-style: italic;
+	font-size: 1.25rem !important;
+	color: var(--wp--preset--color--primario);
+}
+.fb-lavoro h3 {
+	font-size: clamp(1.9rem, 3vw, 2.6rem);
+}
+.fb-lavoro p:not(.fb-numero) {
+	color: var(--wp--preset--color--testo-tenue);
+}
 
-/* Come nasce un mobile: passaggi numerati come quote di un disegno. */
-.fb-passaggi {
-	counter-reset: passo;
+/* ---------- 5. Materia e dettagli: griglia con misure diverse ---------- */
+.fb-materia {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	grid-auto-rows: clamp(8rem, 13vw, 12rem);
+	gap: clamp(0.75rem, 1.5vw, 1.25rem);
 }
-.fb-passaggi .fb-passo {
-	counter-increment: passo;
-	border-left: 1px solid var(--wp--preset--color--testo-tenue);
-	padding-left: 1.25rem;
+.fb-materia .fb-foto:nth-child(1) { grid-column: 1 / 6; grid-row: 1 / 5; }
+.fb-materia .fb-foto:nth-child(2) { grid-column: 6 / 13; grid-row: 1 / 3; }
+.fb-materia .fb-foto:nth-child(3) { grid-column: 6 / 9; grid-row: 3 / 5; }
+.fb-materia .fb-foto:nth-child(4) { grid-column: 9 / 13; grid-row: 3 / 5; }
+.fb-materia .fb-foto img {
+	transition: transform 1.4s cubic-bezier(0.2, 0.6, 0.2, 1);
 }
-.fb-passaggi .fb-passo h3::before {
-	content: counter(passo, decimal-leading-zero);
+.fb-materia .fb-foto:hover img {
+	transform: scale(1.035);
+}
+
+/* ---------- 6. Processo: cinque fasi su una linea ---------- */
+.fb-fasi {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: clamp(1.25rem, 2.5vw, 2.5rem);
+	counter-reset: fase;
+}
+.fb-fase {
+	counter-increment: fase;
+	border-top: 1px solid var(--wp--preset--color--testo);
+	padding-top: 1.25rem;
+}
+.fb-fase > * {
+	margin-block-start: 0 !important;
+}
+.fb-fase h3 {
+	font-size: 1.6rem;
+	margin-bottom: 0.75rem !important;
+}
+.fb-fase h3::before {
+	content: counter(fase, upper-roman);
 	display: block;
-	font-family: var(--wp--preset--font-family--testo);
-	font-size: 0.85rem;
-	letter-spacing: 0.12em;
-	opacity: 0.75;
-	margin-bottom: 0.4rem;
+	margin-bottom: 1.5rem;
+	font-style: italic;
+	font-size: 1.1rem;
+	color: var(--wp--preset--color--primario);
+}
+.fb-fase p {
+	font-size: 0.95rem;
+	color: var(--wp--preset--color--testo-tenue);
 }
 
-.sezione-chi-siamo img {
-	aspect-ratio: 4 / 5;
-	object-fit: cover;
-	border-radius: var(--wp--custom--raggio);
+/* ---------- 7. Contatti: chiusura antracite ---------- */
+.fb-contatti .fb-griglia {
+	align-items: start;
+}
+.fb-contatti .fb-contatti__testo {
+	grid-column: 1 / 6;
+}
+.fb-contatti .fb-contatti__testo > * + * {
+	margin-top: 1.25rem;
+}
+.fb-contatti .fb-contatti__modulo {
+	grid-column: 7 / 13;
+}
+.fb-contatti h2 {
+	font-size: clamp(2.5rem, 5vw, 4.25rem);
+}
+.fb-contatti .officina-contatti,
+.fb-contatti ul {
+	list-style: none;
+	padding: 0;
+}
+.fb-contatti .wpcf7 input:not([type="submit"]):not([type="checkbox"]),
+.fb-contatti .wpcf7 textarea {
+	background: transparent;
+	color: inherit;
+	border: 0;
+	border-bottom: 1px solid color-mix(in srgb, currentColor 40%, transparent);
+	border-radius: 0;
+	padding: 0.6rem 0;
+}
+.fb-contatti .wpcf7 input:focus,
+.fb-contatti .wpcf7 textarea:focus {
+	outline: none;
+	border-bottom-color: currentColor;
+}
+.fb-contatti .wpcf7 textarea {
+	min-height: 7rem;
+}
+.fb-contatti .wpcf7 label {
+	font-size: 0.75rem;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+.fb-contatti .wpcf7 a {
+	color: inherit;
+}
+.fb-contatti .wpcf7 input[type="submit"] {
+	background: var(--wp--preset--color--su-scuro);
+	color: var(--wp--preset--color--scuro);
+	border: 0;
+	border-radius: 0;
+	padding: 1rem 2rem;
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+	cursor: pointer;
+	transition: opacity 0.3s ease;
+}
+.fb-contatti .wpcf7 input[type="submit"]:hover {
+	opacity: 0.85;
+}
+
+/* Pagine interne: intestazione ariosa, senza fondo. */
+.sezione-intestazione-pagina.fb-intestazione {
+	background: none !important;
+	padding-top: clamp(4rem, 10vw, 8rem) !important;
+	padding-bottom: clamp(2rem, 5vw, 4rem) !important;
+}
+.fb-intestazione h1 {
+	font-size: clamp(3rem, 7vw, 6rem);
+	line-height: 1;
+}
+.fb-intestazione .officina-introduzione {
+	max-width: 46ch;
+	color: var(--wp--preset--color--testo-tenue);
 }
 
 /* Piè di pagina: una colonna con solo il titolo (es. «Orari» senza orari) non si mostra. */
 footer .wp-block-column:has(> h2:only-child) {
 	display: none;
+}
+
+/* ---------- Comparsa discreta allo scorrere (solo dove il browser la supporta) ---------- */
+@supports (animation-timeline: view()) {
+	.fb-rivela {
+		animation: fb-sale linear both;
+		animation-timeline: view();
+		animation-range: entry 5% entry 45%;
+	}
+}
+@keyframes fb-sale {
+	from { opacity: 0; transform: translateY(28px); }
+}
+@media (prefers-reduced-motion: reduce) {
+	.fb-rivela,
+	.fb-hero .fb-foto img {
+		animation: none !important;
+	}
+	.fb-materia .fb-foto img,
+	.fb-invito a {
+		transition: none !important;
+	}
+}
+
+/* ---------- Tablet e telefono ---------- */
+@media (max-width: 900px) {
+	.fb-hero {
+		grid-template-columns: 1fr;
+		min-height: 0;
+	}
+	.fb-hero__testo {
+		padding: 3rem var(--wp--style--root--padding-left, 1.5rem) 2.5rem;
+	}
+	.fb-hero .fb-foto {
+		min-height: 0;
+		aspect-ratio: 4 / 3;
+	}
+	.fb-manifesto p.fb-manifesto__testo {
+		margin-left: 0 !important;
+	}
+	.fb-griglia,
+	.fb-sezione-titolo,
+	.fb-lavoro {
+		grid-template-columns: 1fr;
+		row-gap: 1.5rem;
+	}
+	.fb-griglia > *,
+	.fb-sezione-titolo > *,
+	.fb-lavoro > *,
+	.fb-lavoro:nth-child(n) .fb-foto,
+	.fb-lavoro:nth-child(n) .fb-lavoro__testo {
+		grid-column: 1 / -1 !important;
+		grid-row: auto !important;
+	}
+	.fb-storia .fb-foto--grande {
+		aspect-ratio: 4 / 5;
+	}
+	.fb-storia .fb-storia__testo {
+		padding-top: 0;
+	}
+	.fb-storia .fb-foto--piccola {
+		width: 70%;
+		margin-left: auto !important;
+	}
+	.fb-lavoro:nth-child(n) .fb-foto {
+		aspect-ratio: 4 / 3;
+	}
+	.fb-materia {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		grid-auto-rows: 9rem;
+	}
+	.fb-materia .fb-foto:nth-child(n) { grid-column: auto; grid-row: span 2; }
+	.fb-materia .fb-foto:nth-child(1),
+	.fb-materia .fb-foto:nth-child(2) { grid-column: 1 / -1; grid-row: span 2; }
+	.fb-fasi {
+		grid-template-columns: 1fr;
+	}
+	.fb-fase h3::before {
+		margin-bottom: 0.5rem;
+	}
+}
+@media (min-width: 901px) and (max-width: 1100px) {
+	.fb-fasi {
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+}
+
+/* Didascalie della galleria sopra la foto, in basso a sinistra. */
+.fb-materia .fb-foto {
+	position: relative;
+}
+.fb-materia .fb-foto figcaption {
+	position: absolute;
+	left: 1rem;
+	bottom: 0.9rem;
+	margin: 0;
+	color: var(--wp--preset--color--su-scuro);
+	font-size: 0.72rem;
+	letter-spacing: 0.2em;
+	text-transform: uppercase;
+	text-shadow: 0 1px 8px rgb(0 0 0 / 0.45);
 }

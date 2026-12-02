@@ -3,11 +3,11 @@
 La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai password o token.
 
 ## Stile scelto
-- 2026-12-01 (bozza, senza approvazione come da procedura): «il metro sul banco» — la bottega vista dal banco di lavoro.
-- Caratteri: Fraunces (titoli, 500) / Karla (testo). Palette: truciolo #F5EFE4, rovere chiaro #EAE0CE, noce #2B2118, mallo #67584A, segatura #D6C8B0, oliva #56602F.
-- Home: prima schermata con mani al banco (titolo in basso a sinistra) → lavori per stanza con foto → come nasce un mobile (4 passaggi su noce) → chi siamo → invito oliva → contatti con modulo.
-- Dettaglio: sotto i titoli di sezione una riga da metro (tacche ogni 8px, lunga ogni 40px). Angoli quasi vivi (2px).
-- Evita di proposito: foto di persone riconoscibili (non sono i Bianchi), toni ruggine/rossi già usati dal modello e da Pizzeria Rossi.
+- 2026-12-02, riprogettazione chiesta da Lara Udini (sostituisce «il metro sul banco» del 2026-12-01, che non le piaceva: poco moderno e poco elegante): «Bottega, in silenzio» — studio d'interni di fascia alta, artigianale, minimale.
+- Caratteri: Cormorant Garamond 500/600 con corsivo d'accento (titoli) / Manrope (testo). Palette: avorio #F7F3EC, sabbia #EDE6DA, antracite #2A2826, tortora #6B6259, beige #DCD2C3, noce #74502F.
+- Home: prima schermata divisa (testo stretto, foto madia in noce a destra) → manifesto → la bottega (foto sfalsate) → lavorazioni in 4 righe alternate → materia e dettagli (griglia editoriale) → come lavoriamo (5 fasi: ascolto, progettazione, scelta dei materiali, realizzazione, installazione) → contatti su antracite.
+- Dettagli: angoli vivi, niente schede né ombre, inviti testuali con freccia, comparsa discreta allo scorrere (spenta con «riduci movimento»).
+- Richieste di Lara da tenere: palette calda naturale, serif + sans, immagini grandi, griglie asimmetriche, niente template standard, card arrotondate, ombre, gradienti, colori accesi.
 
 ## Decisioni e preferenze del cliente
 - 
@@ -16,6 +16,9 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 - 
 
 ## Da sistemare prima di pubblicare
+- Riprogettazione 2026-12-02, foto di repertorio Pexels in più: fb-13 madia ← https://www.pexels.com/photo/7303151/ ; fb-12 madia verticale ← .../6963787/ ; fb-14 levigatura ← .../5974332/ ; fb-15 tronchi ← .../1787035/ ; fb-16 venatura ← .../32193524/ ; fb-22 boiserie ← .../37245436/ . La foto di prima schermata è di repertorio: con le foto vere va sostituita per prima.
+- La galleria si chiama «Materia e dettagli» perché le foto non sono lavori loro. Con le foto vere diventa «Progetti realizzati» (richiesta di Lara).
+- Da confermare col cliente: «Librerie e boiserie» e «Zona giorno e pezzi unici» tra le lavorazioni; storia ed esperienza della falegnameria (nella bozza nessun anno né numero).
 - Foto caricate in JPEG (su questo Mac manca cwebp): al completamento, con le foto vere, caricarle in WebP.
 - Il modulo ha il link «informativa privacy» ma la pagina Privacy policy nella bozza non c'è.
 - Le richieste del modulo arrivano a lara@easy-media.it (email dell'attività vuota apposta).

@@ -13,6 +13,7 @@ Fase: trattativa (bozza), aperta il 2026-12-01, la segue Lara Udini
 ## Stato
 - 2026-12-01: cartella aperta per la bozza di trattativa.
 - 2026-12-01: bozza pronta e coperta, link di anteprima in note.md. Messaggio per il cliente consegnato a Lara.
+- 2026-12-02: grafica della bozza rifatta da capo su richiesta di Lara («Bottega, in silenzio»). Stesso link di anteprima.
 - Prossimo passo: Lara manda il link al cliente; poi «trattativa chiusa con Falegnameria Bianchi» o «trattativa persa con Falegnameria Bianchi».
 
 ## File
