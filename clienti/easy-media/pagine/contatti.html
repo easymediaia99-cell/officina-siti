@@ -1,26 +1,28 @@
-<!-- wp:group {"align":"full","className":"sezione-intestazione-pagina is-style-sezione-tenue","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|50"}}},"layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull sezione-intestazione-pagina is-style-sezione-tenue" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--50)"><!-- wp:heading {"level": 1} -->
-<h1 class="wp-block-heading">Contatti</h1>
+<!-- wp:group {"tagName":"section","align":"full","className":"sezione-intestazione-pagina sezione-contatti em-contatti","style":{"spacing":{"padding":{"top":"var:preset|spacing|50","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section class="wp-block-group alignfull sezione-intestazione-pagina sezione-contatti em-contatti" style="padding-top:var(--wp--preset--spacing--50);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"45%"} -->
+<div class="wp-block-column" style="flex-basis:45%"><!-- wp:paragraph {"className":"em-occhiello"} -->
+<p class="em-occhiello">Contatti</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Parliamo del tuo <span class="em-accento">progetto.</span></h1>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"officina-introduzione"} -->
-<p class="officina-introduzione">Scrivici con il modulo o chiamaci: siamo in ufficio dal lunedì al venerdì.</p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group -->
+<p class="officina-introduzione">Raccontaci in poche righe cosa vuoi ottenere. Ti risponde una persona del nostro ufficio di Orvieto Scalo.</p>
+<!-- /wp:paragraph -->
 
-<!-- wp:group {"align": "full", "className": "sezione-contatti", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}, "layout": {"type": "constrained", "contentSize": "1200px"}, "anchor": "modulo"} -->
-<div id="modulo" class="wp-block-group alignfull sezione-contatti" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">Come trovarci</h2>
+<!-- wp:heading {"fontSize":"medio"} -->
+<h2 class="wp-block-heading has-medio-font-size">Recapiti</h2>
 <!-- /wp:heading -->
 
 <!-- wp:shortcode -->
 [officina_contatti]
 <!-- /wp:shortcode -->
 
-<!-- wp:heading {"level": 3, "fontSize": "medio", "className": "has-medio-font-size"} -->
-<h3 class="wp-block-heading has-medio-font-size">Orari</h3>
+<!-- wp:heading {"fontSize":"medio"} -->
+<h2 class="wp-block-heading has-medio-font-size">Orari</h2>
 <!-- /wp:heading -->
 
 <!-- wp:shortcode -->
@@ -28,44 +30,26 @@
 <!-- /wp:shortcode --></div>
 <!-- /wp:column -->
 
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">Scrivici</h2>
+<!-- wp:column {"width":"55%"} -->
+<div class="wp-block-column" style="flex-basis:55%"><!-- wp:group {"className":"em-modulo","layout":{"type":"default"}} -->
+<div class="wp-block-group em-modulo"><!-- wp:shortcode -->
+[contact-form-7 id="34" title="Parliamo del tuo progetto"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","align":"full","className":"sezione-mappa em-chiara","style":{"spacing":{"padding":{"top":"var:preset|spacing|60","bottom":"var:preset|spacing|60"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<section class="wp-block-group alignfull sezione-mappa em-chiara" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:paragraph {"className":"em-occhiello"} -->
+<p class="em-occhiello">Dove siamo</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"fontSize":"grande"} -->
+<h2 class="wp-block-heading has-grande-font-size">Via Angelo Costanzi 98, Orvieto Scalo.</h2>
 <!-- /wp:heading -->
 
 <!-- wp:shortcode -->
-[officina_modulo]
-<!-- /wp:shortcode --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></div>
-<!-- /wp:group -->
-
-<!-- wp:group {"align": "full", "className": "sezione-mappa is-style-sezione-tenue", "style": {"spacing": {"padding": {"top": "var:preset|spacing|60", "bottom": "var:preset|spacing|60"}}}, "layout": {"type": "constrained", "contentSize": "1200px"}} -->
-<div class="wp-block-group alignfull sezione-mappa is-style-sezione-tenue" style="padding-top:var(--wp--preset--spacing--60);padding-bottom:var(--wp--preset--spacing--60)"><!-- wp:heading -->
-<h2 class="wp-block-heading">Dove siamo</h2>
-<!-- /wp:heading -->
-
-<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:shortcode -->
 [officina_mappa]
-<!-- /wp:shortcode --></div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level": 3, "fontSize": "medio", "className": "has-medio-font-size"} -->
-<h3 class="wp-block-heading has-medio-font-size">Indirizzo</h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"officina/attivita","args":{"key":"indirizzo"}}}}} -->
-<p></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"className":"is-style-outline","metadata":{"bindings":{"url":{"source":"officina/attivita","args":{"key":"link_mappa"}}}}} -->
-<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" target="_blank" rel="noreferrer noopener">Indicazioni stradali</a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
-<!-- /wp:column --></div>
-<!-- /wp:columns --></div>
+<!-- /wp:shortcode --></section>
 <!-- /wp:group -->

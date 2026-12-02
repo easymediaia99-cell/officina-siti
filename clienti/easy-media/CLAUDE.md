@@ -1,7 +1,7 @@
 # Easy Media — contesto per Claude
 
 Attività: agenzia web e marketing (è il sito dell'agenzia stessa), Orvieto Scalo (TR)
-Sito: quello tipo di `agenzia/listino.md`; aggiunte concordate: nessuna
+Sito: quello tipo di `agenzia/listino.md`; aggiunte concordate (Francesco, 2026-12-02): sito multipagina — 4 pagine servizio, Progetti con case study, Agenzia (vedi `note.md`)
 Referente: Francesco, titolare (dal brief)
 Fase: sito interno dell'agenzia, aperto il 2026-12-01
 
@@ -19,7 +19,9 @@ Fase: sito interno dell'agenzia, aperto il 2026-12-01
 - 2026-12-02: fasi 3 e 4 fatte: quattro pagine, menu, pagine legali, foto, logo.
 - 2026-12-02: grafica rifatta con lo stile «Orbita» (scuro, Unbounded / Geist): tema figlio 2.0.0, nuova apertura della home con le orbite e foto-uffici-04 in bianco e nero.
 - 2026-12-02: proposta in sospeso lo stile «Vetrina» ispirato ad apple.com (anteprima in `design/`), da approvare prima di applicarlo.
-- Prossimo passo: decidere Orbita o Vetrina; poi controllo qualità e fase 5, modulo, cookie, Yoast, Tag Manager («continua il sito di Easy Media»). Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
+- 2026-12-02: nuova home da specifica di Francesco, stile «Percorso» (grafite e avorio, Space Grotesk / Inter): tema figlio 3.0.0, progetti dalla brochure, modulo su misura (Contact Form 7 e Flamingo installati).
+- 2026-12-02: sito multipagina (12 pagine) da seconda specifica di Francesco; tema figlio 3.1.1; pagine generate da `pagine/genera.py`.
+- Prossimo passo: far rivedere l'anteprima a Francesco e chiudere «Da sistemare prima di pubblicare» in `note.md`; poi controllo qualità e fase 5, modulo, cookie, Yoast, Tag Manager («continua il sito di Easy Media»). Mancano i dati legali; blog e dominio da chiedere a Lara prima di pubblicare.
 
 ## File
 - `brief.md` — chi è il cliente e cosa vuole. Si cambia solo con informazioni nuove del cliente.

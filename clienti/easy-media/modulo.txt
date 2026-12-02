@@ -1,0 +1,15 @@
+<label>Nome e cognome
+[text* nome autocomplete:name]</label>
+
+<label>Azienda
+[text* azienda autocomplete:organization]</label>
+
+<label>Email
+[email* email autocomplete:email]</label>
+
+<label>Obiettivo del progetto
+[textarea* obiettivo x4 placeholder "Per esempio: più richieste di preventivo, vendere di più online, lanciare un prodotto nuovo"]</label>
+
+[acceptance privacy] Ho letto l'<a href="/privacy-policy/">informativa privacy</a> [/acceptance]
+
+[submit "Invia la richiesta"]

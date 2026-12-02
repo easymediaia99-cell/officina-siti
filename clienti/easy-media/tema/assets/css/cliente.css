@@ -1,183 +1,508 @@
 /*
- * Easy Media — «Orbita»: la stella del logo al centro di un'orbita. Solo quello che theme.json non fa; sempre con i preset.
+ * Easy Media — «Percorso»: grafite e avorio, un solo accento rosso elettrico dalla stella del logo,
+ * Space Grotesk per i titoli e Inter per i testi. Solo quello che theme.json non fa; sempre con i preset.
  */
 
-:root {
-	--em-orbita: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 600'%3E%3Cg fill='none' stroke='%232A303B'%3E%3Ccircle cx='300' cy='300' r='299'/%3E%3Ccircle cx='300' cy='300' r='220'/%3E%3Ccircle cx='300' cy='300' r='150'/%3E%3C/g%3E%3Cpath d='M300 236 312 288 364 300 312 312 300 364 288 312 236 300 288 288Z' fill='none' stroke='%23ED1C24' stroke-width='1.2'/%3E%3C/svg%3E");
-}
+/* ---------- Base ---------- */
 
-/* Titoli su più righe con le righe di lunghezza simile. */
 h1, h2 { text-wrap: balance; }
+p { text-wrap: pretty; }
 
-/* Link sottolineati a filo: il colore dei link è quello del testo. */
+@media (prefers-reduced-motion: no-preference) {
+	html { scroll-behavior: smooth; }
+}
+[id] { scroll-margin-top: 6rem; }
+
 a:where(:not(.wp-element-button)) {
 	text-decoration-thickness: 1px;
 	text-underline-offset: 0.2em;
 }
-a:where(:not(.wp-element-button)):hover { text-decoration-color: var(--wp--preset--color--stella); }
+a:where(:not(.wp-element-button)):hover { text-decoration-color: var(--wp--preset--color--primario); }
 
-/* Il logo è nero su trasparente: sul fondo notte diventa chiaro, la stella resta rossa. */
-.wp-block-site-logo { flex-shrink: 0; }
-.officina-intestazione .wp-block-site-logo img,
-.wp-block-site-logo img {
-	width: clamp(130px, 30vw, 170px);
-	max-width: none;
-	height: auto;
-	filter: invert(1) hue-rotate(180deg);
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+	outline: 2px solid var(--wp--preset--color--primario);
+	outline-offset: 3px;
 }
 
-/* Etichette piccole in Geist Mono. */
-.em-occhiello,
-.em-riga__numero {
-	font-family: var(--wp--preset--font-family--mono);
-	font-size: 0.75rem;
-	font-weight: 400;
-	letter-spacing: 0.08em;
+/* Sezioni chiare: avorio e inchiostro. I preset cambiano solo qui dentro, così testi, fili e bottoni seguono da soli.
+   Sul chiaro il rosso resta solo nei segni e nei bottoni, mai nel testo. */
+.em-chiara {
+	--wp--preset--color--testo: #16171B;
+	--wp--preset--color--testo-tenue: #59564F;
+	--wp--preset--color--bordo: #D3CCBF;
+	--wp--preset--color--superficie: #E7E1D5;
+	background-color: var(--wp--preset--color--avorio);
+	color: var(--wp--preset--color--testo);
+}
+.em-chiara :where(h1, h2, h3, h4) { color: var(--wp--preset--color--testo); }
+
+/* Etichetta piccola sopra i titoli, con un quadratino rosso. */
+.em-occhiello {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6em;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.8rem;
+	font-weight: 500;
+	letter-spacing: 0.12em;
 	text-transform: uppercase;
 	color: var(--wp--preset--color--testo-tenue);
 }
-
-/* Prima schermata: fondo notte e orbite a filo attorno alla stella. */
-.sezione-prima-schermata.em-orbita {
-	position: relative;
-	overflow: hidden;
-	min-height: min(88vh, 900px);
-	display: flex;
-	flex-direction: column;
-	justify-content: flex-end;
-	isolation: isolate;
-}
-.em-orbita::before,
-.em-orbita::after {
-	content: "";
-	position: absolute;
-	z-index: -1;
-	pointer-events: none;
-	width: min(110vw, 1100px);
-	aspect-ratio: 1;
-	right: -38vw;
-	top: -8vh;
-}
-.em-orbita::before { background: var(--em-orbita) center / contain no-repeat; }
-/* Il punto rosso sull'orbita esterna: un giro ogni 90 secondi. */
-.em-orbita::after {
-	background: radial-gradient(circle at 50% 0.5%, var(--wp--preset--color--stella) 0 5px, transparent 6px);
-	animation: em-giro 90s linear infinite;
-}
-@keyframes em-giro { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) { .em-orbita::after { animation: none; } }
-@media (min-width: 900px) {
-	.em-orbita::before,
-	.em-orbita::after { width: 62vw; right: -8vw; top: -10vh; }
-}
-.em-orbita h1 {
-	font-size: var(--wp--preset--font-size--enorme);
-	max-width: 13ch;
-}
-.em-orbita .officina-introduzione {
-	max-width: 44ch;
-	color: color-mix(in srgb, var(--wp--preset--color--testo) 80%, transparent);
-}
-
-/* Bottoni a pillola chiari con il punto rosso. */
-.wp-block-button:not(.is-style-outline) .wp-element-button {
-	display: inline-flex;
-	align-items: center;
-	gap: 0.75em;
-}
-.wp-block-button:not(.is-style-outline) .wp-element-button::after {
+.em-occhiello::before {
 	content: "";
 	width: 0.5em;
 	height: 0.5em;
-	border-radius: 50%;
-	background: var(--wp--preset--color--stella);
+	background: var(--wp--preset--color--primario);
 }
+
+/* Una parola in rosso nei titoli grandi su fondo scuro. */
+.em-accento { color: var(--wp--preset--color--primario); }
+
+/* ---------- Logo e intestazione ---------- */
+
+.wp-block-site-logo { flex-shrink: 0; }
+.wp-block-site-logo img {
+	width: clamp(120px, 28vw, 150px);
+	max-width: none;
+	height: auto;
+	/* Il logo è nero su trasparente: sul grafite diventa chiaro, la stella resta rossa. */
+	filter: invert(1) hue-rotate(180deg);
+}
+.wp-block-site-logo ~ .wp-block-site-title {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+
+.em-intestazione {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+	background: var(--wp--preset--color--sfondo);
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+.em-intestazione .wp-block-navigation {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.95rem;
+	font-weight: 500;
+}
+.em-intestazione .wp-block-navigation a { text-decoration: none; }
+.em-intestazione .wp-block-navigation a:hover { color: var(--wp--preset--color--primario); }
+.em-intestazione .wp-element-button { padding: 0.7em 1.2em; font-size: 0.9rem; }
+@media (max-width: 781px) {
+	/* Su telefono l'invito sta nella barra in basso, sempre visibile. */
+	.em-intestazione .em-intestazione__invito { display: none; }
+}
+
+/* ---------- Bottoni ---------- */
+
+.wp-block-button:not(.is-style-outline) .wp-element-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.6em;
+	background: var(--wp--preset--color--primario);
+	color: var(--wp--preset--color--su-primario);
+}
+.wp-block-button:not(.is-style-outline) .wp-element-button::after {
+	content: "→";
+	transition: transform 0.2s;
+}
+.wp-block-button:not(.is-style-outline) .wp-element-button:hover::after { transform: translateX(3px); }
 .wp-block-button.is-style-outline .wp-element-button {
-	border: 1px solid var(--wp--preset--color--bordo);
+	border: 1px solid color-mix(in srgb, var(--wp--preset--color--testo) 45%, transparent);
 	color: var(--wp--preset--color--testo);
 	background: transparent;
 }
 .wp-block-button.is-style-outline .wp-element-button:hover { border-color: var(--wp--preset--color--testo); }
 
-/* Foto in bianco e nero, sfumate verso il fondo notte. */
-.em-foto-notte { position: relative; overflow: hidden; border-radius: var(--wp--custom--raggio); }
-.em-foto-notte img {
-	display: block;
-	width: 100%;
-	aspect-ratio: 16 / 8;
-	object-fit: cover;
-	filter: grayscale(1) contrast(1.05) brightness(0.8);
+.em-link-freccia a {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 500;
+	text-decoration: none;
+	border-bottom: 1px solid var(--wp--preset--color--primario);
+	padding-bottom: 0.15em;
 }
-.em-foto-notte::after {
+
+/* ---------- Prima schermata ---------- */
+
+.em-apertura h1 {
+	font-size: clamp(2.3rem, 1rem + 3.6vw, 4.6rem);
+	max-width: 16ch;
+	overflow-wrap: normal;
+	word-break: normal;
+	margin-top: var(--wp--preset--spacing--20);
+}
+.em-apertura .officina-introduzione {
+	max-width: 46ch;
+	font-size: var(--wp--preset--font-size--medio);
+	color: color-mix(in srgb, var(--wp--preset--color--testo) 82%, transparent);
+}
+
+/* Il metodo in un'immagine: fotogrammi → reel → varianti dello stesso soggetto. Solo forme, nessuna foto. */
+.em-metodo-visual { margin: 0; }
+.em-mv {
+	display: grid;
+	grid-template-columns: 0.55fr 1fr 0.8fr;
+	gap: clamp(0.6rem, 1.4vw, 1.1rem);
+	align-items: start;
+}
+.em-mv__etichetta {
+	display: block;
+	margin-bottom: 0.5rem;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.72rem;
+	font-weight: 500;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	color: var(--wp--preset--color--testo-tenue);
+}
+/* Il soggetto: cerchio rosso e diagonale, ritagliato in modi diversi. */
+.em-soggetto {
+	display: block;
+	border-radius: 6px;
+	background:
+		radial-gradient(circle at var(--x, 66%) var(--y, 36%), var(--wp--preset--color--primario) 0 var(--r, 22%), transparent calc(var(--r, 22%) + 0.5%)),
+		linear-gradient(var(--a, 162deg), var(--wp--preset--color--avorio) 0 57%, #2C2D34 57%);
+}
+.em-soggetto--a { --x: 40%; --y: 45%; --r: 30%; }
+.em-soggetto--b { --x: 80%; --y: 30%; --r: 18%; --a: 150deg; }
+.em-soggetto--c { --x: 55%; --y: 60%; --r: 38%; --a: 175deg; }
+.em-soggetto--inverso {
+	--x: 50%; --y: 42%; --r: 26%;
+	background:
+		radial-gradient(circle at var(--x) var(--y), var(--wp--preset--color--primario) 0 var(--r), transparent calc(var(--r) + 0.5%)),
+		linear-gradient(162deg, #2C2D34 0 57%, var(--wp--preset--color--avorio) 57%);
+}
+.em-mv__fotogrammi { display: grid; gap: 0.5rem; padding-top: 2.5rem; }
+.em-mv__fg { aspect-ratio: 4 / 3; outline: 1px solid var(--wp--preset--color--bordo); outline-offset: 3px; }
+.em-mv__schermo {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	aspect-ratio: 9 / 16;
+	padding: 0.55rem;
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: 16px;
+	background: var(--wp--preset--color--superficie);
+}
+.em-soggetto--reel { flex: 1; --x: 60%; --y: 32%; --r: 24%; }
+.em-mv__avanzamento {
+	position: relative;
+	display: block;
+	height: 3px;
+	border-radius: 2px;
+	overflow: hidden;
+	background: color-mix(in srgb, var(--wp--preset--color--testo) 22%, transparent);
+}
+.em-mv__avanzamento::after {
 	content: "";
 	position: absolute;
 	inset: 0;
-	background: linear-gradient(180deg, transparent 45%, color-mix(in srgb, var(--wp--preset--color--sfondo) 85%, transparent));
-	pointer-events: none;
+	width: 40%;
+	background: var(--wp--preset--color--testo);
 }
-@media (max-width: 600px) { .em-foto-notte img { aspect-ratio: 4 / 3; } }
-
-/* La stella a quattro punte del logo: segno di elenco e separatore. */
-:root {
-	--em-stella: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.8 7.6 16.4 11.2 24 12C16.4 12.8 12.8 16.4 12 24C11.2 16.4 7.6 12.8 0 12C7.6 11.2 11.2 7.6 12 0Z'/%3E%3C/svg%3E");
+.em-mv__varianti { display: grid; gap: 0.6rem; padding-top: 4.5rem; }
+.em-mv__var {
+	display: grid;
+	grid-template-columns: 2.6rem 1fr;
+	gap: 0.5rem;
+	align-items: center;
+	padding: 0.4rem;
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: 8px;
+	background: var(--wp--preset--color--superficie);
+}
+.em-mv__var .em-soggetto { aspect-ratio: 1; border-radius: 4px; }
+.em-mv__var i {
+	display: block;
+	height: 0.35rem;
+	border-radius: 2px;
+	background: color-mix(in srgb, var(--wp--preset--color--testo) 45%, transparent);
+	box-shadow: 0 0.6rem 0 color-mix(in srgb, var(--wp--preset--color--testo) 20%, transparent);
+	margin-bottom: 0.6rem;
+}
+.em-mv__var--2 i { width: 70%; }
+.em-mv__var--3 i { width: 85%; }
+.em-mv__didascalia {
+	margin-top: var(--wp--preset--spacing--30);
+	max-width: 46ch;
+	font-size: 0.8rem;
+	color: var(--wp--preset--color--testo-tenue);
+}
+/* Movimento in due soli punti: il reel che avanza e la variante in prova che si accende. Cambi di 0,4 secondi. */
+@media (prefers-reduced-motion: no-preference) {
+	.em-mv__avanzamento::after { animation: em-avanza 6s linear infinite; }
+	.em-mv__var { animation: em-prova 6s infinite; }
+	.em-mv__var--2 { animation-delay: 2s; }
+	.em-mv__var--3 { animation-delay: 4s; }
+}
+@keyframes em-avanza { from { width: 0; } to { width: 100%; } }
+@keyframes em-prova {
+	0%, 30% { border-color: var(--wp--preset--color--primario); transform: translateX(-4px); }
+	37%, 93% { border-color: var(--wp--preset--color--bordo); transform: none; }
+	100% { border-color: var(--wp--preset--color--primario); transform: translateX(-4px); }
+}
+/* Su telefono prima il testo e il bottone; il visual dopo, più piccolo e senza la colonna dei fotogrammi. */
+@media (max-width: 781px) {
+	.em-metodo-visual { max-width: 21rem; margin-top: var(--wp--preset--spacing--30); }
+	.em-mv { grid-template-columns: 1fr 1fr; }
+	.em-mv__fotogrammi { display: none; }
+	.em-mv__varianti { padding-top: 1.5rem; }
 }
 
-.is-style-stella {
+/* ---------- Progetti ---------- */
+
+.em-progetto {
+	padding-top: var(--wp--preset--spacing--50);
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+.em-progetto + .em-progetto { margin-top: var(--wp--preset--spacing--50); }
+.em-progetto h3 { font-size: var(--wp--preset--font-size--molto-grande); margin: 0.25rem 0 0; }
+.em-progetto__settore { color: var(--wp--preset--color--testo-tenue); }
+
+/* Pannello tipografico del progetto: nome, canali e il motivo a cerchio. */
+.em-pannello {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	min-height: 18rem;
+	aspect-ratio: 4 / 3;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	border-radius: var(--wp--custom--raggio);
+	background: #16171B;
+	color: #F1ECE2;
+	overflow: hidden;
+}
+.em-pannello::after {
+	content: "";
+	position: absolute;
+	right: -12%;
+	top: -18%;
+	width: 55%;
+	aspect-ratio: 1;
+	border-radius: 50%;
+	border: 1px solid #3A3B43;
+	box-shadow: inset 0 0 0 2.2rem #16171B, inset 0 0 0 2.25rem #3A3B43;
+}
+.em-pannello__nome {
+	position: relative;
+	z-index: 1;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(2rem, 1rem + 3.5vw, 3.75rem);
+	font-weight: 500;
+	letter-spacing: -0.035em;
+	line-height: 0.95;
+	max-width: 9ch;
+}
+.em-pannello__canali {
+	position: relative;
+	z-index: 1;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+	margin: 0;
+	padding: 0;
 	list-style: none;
-	padding-left: 0;
 }
-.is-style-stella > li {
-	position: relative;
-	padding-left: 1.75em;
+.em-pannello__canali li {
+	padding: 0.3em 0.75em;
+	border: 1px solid #4A4B53;
+	border-radius: 999px;
+	font-size: 0.78rem;
 }
-.is-style-stella > li::before {
-	content: "";
-	position: absolute;
-	left: 0;
-	top: 0.3em;
-	width: 0.85em;
-	height: 0.85em;
-	background: var(--wp--preset--color--stella);
-	-webkit-mask: var(--em-stella) center / contain no-repeat;
-	mask: var(--em-stella) center / contain no-repeat;
+.em-pannello__canali li:first-child { border-color: #FF3B45; }
+
+/* Scheda: obiettivo, scelta, risultato in righe. */
+.em-voce {
+	display: grid;
+	grid-template-columns: 8.5rem minmax(0, 1fr);
+	gap: 0.25rem 1rem;
+	padding: 0.9rem 0;
+	margin: 0 !important;
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+.em-voce__nome {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.8rem;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+	padding-top: 0.2em;
+}
+@media (max-width: 600px) {
+	.em-voce { grid-template-columns: 1fr; }
+}
+/* Progetti alterni: il pannello passa a destra. */
+@media (min-width: 782px) {
+	.em-progetto--destra { flex-direction: row-reverse; }
 }
 
-.wp-block-separator.is-style-stella {
-	border: 0;
-	height: 1.25rem;
+/* ---------- Servizi ---------- */
+
+.em-servizi-griglia { gap: 0 !important; border-top: 1px solid var(--wp--preset--color--bordo); }
+.em-servizio {
+	padding: var(--wp--preset--spacing--40) var(--wp--preset--spacing--30) var(--wp--preset--spacing--40) 0;
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+.em-servizio > * { margin-block: 0; }
+.em-servizio > * + * { margin-top: 0.75rem; }
+.em-servizio h3 { font-size: var(--wp--preset--font-size--grande); }
+.em-servizio__numero {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.85rem;
+	color: var(--wp--preset--color--primario);
+}
+.em-esempio {
+	padding-left: 0.9rem;
+	border-left: 2px solid var(--wp--preset--color--primario);
+	font-size: var(--wp--preset--font-size--piccolo);
+	color: var(--wp--preset--color--testo-tenue);
+}
+.em-esempio strong { color: var(--wp--preset--color--testo); font-weight: 600; }
+@media (min-width: 782px) {
+	.em-servizio:nth-child(even) { padding-left: var(--wp--preset--spacing--40); border-left: 1px solid var(--wp--preset--color--bordo); }
+	.em-servizi-testa { position: sticky; top: 7rem; }
+}
+
+/* Dove lavora l'AI: etichetta piccola. */
+.em-ai {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45em;
+	padding: 0.25em 0.7em;
+	border-radius: 999px;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.72rem;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	background: #16171B;
+	color: #F1ECE2;
+}
+.em-ai::before {
+	content: "";
+	width: 0.45em;
+	height: 0.45em;
+	border-radius: 50%;
+	background: #FF3B45;
+}
+
+/* ---------- Metodo ---------- */
+
+.em-passi { counter-reset: passo; gap: var(--wp--preset--spacing--30) !important; }
+.em-passo {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding-top: var(--wp--preset--spacing--30);
+	border-top: 2px solid var(--wp--preset--color--testo);
+}
+.em-passo > * { margin: 0 !important; }
+.em-passo__numero {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(2.5rem, 1.5rem + 3vw, 4rem);
+	font-weight: 500;
+	letter-spacing: -0.04em;
+	line-height: 1;
+}
+.em-passo h3 { font-size: var(--wp--preset--font-size--medio); }
+.em-ricevi {
+	margin-top: auto !important;
+	padding: 0.9rem 1rem;
+	border-radius: var(--wp--custom--raggio);
+	background: var(--wp--preset--color--superficie);
+	font-size: var(--wp--preset--font-size--piccolo);
+}
+.em-ricevi strong {
+	display: block;
+	margin-bottom: 0.2rem;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.75rem;
+	letter-spacing: 0.1em;
+	text-transform: uppercase;
+}
+/* Il secondo e il quarto passo scendono un poco: ritmo asimmetrico. */
+@media (min-width: 1024px) {
+	.em-passo:nth-child(even) { margin-top: var(--wp--preset--spacing--50) !important; }
+}
+
+/* ---------- Contatti e modulo ---------- */
+
+.em-contatti .em-foto-uffici img {
+	border-radius: var(--wp--custom--raggio);
+	aspect-ratio: 16 / 10;
+	object-fit: cover;
+	filter: grayscale(1) contrast(1.05);
+}
+.em-modulo {
+	padding: clamp(1.25rem, 3vw, 2.25rem);
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: var(--wp--custom--raggio);
+	background: var(--wp--preset--color--superficie);
+}
+.wpcf7 form p { margin: 0 0 1.1rem; }
+.wpcf7 label {
+	display: block;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.9rem;
+	font-weight: 500;
+}
+.wpcf7 :is(input[type="text"], input[type="email"], textarea) {
+	display: block;
 	width: 100%;
-	max-width: none;
-	background:
-		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) left center / calc(50% - 1.25rem) 1px no-repeat,
-		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) right center / calc(50% - 1.25rem) 1px no-repeat;
-	position: relative;
-	opacity: 1;
+	margin-top: 0.4rem;
+	padding: 0.8em 0.9em;
+	border: 1px solid var(--wp--preset--color--bordo);
+	border-radius: 6px;
+	background: var(--wp--preset--color--sfondo);
+	color: var(--wp--preset--color--testo);
+	font: inherit;
+	font-family: var(--wp--preset--font-family--testo);
+	font-size: 1rem;
 }
-.wp-block-separator.is-style-stella::after {
-	content: "";
-	position: absolute;
-	left: 50%;
-	top: 0;
-	width: 1.25rem;
-	height: 1.25rem;
-	transform: translateX(-50%);
-	background: var(--wp--preset--color--stella);
-	-webkit-mask: var(--em-stella) center / contain no-repeat;
-	mask: var(--em-stella) center / contain no-repeat;
+.wpcf7 textarea { min-height: 7.5rem; resize: vertical; }
+.wpcf7 ::placeholder { color: var(--wp--preset--color--testo-tenue); opacity: 1; }
+.wpcf7 :is(input, textarea):focus { border-color: var(--wp--preset--color--testo); }
+.wpcf7 .wpcf7-acceptance label { font-family: var(--wp--preset--font-family--testo); font-weight: 400; }
+.wpcf7 input[type="checkbox"] { accent-color: var(--wp--preset--color--primario); width: 1.1rem; height: 1.1rem; vertical-align: -0.2em; margin-right: 0.4rem; }
+.wpcf7 input[type="submit"] {
+	padding: 0.9em 1.6em;
+	border: 0;
+	border-radius: 999px;
+	background: var(--wp--preset--color--primario);
+	color: var(--wp--preset--color--su-primario);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1rem;
+	font-weight: 600;
+	cursor: pointer;
 }
+.wpcf7 input[type="submit"]:disabled { opacity: 0.5; cursor: not-allowed; }
+.wpcf7 .wpcf7-not-valid-tip { color: #FF8A90; font-size: 0.85rem; margin-top: 0.3rem; }
+.wpcf7 form .wpcf7-response-output { margin: 1rem 0 0; padding: 0.8rem 1rem; border-radius: 6px; }
 
-/* «Dal 1997»: anno grande, sottile, rosso. */
+/* ---------- Piede ---------- */
+
+.em-piede .em-piede__frase { color: var(--wp--preset--color--testo-tenue); max-width: 30ch; }
+.em-piede__pagine { list-style: none; padding: 0; }
+.em-piede__pagine li + li { margin-top: 0.35rem; }
+
+/* ---------- Pagine interne (Chi siamo, Servizi, Contatti) ---------- */
+
 .em-anno {
 	font-family: var(--wp--preset--font-family--titoli);
-	font-weight: 300;
+	font-weight: 500;
 	font-size: var(--wp--preset--font-size--enorme);
 	letter-spacing: -0.04em;
 	line-height: 1;
-	color: var(--wp--preset--color--stella);
+	color: var(--wp--preset--color--primario);
 	margin-bottom: 0;
 }
 
-/* Servizi come righe numerate tra fili sottili. */
 .em-righe {
 	margin-top: var(--wp--preset--spacing--50);
 	border-top: 1px solid var(--wp--preset--color--bordo);
@@ -191,15 +516,18 @@ a:where(:not(.wp-element-button)):hover { text-decoration-color: var(--wp--prese
 	border-bottom: 1px solid var(--wp--preset--color--bordo);
 }
 .em-riga > * { margin: 0; }
-.em-riga h3 { font-size: var(--wp--preset--font-size--grande); transition: color 0.2s; }
+.em-riga h3 { font-size: var(--wp--preset--font-size--grande); }
 .em-riga > p:last-child { color: var(--wp--preset--color--testo-tenue); }
-.em-riga:hover h3 { color: var(--wp--preset--color--stella); }
+.em-riga__numero {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.85rem;
+	color: var(--wp--preset--color--primario);
+}
 @media (max-width: 781px) {
 	.em-riga { grid-template-columns: 3rem minmax(0, 1fr); }
 	.em-riga > p:last-child { grid-column: 2; }
 }
 
-/* Striscia dei volti del team e schede delle persone. */
 .em-volti { gap: 0.5rem; }
 .em-volti .wp-block-image { margin: 0; width: calc((100% - 3rem) / 7); }
 .em-volti img,
@@ -209,31 +537,313 @@ a:where(:not(.wp-element-button)):hover { text-decoration-color: var(--wp--prese
 	object-fit: cover;
 	width: 100%;
 	height: auto;
+	filter: grayscale(1);
+	transition: filter 0.3s;
 }
+.em-volti .wp-block-image:hover img,
+.em-persona:hover .em-persona__foto img { filter: none; }
 .em-persona { text-align: center; }
 .em-persona__foto { max-width: 9rem; margin: 0 auto var(--wp--preset--spacing--20); }
 .em-persona h3 { font-size: var(--wp--preset--font-size--medio); margin: 0; }
 .em-persona__ruolo { color: var(--wp--preset--color--testo-tenue); font-size: var(--wp--preset--font-size--piccolo); margin-top: 0.25rem; }
 @media (max-width: 600px) {
 	.em-volti .wp-block-image { width: calc((100% - 2rem) / 5); }
-}
-@media (max-width: 600px) {
 	.em-team__griglia { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
 	.em-persona__foto { max-width: 6.5rem; }
 }
 
-/* Volti del team in scala di grigi, a colori sotto il puntatore. */
-.em-volti img,
-.em-persona__foto img { filter: grayscale(1); transition: filter 0.3s; }
-.em-volti .wp-block-image:hover img,
-.em-persona:hover .em-persona__foto img { filter: none; }
-
-/* Il logo contiene già il nome: il titolo del sito accanto resta solo per i lettori di schermo. */
-.wp-block-site-logo ~ .wp-block-site-title {
+/* Stile «Stella» per elenchi e separatori (registrato in functions.php). */
+:root {
+	--em-stella: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 0C12.8 7.6 16.4 11.2 24 12C16.4 12.8 12.8 16.4 12 24C11.2 16.4 7.6 12.8 0 12C7.6 11.2 11.2 7.6 12 0Z'/%3E%3C/svg%3E");
+}
+.is-style-stella { list-style: none; padding-left: 0; }
+.is-style-stella > li { position: relative; padding-left: 1.75em; }
+.is-style-stella > li::before {
+	content: "";
 	position: absolute;
-	width: 1px;
-	height: 1px;
-	overflow: hidden;
-	clip: rect(0 0 0 0);
-	white-space: nowrap;
+	left: 0;
+	top: 0.3em;
+	width: 0.85em;
+	height: 0.85em;
+	background: var(--wp--preset--color--primario);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}
+.wp-block-separator.is-style-stella {
+	border: 0;
+	height: 1.25rem;
+	width: 100%;
+	max-width: none;
+	position: relative;
+	opacity: 1;
+	background:
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) left center / calc(50% - 1.25rem) 1px no-repeat,
+		linear-gradient(var(--wp--preset--color--bordo), var(--wp--preset--color--bordo)) right center / calc(50% - 1.25rem) 1px no-repeat;
+}
+.wp-block-separator.is-style-stella::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	top: 0;
+	width: 1.25rem;
+	height: 1.25rem;
+	transform: translateX(-50%);
+	background: var(--wp--preset--color--primario);
+	-webkit-mask: var(--em-stella) center / contain no-repeat;
+	mask: var(--em-stella) center / contain no-repeat;
+}
+
+/* ---------- Pagine interne: apertura, fasce, obiettivi ---------- */
+
+.sezione-intestazione-pagina h1 {
+	font-size: clamp(2.4rem, 1rem + 4.4vw, 5.5rem);
+	max-width: 14ch;
+	overflow-wrap: normal;
+}
+.sezione-intestazione-pagina .officina-introduzione {
+	max-width: 52ch;
+	font-size: var(--wp--preset--font-size--medio);
+	color: color-mix(in srgb, var(--wp--preset--color--testo) 82%, transparent);
+}
+.em-titolo-due-righe { max-width: 16ch; }
+
+/* Foto vera a tutta larghezza, in bianco e nero, alta al massimo due terzi dello schermo. */
+.em-fascia-foto { margin-block: 0 !important; }
+.em-fascia-foto img {
+	display: block;
+	width: 100%;
+	height: min(66vh, 720px);
+	object-fit: cover;
+	filter: grayscale(1) contrast(1.05) brightness(0.85);
+}
+@media (max-width: 600px) { .em-fascia-foto img { height: 52vh; } }
+
+/* Righe obiettivo → servizio, tutta la riga è il link. */
+.em-obiettivi { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--wp--preset--color--bordo); }
+.em-obiettivi li { border-bottom: 1px solid var(--wp--preset--color--bordo); }
+.em-obiettivi a {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 2rem;
+	gap: 0.5rem 2rem;
+	align-items: baseline;
+	padding: var(--wp--preset--spacing--40) 0;
+	text-decoration: none;
+	color: inherit;
+}
+.em-obiettivi__se { font-size: var(--wp--preset--font-size--medio); color: var(--wp--preset--color--testo-tenue); }
+.em-obiettivi__servizio {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: var(--wp--preset--font-size--grande);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+}
+.em-obiettivi__freccia { color: var(--wp--preset--color--primario); font-size: 1.5rem; transition: transform 0.2s; }
+.em-obiettivi a:hover .em-obiettivi__servizio,
+.em-obiettivi a:focus-visible .em-obiettivi__servizio { text-decoration: underline; text-decoration-color: var(--wp--preset--color--primario); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
+.em-obiettivi a:hover .em-obiettivi__freccia { transform: translateX(4px); }
+@media (max-width: 781px) {
+	.em-obiettivi a { grid-template-columns: minmax(0, 1fr) 2rem; }
+	.em-obiettivi__se { grid-column: 1 / -1; font-size: var(--wp--preset--font-size--normale); }
+}
+
+/* Schede servizio della home e della panoramica: la prima è più grande. */
+.em-schede {
+	display: grid;
+	grid-template-columns: repeat(6, minmax(0, 1fr));
+	gap: 1px;
+	background: var(--wp--preset--color--bordo);
+	border: 1px solid var(--wp--preset--color--bordo);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.em-schede > li { grid-column: span 3; background: var(--wp--preset--color--sfondo); }
+.em-schede > li:first-child { grid-column: span 4; grid-row: span 2; }
+.em-schede > li:nth-child(2) { grid-column: span 2; }
+.em-schede > li:nth-child(3) { grid-column: span 2; }
+.em-schede a {
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	height: 100%;
+	padding: clamp(1.25rem, 3vw, 2.25rem);
+	color: inherit;
+	text-decoration: none;
+	transition: background-color 0.2s;
+}
+.em-schede a:hover { background: var(--wp--preset--color--superficie); }
+.em-schede__numero { font-family: var(--wp--preset--font-family--titoli); font-size: 0.85rem; color: var(--wp--preset--color--primario); }
+.em-schede__titolo {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: var(--wp--preset--font-size--grande);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+}
+.em-schede > li:first-child .em-schede__titolo { font-size: var(--wp--preset--font-size--molto-grande); }
+.em-schede__testo { color: var(--wp--preset--color--testo-tenue); }
+.em-schede__vai { margin-top: auto; font-family: var(--wp--preset--font-family--titoli); font-weight: 500; }
+.em-schede__vai::after { content: " →"; color: var(--wp--preset--color--primario); }
+@media (max-width: 781px) {
+	.em-schede { grid-template-columns: 1fr; }
+	.em-schede > li,
+	.em-schede > li:first-child,
+	.em-schede > li:nth-child(2),
+	.em-schede > li:nth-child(3) { grid-column: auto; grid-row: auto; }
+}
+
+/* Richiamo testuale grande. */
+.em-richiamo a {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: var(--wp--preset--font-size--molto-grande);
+	font-weight: 500;
+	letter-spacing: -0.03em;
+	text-decoration: none;
+	border-bottom: 2px solid var(--wp--preset--color--primario);
+}
+.em-richiamo a::after { content: " →"; color: var(--wp--preset--color--primario); }
+.em-chiara .em-richiamo a::after { color: inherit; }
+
+/* Passaggi compatti del metodo (home e pagine servizio). */
+.em-passi-righe { list-style: none; margin: 0; padding: 0; counter-reset: passo; }
+.em-passi-righe li {
+	counter-increment: passo;
+	display: grid;
+	grid-template-columns: 3.5rem minmax(0, 1fr);
+	gap: 0.25rem 1rem;
+	padding: var(--wp--preset--spacing--30) 0;
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+.em-passi-righe li::before {
+	content: counter(passo, decimal-leading-zero);
+	grid-row: span 2;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.6rem;
+	font-weight: 500;
+	line-height: 1.1;
+}
+.em-passi-righe strong { font-family: var(--wp--preset--font-family--titoli); font-weight: 500; font-size: var(--wp--preset--font-size--medio); }
+
+/* Invito finale. */
+.em-invito h2 { font-size: var(--wp--preset--font-size--enorme); max-width: 14ch; }
+
+/* ---------- Progetti: griglia editoriale ---------- */
+
+.em-griglia-progetti {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	gap: var(--wp--preset--spacing--40) var(--wp--preset--spacing--30);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+.em-griglia-progetti > li { grid-column: span 5; }
+.em-griglia-progetti > li:first-child { grid-column: span 7; grid-row: span 2; }
+.em-griglia-progetti > li:nth-child(3) { margin-top: 0; }
+.em-card { display: block; color: inherit; text-decoration: none; }
+.em-card .em-pannello { min-height: 0; transition: transform 0.25s; }
+.em-griglia-progetti > li:first-child .em-pannello { aspect-ratio: 4 / 4.2; }
+.em-card:hover .em-pannello { transform: translateY(-4px); }
+.em-card__nome {
+	display: block;
+	margin-top: 1rem;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: var(--wp--preset--font-size--grande);
+	font-weight: 500;
+	letter-spacing: -0.02em;
+}
+.em-card:hover .em-card__nome,
+.em-card:focus-visible .em-card__nome { text-decoration: underline; text-decoration-color: var(--wp--preset--color--primario); text-underline-offset: 0.2em; }
+.em-card__settore { display: block; margin-top: 0.2rem; font-size: var(--wp--preset--font-size--piccolo); color: var(--wp--preset--color--testo-tenue); }
+.em-card__riga { display: block; margin-top: 0.5rem; max-width: 46ch; }
+@media (max-width: 781px) {
+	.em-griglia-progetti { grid-template-columns: 1fr; }
+	.em-griglia-progetti > li,
+	.em-griglia-progetti > li:first-child { grid-column: auto; grid-row: auto; }
+}
+
+/* ---------- Case study ---------- */
+
+.em-pannello--grande { aspect-ratio: 16 / 10; }
+.em-caso-testa { margin-top: var(--wp--preset--spacing--50) !important; }
+.em-caso-blocco + .em-caso-blocco { margin-top: var(--wp--preset--spacing--50); padding-top: var(--wp--preset--spacing--50); border-top: 1px solid var(--wp--preset--color--bordo); }
+.em-caso-blocco h2 { font-size: var(--wp--preset--font-size--grande); }
+.em-caso-blocco p { font-size: var(--wp--preset--font-size--medio); max-width: 60ch; }
+
+.em-materiali {
+	display: grid;
+	grid-template-columns: 0.75fr 1fr 1.25fr;
+	gap: var(--wp--preset--spacing--30);
+	align-items: start;
+	margin-top: var(--wp--preset--spacing--40);
+}
+.em-slot { margin: 0; }
+.em-slot video,
+.em-slot img { display: block; width: 100%; height: auto; border-radius: 12px; background: var(--wp--preset--color--superficie); }
+.em-slot--reel video,
+.em-slot--reel img { aspect-ratio: 9 / 16; object-fit: cover; }
+.em-slot__vuoto {
+	display: grid;
+	place-items: center;
+	padding: 1rem;
+	text-align: center;
+	font-size: var(--wp--preset--font-size--piccolo);
+	color: var(--wp--preset--color--testo-tenue);
+	border: 1px dashed var(--wp--preset--color--bordo);
+	border-radius: 12px;
+}
+.em-slot--reel .em-slot__vuoto { aspect-ratio: 9 / 16; }
+.em-slot--annuncio .em-slot__vuoto { aspect-ratio: 4 / 5; }
+.em-slot--landing .em-slot__vuoto { aspect-ratio: 4 / 3; }
+.em-slot figcaption { margin-top: 0.6rem; font-family: var(--wp--preset--font-family--titoli); font-size: 0.85rem; }
+@media (max-width: 781px) {
+	/* Su telefono il reel occupa la larghezza utile, per leggerlo bene. */
+	.em-materiali { grid-template-columns: 1fr; }
+	.em-slot--reel { max-width: 22rem; }
+}
+
+/* ---------- Stati del modulo ---------- */
+
+.wpcf7 form .wpcf7-response-output { border: 1px solid var(--wp--preset--color--bordo); font-size: 0.95rem; }
+.wpcf7 form.sent .wpcf7-response-output { border-color: var(--wp--preset--color--testo); background: color-mix(in srgb, var(--wp--preset--color--testo) 8%, transparent); }
+.wpcf7 form.sent .wpcf7-response-output::before { content: "✓ "; color: var(--wp--preset--color--primario); font-weight: 700; }
+.wpcf7 form:is(.invalid, .unaccepted, .failed, .spam, .aborted) .wpcf7-response-output { border-color: var(--wp--preset--color--primario); }
+.wpcf7 form.submitting input[type="submit"] { opacity: 0.6; cursor: progress; }
+.wpcf7 .wpcf7-spinner { background-color: var(--wp--preset--color--testo-tenue); }
+.wpcf7 .wpcf7-not-valid { border-color: var(--wp--preset--color--primario) !important; }
+
+
+/* Nelle sezioni a larghezza vincolata gli elementi con larghezza massima restano allineati a sinistra della colonna, non al centro. */
+:where(.sezione-intestazione-pagina, .em-invito, .sezione-richiamo-progetti, .sezione-materiali, .sezione-mappa, .em-team) > :is(h1, h2, p, .wp-block-buttons) {
+	margin-left: max(0px, calc((100% - 1200px) / 2)) !important;
+	margin-right: auto !important;
+}
+
+/* Il pannello si stacca anche dal fondo grafite. */
+.em-pannello { background: #1D1E24; border: 1px solid #34353C; }
+.em-slot__vuoto { border-color: #5A5B63; }
+.em-pannello { width: 100%; box-sizing: border-box; }
+.em-pannello--grande { min-height: 0; }
+@media (max-width: 781px) {
+	.em-pannello { min-height: 0; aspect-ratio: 4 / 3.4; }
+}
+
+/* Menu a tutto schermo su telefono: voci grandi, a sinistra. */
+.wp-block-navigation__responsive-container.is-menu-open {
+	background: var(--wp--preset--color--sfondo) !important;
+	color: var(--wp--preset--color--testo) !important;
+}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+	align-items: flex-start !important;
+	padding-top: 4rem;
+}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
+	align-items: flex-start !important;
+	gap: 1.25rem !important;
+}
+.wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item__content {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 2.25rem;
+	font-weight: 500;
+	letter-spacing: -0.03em;
 }
