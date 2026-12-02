@@ -16,6 +16,8 @@ Approvata da Francesco il 2026-12-01.
 - 2026-12-01: esperienza scritta come «dal 1997», senza numero di anni (Francesco).
 - 2026-12-01: Chi siamo con il team del sito attuale, 13 persone con nome, ruolo e foto: confermato aggiornato (Francesco).
 - 2026-12-01: atmosfera non indicata, la propone Claude partendo dal logo; serve l'ok di una persona prima della fase 2.
+- 2026-12-02: ruoli del team presi dal sito attuale (Cristina «Amministrazione» ricavato dalla descrizione); da far rileggere a Francesco con la bozza.
+- 2026-12-02: testi dei servizi riscritti dalle descrizioni del brief, senza aggiunte; «Social Media Ads» = Facebook e Instagram.
 - Blog, loghi dei clienti, certificazioni e recensioni del sito attuale: nessuna scelta. [DA CHIEDERE] a Lara prima di `pubblica`: con il nuovo sito gli articoli del blog spariscono.
 
 ## Dal sito attuale (https://easy-media.it/, letto il 2026-12-01)

@@ -62,3 +62,92 @@ h1, h2, h3, h4, h5, h6,
 	-webkit-mask: var(--em-stella) center / contain no-repeat;
 	mask: var(--em-stella) center / contain no-repeat;
 }
+
+/* Occhiello sopra il titolo della prima schermata e anno grande «Dal 1997». */
+.em-occhiello {
+	font-size: var(--wp--preset--font-size--piccolo);
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	font-weight: 600;
+}
+.em-anno {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-stretch: 125%;
+	font-weight: 800;
+	font-size: var(--wp--preset--font-size--enorme);
+	line-height: 1;
+	color: var(--wp--preset--color--stella);
+	margin-bottom: 0;
+}
+
+/* Servizi come righe numerate: numero, titolo, descrizione. */
+.em-righe {
+	margin-top: var(--wp--preset--spacing--50);
+	border-top: 1px solid currentColor;
+}
+.em-riga {
+	display: grid;
+	grid-template-columns: 4rem minmax(0, 1fr) minmax(0, 1.3fr);
+	gap: var(--wp--preset--spacing--30) var(--wp--preset--spacing--40);
+	align-items: baseline;
+	padding: var(--wp--preset--spacing--40) 0;
+	border-bottom: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+}
+.em-riga > * { margin: 0; }
+.em-riga__numero {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-stretch: 125%;
+	font-weight: 800;
+	position: relative;
+}
+/* Il punto rosso sul servizio sotto il puntatore. */
+.em-riga__numero::after {
+	content: "";
+	display: inline-block;
+	width: 0.45em;
+	height: 0.45em;
+	margin-left: 0.35em;
+	border-radius: 50%;
+	background: var(--wp--preset--color--stella);
+	opacity: 0;
+	transition: opacity 0.2s;
+}
+.em-riga:hover .em-riga__numero::after { opacity: 1; }
+@media (max-width: 781px) {
+	.em-riga { grid-template-columns: 3rem minmax(0, 1fr); }
+	.em-riga > p:last-child { grid-column: 2; }
+}
+
+/* Striscia dei volti del team e schede delle persone. */
+.em-volti { gap: 0.5rem; }
+.em-volti .wp-block-image { margin: 0; width: calc((100% - 3rem) / 7); }
+.em-volti img,
+.em-persona__foto img {
+	border-radius: 50%;
+	aspect-ratio: 1;
+	object-fit: cover;
+	width: 100%;
+	height: auto;
+}
+.em-persona { text-align: center; }
+.em-persona__foto { max-width: 9rem; margin: 0 auto var(--wp--preset--spacing--20); }
+.em-persona h3 { font-size: var(--wp--preset--font-size--medio); margin: 0; }
+.em-persona__ruolo { color: var(--wp--preset--color--testo-tenue); font-size: var(--wp--preset--font-size--piccolo); margin-top: 0.25rem; }
+@media (max-width: 600px) {
+	.em-volti .wp-block-image { width: calc((100% - 2rem) / 5); }
+}
+@media (max-width: 600px) {
+	.em-team__griglia { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+	.em-persona__foto { max-width: 6.5rem; }
+}
+
+/* Il logo contiene già il nome: il titolo del sito accanto resta solo per i lettori di schermo. */
+.wp-block-site-logo ~ .wp-block-site-title {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+	white-space: nowrap;
+}
+.wp-block-site-logo img { width: 170px; height: auto; }
