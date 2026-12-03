@@ -64,12 +64,12 @@ p { text-wrap: pretty; }
 .pn-mosaico > * { margin: 0 !important; }
 .pn-tessera.wp-block-cover { min-height: 0 !important; height: 100%; padding: 1.25rem 1.4rem; overflow: hidden; }
 .pn-tessera--grande { grid-column: span 2; grid-row: span 2; }
-.pn-tessera--grande .wp-block-cover__image-background { object-position: 50% 80%; }
+.pn-tessera--grande .wp-block-cover__image-background { object-position: 50% 55%; }
 .pn-tessera--larga { grid-column: 1 / -1; }
-.pn-tessera--larga .wp-block-cover__image-background { object-position: 50% 62%; }
+.pn-tessera--larga .wp-block-cover__image-background { object-position: 50% 60%; }
 .pn-tessera .wp-block-cover__image-background { transition: transform .6s ease; }
 .pn-tessera:hover .wp-block-cover__image-background, .pn-tessera:focus-within .wp-block-cover__image-background { transform: scale(1.04); }
-.pn-tessera::after { content: ""; position: absolute; inset: 45% 0 0; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.55)); pointer-events: none; z-index: 1; }
+.pn-tessera::after { content: ""; position: absolute; inset: 50% 0 0; background: linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.68)); pointer-events: none; z-index: 1; }
 .pn-tessera .wp-block-cover__inner-container { position: static; z-index: 2; }
 .pn-tessera__etichetta { margin: 0; position: relative; z-index: 2; }
 .pn-tessera__etichetta a { color: #fff; text-decoration: none; font-size: .85rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }

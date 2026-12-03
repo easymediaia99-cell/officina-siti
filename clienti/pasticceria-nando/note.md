@@ -22,6 +22,18 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
   - sito-05.jpg ← https://www.instagram.com/pasticcerianando/p/DOX_8IijLYP/ (torte mousse in vetrina, 09/09/2025)
   - sito-06.jpg ← https://www.instagram.com/pasticcerianando/p/DOVPyi-jMyi/ (torta «mimosa» per un matrimonio, 07/09/2025)
   - sito-07.jpg ← https://www.instagram.com/pasticcerianando/p/DOLt17jDOPi/ (torta a due piani con rose, 04/09/2025)
+- Foto di repertorio, Pexels (licenza libera), scaricate il 2026-12-03 al posto di quelle di Instagram su richiesta di Lara; in pagina come materiali/web/pr-01…11.webp:
+  - repertorio-01.jpg ← https://www.pexels.com/photo/31101247/ (vetrina di monoporzioni e cioccolatini — apertura della home)
+  - repertorio-02.jpg ← https://www.pexels.com/photo/38975946/ (cappuccino e cornetti su marmo — colazione)
+  - repertorio-03.jpg ← https://www.pexels.com/photo/19499008/ (torta mousse rosa — monoporzioni)
+  - repertorio-04.jpg ← https://www.pexels.com/photo/30158835/ (banco di torte — torte in vetrina)
+  - repertorio-05.jpg ← https://www.pexels.com/photo/8015235/ (torta bianca con frutti rossi — su ordinazione)
+  - repertorio-06.jpg ← https://www.pexels.com/photo/28259731/ (torta nuziale bianca — torte nuziali)
+  - repertorio-07.jpg ← https://www.pexels.com/photo/5964573/ (mani che farciscono bignè — mosaico «Chi siamo»)
+  - repertorio-08.jpg ← https://www.pexels.com/photo/11712500/ (torta a piani con luci — fascia «Su ordinazione»)
+  - repertorio-09.jpg ← https://www.pexels.com/photo/21558659/ (caffè e cornetto con rose — «Dove siamo»)
+  - repertorio-10.jpg ← https://www.pexels.com/photo/16140003/ (pasticceri che decorano — Chi siamo)
+  - repertorio-11.jpg ← https://www.pexels.com/photo/34073612/ (banco frigo di dolci — Chi siamo, «Il bancone»)
 - Instagram, post del 25/12/2025: ringraziano «i nostri clienti affezionati, che ci scelgono ogni giorno» e chi li ha scelti «per celebrare un evento, una ricorrenza». Post del 09/09/2025: «NOVITÀ», monoporzioni senza lattosio (da confermare). Il 13/02/2026: monoporzioni di San Valentino, «il grande classico che ogni anno va a ruba».
 
 ## Stile scelto
@@ -35,6 +47,7 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 - Cosa evita: angoli arrotondati, ombre, gradienti decorativi, più di un colore d'accento.
 
 ## Decisioni e preferenze del cliente
+- 2026-12-03, da Lara Udini: le foto prese da Instagram non piacciono; nella bozza tutte foto di repertorio «eleganti, raffinate». Le foto vere servono comunque prima di pubblicare.
 - 2026-12-03, da Lara Udini: la prima grafica non piace; rifatta prendendo spunto da pierreherme.com.
 - 2026-12-03: bozza costruita senza contatto con il cliente; nessuna sua preferenza ancora.
 
@@ -43,13 +56,12 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 
 ## Da sistemare prima di pubblicare
 Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, dati presi da fonti pubbliche e non confermati dal cliente, dati che mancano. `pubblica` non parte finché qui c'è qualcosa.
-- Foto sito-01…07 prese da Instagram dell'attività: confermare l'uso o sostituirle con originali.
+- Tutte le foto in pagina sono di repertorio (Pexels, elenco sopra): prima di pubblicare vanno sostituite con foto vere dell'attività (regola 4), anche nella prima schermata. Le foto Instagram (sito-01…07) restano nella libreria del sito ma non sono usate.
 - Logo preso da Instagram a 150 px (fondo tolto, materiali/web/pn-logo.png): serve il file originale.
 - Indirizzo, telefono, orari (tutti i giorni 7-20), anno di apertura (1980), storia Nando → Leonardo: da fonti pubbliche, da confermare.
 - Offerta (colazione, pasticceria, torte su ordinazione e nuziali, buffet, gelato, salato, senza lattosio): da fonti pubbliche, da confermare.
 - Email del sito (attivita.json) vuota apposta finché la trattativa è aperta.
 - Pagine legali, Yoast e Tag Manager: si fanno al completamento. Il link «informativa privacy» del modulo porta a una pagina che nella bozza non c'è ancora.
-- Foto del bancone (sito-02) con i dolci di Halloween: stagionale, da sostituire con una foto del bancone di tutti i giorni.
 - Rinfreschi (da storia in evidenza Instagram «Rinfreschi») e monoporzioni senza lattosio (post del 09/09/2025): confermare che si fanno ancora.
 - WhatsApp: non trovato; se c'è, va in attivita.json.
 

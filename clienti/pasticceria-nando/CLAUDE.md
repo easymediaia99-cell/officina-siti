@@ -15,6 +15,7 @@ Fase: trattativa (bozza), aperta il 2026-12-03, la segue Lara Udini
 - 2026-12-03: dati e foto raccolti (scheda Google, Instagram), stile scelto, tema figlio, pagine e attivita.json pronti in locale.
 - 2026-12-03: bozza pronta e coperta su pasticceria-nando.easymedia-communication.it, link di anteprima in note.md. Messaggio per il cliente consegnato a Lara.
 - 2026-12-03: grafica rifatta su richiesta di Lara («Vetrina bianca», spunto da pierreherme.com). Stesso link di anteprima.
+- 2026-12-03: foto di Instagram sostituite con foto di repertorio Pexels su richiesta di Lara. Stesso link di anteprima.
 - Prossimo passo: Lara manda il link al cliente; poi «trattativa chiusa con Pasticceria Nando» o «trattativa persa con Pasticceria Nando».
 
 ## File
