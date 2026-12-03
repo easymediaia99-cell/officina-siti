@@ -1,0 +1,164 @@
+/* Bar - Pasticceria Nando — «Il bancone di Via Sette Martiri».
+   Solo quello che theme.json non fa. Colori sempre dai preset. */
+
+:root {
+	--pn-margine: clamp(1.25rem, 4vw, 2.5rem);
+	--pn-spazio: clamp(4rem, 9vw, 7.5rem);
+	--pn-crosta: var(--wp--preset--color--crosta, #B86E2A);
+}
+
+/* Titoli: Fraunces con un po' di morbidezza; il corsivo richiama quello del logo */
+h1, h2, h3 { font-variation-settings: "SOFT" 50, "WONK" 0; text-wrap: balance; }
+h1 em, h2 em { font-style: italic; font-variation-settings: "SOFT" 100, "WONK" 1; }
+
+/* Intestazione: il logo dice già il nome, il titolo del sito resta solo per i lettori di schermo */
+.wp-block-site-logo img { width: clamp(96px, 9vw, 128px) !important; height: auto; }
+header .wp-block-site-logo + .wp-block-site-title {
+	position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Sezioni a griglia larghe al massimo 1200 px, con i margini ai lati */
+.pn-storia.wp-block-group, .pn-ordinazione.wp-block-group, .pn-squadra.wp-block-group, .pn-orari.wp-block-group, .pn-chi.wp-block-group {
+	padding-left: max(var(--pn-margine), calc((100% - 1200px) / 2)) !important;
+	padding-right: max(var(--pn-margine), calc((100% - 1200px) / 2)) !important;
+}
+
+/* ---------- Apertura ---------- */
+.pn-apertura.wp-block-cover { padding: var(--pn-spazio) var(--pn-margine) clamp(2.5rem, 6vw, 4.5rem); align-items: flex-end; }
+.pn-apertura .wp-block-cover__background { background: linear-gradient(180deg, rgba(42, 27, 21, .05) 0%, rgba(42, 27, 21, .25) 45%, rgba(42, 27, 21, .82) 100%) !important; opacity: 1 !important; }
+.pn-apertura.wp-block-cover .wp-block-cover__inner-container { max-width: 1200px; width: 100% !important; margin: 0 auto; position: relative; }
+.pn-apertura .wp-block-cover__inner-container > * { margin-left: 0 !important; margin-right: 0 !important; }
+.pn-apertura h1 { max-width: 15ch; margin: 0 0 1rem; color: var(--wp--preset--color--su-scuro); }
+.pn-apertura .officina-introduzione { max-width: 42ch; font-size: clamp(1.05rem, 1.6vw, 1.25rem); color: var(--wp--preset--color--su-scuro); opacity: .92; }
+.pn-apertura .wp-block-buttons { margin-top: 1.75rem; }
+.pn-apertura .is-style-outline .wp-block-button__link { color: var(--wp--preset--color--su-scuro); border-color: currentColor; }
+
+/* Il cartellino bordeaux, come quello che mettono sulle torte */
+.pn-cartellino {
+	position: absolute; right: 0; bottom: 0; top: auto;
+	width: clamp(7.5rem, 12vw, 9.5rem); aspect-ratio: 1; border-radius: 50%;
+	display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+	background: var(--wp--preset--color--primario); color: var(--wp--preset--color--su-primario);
+	font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; line-height: 1.5;
+	box-shadow: 0 0 0 4px rgba(255, 255, 255, .18) inset; transform: rotate(-8deg); margin: 0;
+}
+.pn-cartellino span {
+	display: block; font-family: var(--wp--preset--font-family--titoli); font-style: italic;
+	font-variation-settings: "SOFT" 100, "WONK" 1; font-size: 2.1em; letter-spacing: 0; text-transform: none; line-height: 1; margin-bottom: .3em;
+}
+
+/* ---------- Storia in due righe ---------- */
+.pn-storia { padding-top: var(--pn-spazio); padding-bottom: calc(var(--pn-spazio) * .7); }
+.pn-storia.wp-block-group { display: grid; justify-items: start; }
+.pn-storia > * { max-width: none !important; margin-left: 0 !important; margin-right: 0 !important; }
+.pn-storia .pn-invito { margin-top: 1.75rem !important; }
+.pn-storia .pn-storia__testo {
+	max-width: 30ch !important;
+	font-family: var(--wp--preset--font-family--titoli); font-size: clamp(1.6rem, 3.4vw, 2.6rem);
+	line-height: 1.25; max-width: 30ch; margin: 0;
+}
+.pn-storia__testo em { color: var(--wp--preset--color--primario); }
+
+/* Inviti testuali con freccia */
+.pn-invito a { color: var(--wp--preset--color--testo); text-decoration: none; font-weight: 600; border-bottom: 1px solid var(--pn-crosta); padding-bottom: .15em; }
+.pn-invito a::after { content: " →"; color: var(--pn-crosta); transition: margin .2s ease; }
+.pn-invito a:hover::after, .pn-invito a:focus-visible::after { margin-left: .3em; }
+.is-style-sezione-scura .pn-invito a, .pn-squadra .pn-invito a { color: inherit; }
+
+/* ---------- Al bancone ---------- */
+.pn-bancone { padding: 0 var(--pn-margine) var(--pn-spazio); }
+.pn-titolo-sezione { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 3rem; align-items: end; border-top: 1px solid var(--wp--preset--color--bordo); padding-top: 2rem; margin-bottom: 3rem; }
+.pn-titolo-sezione h2, .pn-titolo-sezione p { margin: 0; }
+.pn-titolo-sezione p { color: var(--wp--preset--color--testo-tenue); justify-self: end; max-width: 30ch; }
+.pn-voci { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: start; }
+.pn-voce:nth-child(2) { margin-top: 5rem; }
+.pn-voce:nth-child(3) { margin-top: 2rem; }
+.pn-voce h3 { margin: 1.25rem 0 .4rem; }
+.pn-voce p { margin: 0; color: var(--wp--preset--color--testo-tenue); max-width: 34ch; }
+
+.pn-foto { margin: 0; }
+.pn-foto img { width: 100%; height: 100%; object-fit: cover; border-radius: var(--wp--custom--raggio); display: block; }
+.pn-voce .pn-foto img { aspect-ratio: 4 / 5; }
+.pn-foto figcaption { font-size: .85rem; margin-top: .6rem; opacity: .8; font-style: italic; font-family: var(--wp--preset--font-family--titoli); }
+
+/* ---------- Su ordinazione ---------- */
+.pn-ordinazione.wp-block-group { padding-top: var(--pn-spazio); padding-bottom: var(--pn-spazio); display: grid; grid-template-columns: 1.1fr .9fr .9fr; gap: clamp(1.25rem, 3vw, 2.5rem); align-items: end; }
+.pn-ordinazione > * { max-width: none !important; margin: 0 !important; }
+.pn-ordinazione__testo { align-self: center; }
+.pn-ordinazione__testo h2 em { color: #E9B98C; }
+.pn-ordinazione__testo p { max-width: 36ch; opacity: .9; }
+.pn-ordinazione .pn-foto img { aspect-ratio: 3 / 4; }
+.pn-ordinazione .pn-foto figcaption { color: var(--wp--preset--color--su-scuro); opacity: .85; }
+.pn-ordinazione .pn-foto--b { transform: translateY(-3rem); }
+.pn-ordinazione .is-style-outline .wp-block-button__link { color: var(--wp--preset--color--su-scuro); border-color: currentColor; }
+
+/* ---------- La squadra ---------- */
+.pn-squadra { padding-top: var(--pn-spazio); }
+.pn-squadra.wp-block-group { display: grid; grid-template-columns: 1.6fr 1fr; gap: clamp(1.5rem, 4vw, 3.5rem); align-items: end; }
+.pn-squadra > * { max-width: none !important; margin: 0 !important; }
+.pn-squadra .pn-foto img { aspect-ratio: 4 / 3; }
+.pn-squadra__testo p { color: var(--wp--preset--color--testo-tenue); }
+
+/* ---------- Orari e dove ---------- */
+.pn-orari.wp-block-group { margin-top: var(--pn-spazio); padding-top: var(--pn-spazio); padding-bottom: var(--pn-spazio); display: grid; grid-template-columns: 1fr 1.2fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.pn-orari > * { max-width: none !important; margin: 0 !important; }
+.pn-orari__etichetta { text-transform: uppercase; letter-spacing: .16em; font-size: .8rem; font-weight: 600; color: var(--wp--preset--color--primario); margin: 0; }
+.pn-orari__numeri {
+	font-family: var(--wp--preset--font-family--titoli); font-size: clamp(5.5rem, 15vw, 11rem); line-height: .9;
+	font-variation-settings: "SOFT" 50, "opsz" 144; margin: .2em 0 .1em; font-weight: 300; letter-spacing: -.03em;
+}
+.pn-orari__numeri span { color: var(--pn-crosta); }
+.pn-orari__nota { color: var(--wp--preset--color--testo-tenue); margin: 0; }
+.pn-orari__dove h2 { margin-top: 0; }
+.pn-indirizzo { font-size: 1.2rem; font-weight: 600; margin-bottom: .25rem; }
+.pn-orari .wp-block-buttons { margin: 1.5rem 0; }
+
+/* ---------- Pagine interne ---------- */
+.pn-intestazione { padding: clamp(3.5rem, 8vw, 6rem) var(--pn-margine) clamp(2rem, 5vw, 3.5rem); border-bottom: 1px solid var(--wp--preset--color--bordo); }
+.pn-intestazione h1 { margin: 0 0 .75rem; max-width: 18ch; }
+.pn-intestazione .officina-introduzione { color: var(--wp--preset--color--testo-tenue); max-width: 46ch; margin: 0; }
+
+.pn-righe { padding: var(--pn-spazio) var(--pn-margine); }
+.pn-riga { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); align-items: center; margin-bottom: clamp(3rem, 7vw, 6rem); }
+.pn-riga--inversa .pn-foto { order: 2; }
+.pn-riga .pn-foto img { aspect-ratio: 5 / 4; }
+.pn-riga--inversa .pn-foto img { aspect-ratio: 4 / 5; max-height: 640px; }
+.pn-riga--senza-foto { grid-template-columns: 1fr; border-top: 1px solid var(--wp--preset--color--bordo); padding-top: 2.5rem; }
+.pn-riga__testo h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.pn-riga__testo p { color: var(--wp--preset--color--testo-tenue); max-width: 40ch; }
+
+.pn-chi { padding-top: var(--pn-spazio); }
+.pn-chi.wp-block-group { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(1.5rem, 5vw, 5rem); align-items: center; }
+.pn-chi > * { max-width: none !important; margin: 0 !important; }
+.pn-chi--inversa .pn-foto { order: 2; }
+.pn-chi .pn-foto img { aspect-ratio: 4 / 3; }
+.pn-chi--inversa .pn-foto img { aspect-ratio: 3 / 4; max-height: 620px; }
+.pn-chi__testo p { color: var(--wp--preset--color--testo-tenue); max-width: 40ch; }
+
+.pn-chiusura { margin-top: var(--pn-spazio); padding: clamp(3.5rem, 7vw, 5.5rem) var(--pn-margine); }
+.pn-chiusura h2 { margin-top: 0; }
+.pn-chiusura .is-style-outline .wp-block-button__link { color: var(--wp--preset--color--su-scuro); border-color: currentColor; }
+
+.pn-contatti { padding: var(--pn-spazio) var(--pn-margine); }
+.pn-contatti h2 { margin-top: 0; }
+.pn-mappa { padding: var(--pn-spazio) var(--pn-margine); }
+
+/* ---------- Telefono ---------- */
+@media (max-width: 781px) {
+	.pn-apertura.wp-block-cover { min-height: 88svh !important; }
+	.pn-cartellino { position: static; transform: rotate(-6deg); width: 6.5rem; margin: 0 0 1.5rem !important; font-size: .62rem; }
+	.pn-titolo-sezione { grid-template-columns: 1fr; }
+	.pn-titolo-sezione p { justify-self: start; }
+	.pn-voci { grid-template-columns: 1fr; gap: 3rem; }
+	.pn-voce:nth-child(n) { margin-top: 0; }
+	.pn-ordinazione.wp-block-group { grid-template-columns: 1fr 1fr; }
+	.pn-ordinazione__testo { grid-column: 1 / -1; }
+	.pn-ordinazione .pn-foto--b { transform: none; }
+	.pn-squadra.wp-block-group, .pn-orari.wp-block-group, .pn-riga, .pn-chi.wp-block-group { grid-template-columns: 1fr; }
+	.pn-riga--inversa .pn-foto, .pn-chi--inversa .pn-foto { order: 0; }
+	.pn-riga .pn-foto img, .pn-riga--inversa .pn-foto img, .pn-chi--inversa .pn-foto img { aspect-ratio: 4 / 3; max-height: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.pn-invito a::after { transition: none; }
+}

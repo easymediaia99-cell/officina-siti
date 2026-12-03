@@ -1,0 +1,55 @@
+<!-- wp:group {"align":"full","className":"sezione-intestazione-pagina pn-intestazione","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull sezione-intestazione-pagina pn-intestazione"><!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Contatti</h1>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"officina-introduzione"} -->
+<p class="officina-introduzione">Per un ordine, una torta o un’informazione: chiamate, scriveteci o passate in Via Sette Martiri.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"sezione-contatti pn-contatti","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull sezione-contatti pn-contatti"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<div class="wp-block-columns"><!-- wp:column {"width":"40%"} -->
+<div class="wp-block-column" style="flex-basis:40%"><!-- wp:heading -->
+<h2 class="wp-block-heading">Chiamate o scriveteci</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph -->
+<p>Per le torte su ordinazione il modo più veloce è il telefono. Per tutto il resto potete anche scriverci qui.</p>
+<!-- /wp:paragraph -->
+<!-- wp:shortcode -->
+[officina_contatti]
+<!-- /wp:shortcode -->
+<!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Orari</h3>
+<!-- /wp:heading -->
+<!-- wp:shortcode -->
+[officina_orari]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column -->
+<!-- wp:column {"width":"60%"} -->
+<div class="wp-block-column" style="flex-basis:60%"><!-- wp:shortcode -->
+[officina_modulo]
+<!-- /wp:shortcode --></div>
+<!-- /wp:column --></div>
+<!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"sezione-mappa pn-mappa is-style-sezione-tenue","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull sezione-mappa pn-mappa is-style-sezione-tenue"><!-- wp:heading -->
+<h2 class="wp-block-heading">Dove siamo</h2>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"officina/attivita","args":{"key":"indirizzo"}}}},"className":"pn-indirizzo"} -->
+<p class="pn-indirizzo"></p>
+<!-- /wp:paragraph -->
+<!-- wp:paragraph -->
+<p>A due passi dalla stazione di Orvieto e dalla funicolare.</p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons -->
+<div class="wp-block-buttons"><!-- wp:button {"metadata":{"bindings":{"url":{"source":"officina/attivita","args":{"key":"link_mappa"}}}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" target="_blank" rel="noreferrer noopener">Indicazioni stradali</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+<!-- wp:shortcode -->
+[officina_mappa]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->

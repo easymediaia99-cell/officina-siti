@@ -1,0 +1,63 @@
+{
+  "nome": "Bar - Pasticceria Nando",
+  "tipo": "Bakery",
+  "descrizione": "Bar pasticceria a Orvieto Scalo dal 1980: colazione, monoporzioni, torte in vetrina e su ordinazione, torte nuziali e rinfreschi.",
+  "indirizzo": {
+    "via": "Via Sette Martiri 68",
+    "cap": "05018",
+    "citta": "Orvieto",
+    "provincia": "TR",
+    "paese": "IT"
+  },
+  "zona_servita": "Orvieto e dintorni",
+  "telefono": "0763 302013",
+  "whatsapp": "",
+  "email": "",
+  "orari": {
+    "lun": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "mar": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "mer": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "gio": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "ven": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "sab": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    },
+    "dom": {
+      "stato": "aperto",
+      "dalle1": "07:00",
+      "alle1": "20:00"
+    }
+  },
+  "link_google": "https://share.google/eyBbQMAE1da54xGbK",
+  "social": {
+    "instagram": "https://www.instagram.com/pasticcerianando/"
+  },
+  "gtm_id": "",
+  "legale": {
+    "gestore_sito": "Easy Media",
+    "hosting": "SiteGround",
+    "conservazione_richieste": "12 mesi"
+  }
+}
