@@ -4,7 +4,7 @@ Lo leggono l'agente `gestore-hosting` e le procedure. **Niente password o token 
 
 ## In breve
 - Piano: SiteGround GoGeek (due piani da 100 GB).
-- Un sito SiteGround per ogni cliente, direttamente sul suo dominio. Più il sito del modulo brief su `brief.easymedia-communication.it` e un sito per ogni bozza di trattativa aperta, su `<cliente>.easy-media.it`.
+- Un sito SiteGround per ogni cliente, direttamente sul suo dominio. Più il sito del modulo brief su `brief.easymedia-communication.it` e un sito per ogni bozza di trattativa aperta, su `<cliente>.easymedia-communication.it`.
 - Pannello: Client Area (siti, domini, fatture) e, per ogni sito, Site Tools.
 - SiteGround non ha un'interfaccia pubblica per creare i siti da fuori, né un server MCP: i passaggi del pannello li fa una persona. Tutto il resto via SSH e WP-CLI, sempre attraverso `strumenti/sito.sh`.
 
@@ -59,11 +59,12 @@ Non si usa: il sito nasce coperto sul suo dominio. SiteGround ha uno strumento d
 
 ## Bozze di trattativa
 Procedura `bozza-trattativa`. Una bozza è un sito come gli altri, coperto, su un sottodominio dell'agenzia: se il cliente compra, si porta sul suo dominio con l'eccezione qui sopra, senza rifare niente.
-1. Client Area → **Websites** → **New Website** → dominio: sottodominio `<cliente>.easy-media.it` (lo stesso nome della cartella del cliente). Se il pannello chiede di aggiungere il record DNS del sottodominio, la persona lo fa dove sono i DNS di `easy-media.it`.
+1. Client Area → **Websites** → **New Website** → dominio: sottodominio `<cliente>.easymedia-communication.it` (lo stesso nome della cartella del cliente). Non `easy-media.it`: le bozze stanno tutte su `easymedia-communication.it`, i cui DNS sono su SiteGround. Se il pannello chiede il record DNS del sottodominio, la persona aggiunge nei DNS di `easymedia-communication.it` un record A con nome `<cliente>` e l'IP del sito nuovo (Site Tools → Dashboard: cambia da server a server), senza toccare gli altri record.
 2. Applicazione **WordPress**; email di amministratore: quella dell'agenzia, lara@easy-media.it, così le richieste arrivate dal modulo della bozza le vede il team. Poi, come per ogni sito, la persona importa le chiavi e incolla a Claude il riquadro delle credenziali SSH (passi 5-6 qui sopra); l'agente aggiunge la riga in `siti.txt` con ambiente `provvisorio`.
 3. Alla vendita: «Eccezione: cliente con un sito già online», passi 2-4, dal sottodominio al dominio del cliente.
 4. Trattativa persa: la persona cancella il sito (Client Area → Websites → menu ⋯ del sito → **Delete**), l'agente toglie la riga da `siti.txt`. Ogni bozza occupa spazio sul piano: quelle ferme si segnalano in `manutenzione`.
-- Da verificare al collaudo: sito nuovo su un sottodominio di `easy-media.it` (DNS e certificato); Change Primary Domain da quel sottodominio a un altro dominio; nome esatto della voce per cancellare un sito. Se New Website non accetta il sottodominio, ripiego: sito nuovo con il dominio temporaneo di SiteGround, poi Change Primary Domain alla vendita. Mai sottodomini creati dentro Site Tools di un altro sito: condividerebbero accessi e chiave SSH con quel sito.
+- Verificato con falegnameria-bianchi (2026-12-01) e pasticceria-nando (2026-12-03): New Website accetta un sottodominio di `easymedia-communication.it`. Il certificato può non partire da solo: per pasticceria-nando la persona ha installato Let's Encrypt da Security → SSL Manager e acceso HTTPS Enforce.
+- Da verificare al collaudo: Change Primary Domain da quel sottodominio a un altro dominio; nome esatto della voce per cancellare un sito. Se New Website non accetta il sottodominio, ripiego: sito nuovo con il dominio temporaneo di SiteGround, poi Change Primary Domain alla vendita. Mai sottodomini creati dentro Site Tools di un altro sito: condividerebbero accessi e chiave SSH con quel sito.
 
 ## Cosa resta a mano
 Creare e cancellare i siti; importare le chiavi; comprare e rinnovare domini; DNS al registrar; cambio del dominio principale; certificati che non partono; utenti, collaboratori, piano e fatture; ripristino dei backup giornalieri di SiteGround.

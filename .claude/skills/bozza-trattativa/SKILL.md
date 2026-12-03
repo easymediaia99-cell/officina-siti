@@ -5,7 +5,7 @@ description: Bozza del sito per una trattativa, prima che il cliente compri. Par
 
 # Bozza per la trattativa
 
-Serve a far vedere al potenziale cliente un sito pensato per lui prima che compri. La può chiedere chiunque del team. Non ci sono ancora il brief né il dominio: la bozza si fa con poche informazioni e con quello che si trova online. Nasce su `<cliente>.easy-media.it`, coperta da «presto online», e si guarda con il link di anteprima. Se il cliente compra, la bozza diventa il suo sito: non si rifà da capo.
+Serve a far vedere al potenziale cliente un sito pensato per lui prima che compri. La può chiedere chiunque del team. Non ci sono ancora il brief né il dominio: la bozza si fa con poche informazioni e con quello che si trova online. Nasce su `<cliente>.easymedia-communication.it`, coperta da «presto online», e si guarda con il link di anteprima. Se il cliente compra, la bozza diventa il suo sito: non si rifà da capo.
 
 Le trattative aperte stanno in `agenzia/trattative.md`.
 
@@ -25,7 +25,7 @@ Se la persona chiede il link del modulo interno: `bash strumenti/brief.sh squadr
    - In `clienti/<cliente>/CLAUDE.md`: «Fase: trattativa», chi la segue, data.
    - In `cantiere.md`, sotto il titolo: «Origine: bozza di trattativa del <data>».
 2. Una riga in `agenzia/trattative.md`.
-3. Agente `gestore-hosting`, «sito per la bozza di <cliente>»: sottodominio `<cliente>.easy-media.it`, ambiente `provvisorio` in `siti.txt`. Mentre la persona lo crea nel pannello, vai avanti con il passo 3. Se la persona dice che il sito c'è già, o incolla già le credenziali SSH, niente passaggi del pannello: solo la riga in `siti.txt` e la prova.
+3. Agente `gestore-hosting`, «sito per la bozza di <cliente>»: sottodominio `<cliente>.easymedia-communication.it` (non `easy-media.it`), ambiente `provvisorio` in `siti.txt`. Mentre la persona lo crea nel pannello, vai avanti con il passo 3. Se la persona dice che il sito c'è già, o incolla già le credenziali SSH, niente passaggi del pannello: solo la riga in `siti.txt` e la prova.
 
 ### 3. Raccogliere quello che è online
 Il materiale principale della bozza è quello che l'attività ha già pubblicato. Più ne trovi, meno la bozza sembra generica.
