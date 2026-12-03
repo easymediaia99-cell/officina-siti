@@ -25,15 +25,17 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 - Instagram, post del 25/12/2025: ringraziano «i nostri clienti affezionati, che ci scelgono ogni giorno» e chi li ha scelti «per celebrare un evento, una ricorrenza». Post del 09/09/2025: «NOVITÀ», monoporzioni senza lattosio (da confermare). Il 13/02/2026: monoporzioni di San Valentino, «il grande classico che ogni anno va a ruba».
 
 ## Stile scelto
-2026-12-03, direzione unica della bozza (non serve approvazione: la bozza serve a farla vedere).
-- Direzione: «Il bancone di Via Sette Martiri» — una pasticceria elegante ma di tutti i giorni: le foto dei loro dolci grandi e vicine, fondo panna come le loro vetrine bianche, il bordeaux del cartellino che mettono sulle torte. Atmosfera elegante con un dettaglio artigianale.
-- Caratteri: Fraunces (titoli, corsivo d'accento che richiama il corsivo del logo) / Figtree (testo).
-- Palette: panna #FBF6EE (fondo), sfoglia #F1E6D6 (fasce), cacao #2A1B15 (testo e blocchi scuri), bordeaux #8E1F3A (accento, dal cartellino delle torte), crosta #B86E2A (dettagli, dal colore dei cornetti).
-- Struttura della home: apertura con la foto dei cornetti a tutta larghezza e il cartellino bordeaux «dal 1980» → due righe su chi sono (Nando, oggi Leonardo, a due passi da stazione e funicolare) → «Al bancone ogni giorno» con foto sfalsate (colazione, monoporzioni, vetrina) → «Su ordinazione» su fondo cacao con le torte e il telefono → la squadra → orari grandi «7–20, tutti i giorni», indirizzo e mappa.
-- Dettaglio distintivo: il cartellino tondo bordeaux con «Nando · Orvieto · dal 1980», preso dalle loro torte, usato una volta in apertura e come segno degli orari; numeri degli orari in Fraunces grandi.
-- Cosa evita: schede con ombre, icone decorative, gradienti, foto di repertorio, frasi da pasticceria generica («dolci fatti con amore»).
+2026-12-03, seconda versione: «Vetrina bianca». Sostituisce «Il bancone di Via Sette Martiri» (Fraunces / Figtree, panna-cacao-bordeaux), scartata da Lara lo stesso giorno: «non mi piace graficamente».
+- Riferimento indicato da Lara: https://www.pierreherme.com/ — preso l'impianto, non l'identità: fondo bianco, foto protagoniste, titoli maiuscoli in un carattere geometrico sottile, mosaico di foto con etichette, fasce a tutta larghezza con riquadro scuro.
+- Direzione: le foto dei loro dolci come in una vetrina bianca e ordinata; il resto si fa da parte.
+- Caratteri: Jost per tutto (titoli 300 maiuscoli e spaziati, etichette 500-600, testo 400).
+- Palette: bianco #FFFFFF, panna #F6F2EC (fasce), nero #141414, grigio caldo #5B5652, bordeaux #8E1F3A (unico accento, dal cartellino delle loro torte).
+- Struttura della home: intestazione con logo e menu centrati → apertura con i cornetti a tutta larghezza e riquadro scuro centrato → «Nando, poi Leonardo» centrato → mosaico «La vetrina» (una foto grande, quattro piccole, la squadra in larghezza) → fascia «Su ordinazione» sulla torta mimosa → dove siamo con foto del bancone e orari → mappa.
+- Dettaglio distintivo: il filo bordeaux sotto i titoli e al passaggio sul menu; il cartellino rosso vero si vede nella foto della fascia.
+- Cosa evita: angoli arrotondati, ombre, gradienti decorativi, più di un colore d'accento.
 
 ## Decisioni e preferenze del cliente
+- 2026-12-03, da Lara Udini: la prima grafica non piace; rifatta prendendo spunto da pierreherme.com.
 - 2026-12-03: bozza costruita senza contatto con il cliente; nessuna sua preferenza ancora.
 
 ## Cose da non fare

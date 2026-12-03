@@ -1,4 +1,4 @@
-<!-- wp:group {"align":"full","className":"sezione-intestazione-pagina pn-intestazione","layout":{"type":"constrained","contentSize":"1200px"}} -->
+<!-- wp:group {"align":"full","className":"sezione-intestazione-pagina pn-intestazione","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull sezione-intestazione-pagina pn-intestazione"><!-- wp:heading {"level":1} -->
 <h1 class="wp-block-heading">Contatti</h1>
 <!-- /wp:heading -->
@@ -7,8 +7,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"sezione-contatti pn-contatti","layout":{"type":"constrained","contentSize":"1200px"}} -->
-<div class="wp-block-group alignfull sezione-contatti pn-contatti"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|50"}}}} -->
+<!-- wp:group {"align":"full","className":"sezione-contatti pn-contatti","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull sezione-contatti pn-contatti"><!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"var:preset|spacing|60"}}}} -->
 <div class="wp-block-columns"><!-- wp:column {"width":"40%"} -->
 <div class="wp-block-column" style="flex-basis:40%"><!-- wp:heading -->
 <h2 class="wp-block-heading">Chiamate o scriveteci</h2>
@@ -34,12 +34,12 @@
 <!-- /wp:columns --></div>
 <!-- /wp:group -->
 
-<!-- wp:group {"align":"full","className":"sezione-mappa pn-mappa is-style-sezione-tenue","layout":{"type":"constrained","contentSize":"1200px"}} -->
-<div class="wp-block-group alignfull sezione-mappa pn-mappa is-style-sezione-tenue"><!-- wp:heading -->
+<!-- wp:group {"align":"full","className":"sezione-mappa pn-dove","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull sezione-mappa pn-dove"><!-- wp:heading -->
 <h2 class="wp-block-heading">Dove siamo</h2>
 <!-- /wp:heading -->
-<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"officina/attivita","args":{"key":"indirizzo"}}}},"className":"pn-indirizzo"} -->
-<p class="pn-indirizzo"></p>
+<!-- wp:paragraph {"metadata":{"bindings":{"content":{"source":"officina/attivita","args":{"key":"indirizzo"}}}}} -->
+<p></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>A due passi dalla stazione di Orvieto e dalla funicolare.</p>
@@ -48,8 +48,11 @@
 <div class="wp-block-buttons"><!-- wp:button {"metadata":{"bindings":{"url":{"source":"officina/attivita","args":{"key":"link_mappa"}}}}} -->
 <div class="wp-block-button"><a class="wp-block-button__link wp-element-button" target="_blank" rel="noreferrer noopener">Indicazioni stradali</a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons -->
-<!-- wp:shortcode -->
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"pn-mappa","layout":{"type":"default"}} -->
+<div class="wp-block-group alignfull pn-mappa"><!-- wp:shortcode -->
 [officina_mappa]
 <!-- /wp:shortcode --></div>
 <!-- /wp:group -->
