@@ -1,0 +1,961 @@
+/*
+ * Il Vicino Pubblicitaria — «Formato 6×3».
+ * Il sito come un cartellone lungo la strada: titoli da manifesto in maiuscolo stretto,
+ * foto nella proporzione 2:1 dei 6×3, il rosso del logo come striscia incollata su una parola.
+ * I circuiti tengono i colori delle loro mappe (rosso, blu, verde; grigio il 3×2, arancio Fabro).
+ * Ritocchi solo per questo cliente: quello che theme.json non fa. Sempre con i preset.
+ */
+
+:root {
+	--vi-margine: clamp(1.25rem, 4.5vw, 3rem);
+	--vi-largo: 1280px;
+	/* Margine laterale che tiene il contenuto dentro 1280 px, a tutta larghezza su telefono. */
+	--vi-lato: max(var(--vi-margine), calc((100% - var(--vi-largo)) / 2));
+	--vi-sezione: clamp(4rem, 9vw, 7.5rem);
+	--vi-filo: 3px solid var(--wp--preset--color--testo);
+}
+
+/* Titoli su più righe con le righe di lunghezza simile. */
+.wp-block-post-content :is(h1, h2) {
+	text-wrap: balance;
+}
+
+/* ---------- La striscia: la parola rossa incollata sul titolo ---------- */
+
+:is(h1, h2, .vi-citazione) mark.has-inline-color {
+	padding: 0.02em 0.12em 0;
+	-webkit-box-decoration-break: clone;
+	box-decoration-break: clone;
+	white-space: nowrap;
+}
+
+/* ---------- Pulsanti e link ---------- */
+
+.wp-block-button__link {
+	transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.wp-block-button:not(.is-style-outline) .wp-block-button__link:hover,
+.wp-block-button:not(.is-style-outline) .wp-block-button__link:focus-visible {
+	background-color: var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--sfondo);
+}
+
+.wp-block-button.is-style-outline .wp-block-button__link {
+	border: 2px solid currentColor;
+	padding: calc(0.8rem - 2px) calc(1.4rem - 2px);
+}
+
+.vi-freccia a {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.125rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-decoration: none;
+	text-transform: uppercase;
+	border-bottom: 2px solid var(--wp--preset--color--primario);
+	padding-bottom: 2px;
+}
+
+.vi-freccia a::after {
+	content: " →";
+}
+
+.vi-freccia a:hover,
+.vi-freccia a:focus-visible {
+	border-bottom-color: currentColor;
+}
+
+/* ---------- Intestazione ---------- */
+
+.vi-testata {
+	background: var(--wp--preset--color--sfondo);
+	padding-inline: var(--vi-lato);
+}
+
+.vi-testata__riga {
+	display: flex;
+	align-items: center;
+	gap: clamp(1rem, 3vw, 2.5rem);
+	min-height: 84px;
+}
+
+.vi-testata__riga > * {
+	margin: 0 !important;
+}
+
+.vi-testata .vi-testata__logo img {
+	max-height: 58px;
+	width: auto;
+}
+
+.vi-testata__menu {
+	margin-left: auto !important;
+}
+
+.vi-testata__menu .wp-block-navigation-item__content {
+	text-decoration: none;
+	padding-block: 0.3rem;
+	border-bottom: 2px solid transparent;
+}
+
+.vi-testata__menu .wp-block-navigation-item__content:hover,
+.vi-testata__menu .wp-block-navigation-item__content:focus-visible {
+	border-bottom-color: var(--wp--preset--color--primario);
+}
+
+.vi-testata__azione .wp-block-button__link {
+	padding: 0.6rem 1.1rem;
+}
+
+@media (max-width: 781px) {
+	.vi-testata__riga {
+		min-height: 68px;
+	}
+
+	.vi-testata .vi-testata__logo img {
+		max-height: 44px;
+	}
+
+	.vi-testata__azione .wp-block-button__link {
+		font-size: 1rem;
+		padding: 0.5rem 0.8rem;
+	}
+}
+
+/* ---------- Griglia comune delle sezioni ---------- */
+
+.vi-sezione {
+	padding: var(--vi-sezione) var(--vi-lato);
+}
+
+.vi-griglia {
+	display: grid;
+	grid-template-columns: repeat(12, minmax(0, 1fr));
+	column-gap: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.vi-griglia > * {
+	margin: 0 !important;
+	min-width: 0;
+}
+
+.vi-intro > * {
+	margin-block: 0 !important;
+}
+
+.vi-intro > * + * {
+	margin-block-start: 1.25rem !important;
+}
+
+.vi-intro p {
+	font-size: clamp(1.125rem, 1.6vw, 1.3rem);
+	max-width: 58ch;
+}
+
+/* ---------- Foto nel formato 6×3 ---------- */
+
+.vi-formato img {
+	aspect-ratio: 2 / 1;
+	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
+/* Le quote del cartellone sotto la foto di apertura: 6 m in larghezza, 3 m in altezza. */
+.vi-quote {
+	position: relative;
+	padding-bottom: 2rem;
+	margin-right: 2rem !important;
+}
+
+.vi-quote::after,
+.vi-quote::before {
+	color: var(--wp--preset--color--testo-tenue);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.875rem;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	line-height: 1.25rem;
+	position: absolute;
+}
+
+.vi-quote::after {
+	content: "6 m";
+	left: 0;
+	right: 0;
+	bottom: 0;
+	height: 1.25rem;
+	text-align: center;
+	border-inline: 1px solid currentColor;
+	background: linear-gradient(to right, currentColor calc(50% - 1.75rem), transparent calc(50% - 1.75rem), transparent calc(50% + 1.75rem), currentColor calc(50% + 1.75rem)) center / 100% 1px no-repeat;
+}
+
+.vi-quote::before {
+	content: "3 m";
+	top: 0;
+	right: -2rem;
+	bottom: 2rem;
+	width: 1.25rem;
+	writing-mode: vertical-rl;
+	text-align: center;
+	border-block: 1px solid currentColor;
+	background: linear-gradient(to bottom, currentColor calc(50% - 1.75rem), transparent calc(50% - 1.75rem), transparent calc(50% + 1.75rem), currentColor calc(50% + 1.75rem)) center / 1px 100% no-repeat;
+}
+
+/* ---------- Prima schermata ---------- */
+
+.vi-apertura {
+	padding: clamp(2.5rem, 6vw, 5rem) var(--vi-lato) var(--vi-sezione);
+	align-items: end;
+}
+
+.vi-apertura h1 {
+	grid-column: 1 / -1;
+	margin-bottom: clamp(2rem, 4.5vw, 3.75rem) !important;
+}
+
+.vi-apertura__testo {
+	grid-column: 1 / span 5;
+}
+
+.vi-apertura__testo > * {
+	margin-block: 0 !important;
+}
+
+.vi-apertura__testo > * + * {
+	margin-block-start: 1.25rem !important;
+}
+
+.vi-apertura__testo .wp-block-buttons {
+	margin-block-start: 2rem !important;
+}
+
+.vi-sottotitolo {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(1.6rem, 2.6vw, 2.2rem);
+	font-weight: 600;
+	line-height: 1.1;
+}
+
+.vi-apertura__foto {
+	grid-column: 6 / -1;
+	grid-row: 2;
+}
+
+@media (max-width: 960px) {
+	.vi-apertura__testo {
+		grid-column: 1 / -1;
+	}
+
+	.vi-apertura__foto {
+		grid-column: 1 / -1;
+		grid-row: auto;
+		margin-top: 2.5rem !important;
+	}
+}
+
+/* ---------- Chi siamo ---------- */
+
+.vi-chi-siamo {
+	background: var(--wp--preset--color--superficie);
+}
+
+.vi-chi-siamo h2 {
+	grid-column: 1 / -1;
+	font-size: clamp(2rem, 4.4vw, 3.6rem);
+	max-width: 24ch;
+	margin-bottom: clamp(2.5rem, 5vw, 4rem) !important;
+}
+
+.vi-chi-siamo__testo {
+	grid-column: 1 / span 7;
+	font-size: clamp(1.125rem, 1.6vw, 1.3rem);
+}
+
+.vi-chi-siamo__testo > :first-child {
+	margin-top: 0;
+}
+
+.vi-territorio {
+	grid-column: 9 / -1;
+	border-top: var(--vi-filo);
+	padding-top: 1.25rem;
+}
+
+.vi-territorio > * {
+	margin-block: 0 !important;
+}
+
+.vi-territorio > * + * {
+	margin-block-start: 1rem !important;
+}
+
+.vi-etichetta {
+	color: var(--wp--preset--color--testo-tenue);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.95rem;
+	font-weight: 600;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+}
+
+.vi-luoghi {
+	list-style: none;
+	padding: 0;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(1.6rem, 2.4vw, 2rem);
+	font-weight: 800;
+	line-height: 1.15;
+	text-transform: uppercase;
+}
+
+@media (max-width: 960px) {
+	.vi-chi-siamo__testo,
+	.vi-territorio {
+		grid-column: 1 / -1;
+	}
+
+	.vi-territorio {
+		margin-top: 2.5rem !important;
+	}
+}
+
+/* ---------- Grandi affissioni: i circuiti ---------- */
+
+.vi-circuiti {
+	border-top: var(--vi-filo);
+	margin-top: clamp(2.5rem, 5vw, 4rem) !important;
+}
+
+.vi-circuito {
+	--vi-colore: var(--wp--preset--color--primario);
+	display: grid;
+	grid-template-columns: minmax(0, 3fr) minmax(0, 5fr) minmax(0, 3fr);
+	gap: clamp(1.5rem, 3vw, 3rem);
+	padding-block: clamp(1.75rem, 3.5vw, 2.75rem);
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+	margin: 0 !important;
+}
+
+.vi-circuito--blu {
+	--vi-colore: var(--wp--preset--color--circuito-blu);
+}
+
+.vi-circuito--verde {
+	--vi-colore: var(--wp--preset--color--circuito-verde);
+}
+
+.vi-circuito--3x2 {
+	--vi-colore: var(--wp--preset--color--testo-tenue);
+}
+
+.vi-circuito--fabro {
+	--vi-colore: var(--wp--preset--color--circuito-arancio);
+}
+
+.vi-circuito > * {
+	margin: 0 !important;
+	min-width: 0;
+}
+
+.vi-circuito__nome {
+	border-left: 10px solid var(--vi-colore);
+	padding-left: 1rem;
+	align-self: start;
+}
+
+.vi-circuito__nome > * {
+	margin: 0 !important;
+}
+
+.vi-circuito__formato {
+	color: var(--vi-colore);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(3.25rem, 5.5vw, 4.75rem);
+	font-weight: 800;
+	line-height: 0.85;
+}
+
+.vi-circuito__nome h3 {
+	margin-top: 0.5rem !important;
+}
+
+.vi-circuito__testo > * {
+	margin-block: 0 !important;
+}
+
+.vi-circuito__testo > * + * {
+	margin-block-start: 1.1rem !important;
+}
+
+.vi-postazioni {
+	list-style: none;
+	padding: 0;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.2rem;
+	font-weight: 600;
+	line-height: 1.3;
+}
+
+.vi-postazioni li {
+	padding-left: 1.4rem;
+	position: relative;
+}
+
+.vi-postazioni li + li {
+	margin-top: 0.35rem;
+}
+
+/* Il segnaposto quadrato è il cartellone delle mappe, nel colore del circuito. */
+.vi-postazioni li::before {
+	background: var(--vi-colore);
+	content: "";
+	height: 0.6rem;
+	left: 0;
+	position: absolute;
+	top: 0.38em;
+	width: 0.85rem;
+}
+
+.vi-circuito .wp-block-button__link {
+	background: var(--vi-colore);
+}
+
+.vi-circuito__mappa {
+	align-self: start;
+}
+
+.vi-circuito__mappa a {
+	display: block;
+}
+
+.vi-circuito__mappa img {
+	aspect-ratio: 4 / 3;
+	border: 1px solid var(--wp--preset--color--bordo);
+	display: block;
+	height: auto;
+	object-fit: cover;
+	object-position: 50% 40%;
+	transition: border-color 0.15s ease;
+	width: 100%;
+}
+
+.vi-circuito__mappa a:hover img,
+.vi-circuito__mappa a:focus-visible img {
+	border-color: var(--vi-colore);
+}
+
+.vi-circuito__mappa figcaption {
+	color: var(--wp--preset--color--testo-tenue);
+	font-size: 0.875rem;
+	margin-top: 0.5rem;
+}
+
+@media (max-width: 960px) {
+	.vi-circuito {
+		grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	}
+
+	.vi-circuito__nome {
+		grid-column: 1 / -1;
+	}
+}
+
+@media (max-width: 600px) {
+	.vi-circuito {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+/* ---------- Vele e totem LED ---------- */
+
+.vi-mezzo {
+	align-items: center;
+}
+
+.vi-mezzo__foto {
+	grid-column: 1 / span 7;
+}
+
+.vi-mezzo__testo {
+	grid-column: 9 / -1;
+}
+
+.vi-mezzo--rovescio .vi-mezzo__testo {
+	grid-column: 1 / span 5;
+	grid-row: 1;
+}
+
+.vi-mezzo--rovescio .vi-mezzo__foto {
+	grid-column: 7 / -1;
+	grid-row: 1;
+}
+
+.vi-mezzo__testo > * {
+	margin-block: 0 !important;
+}
+
+.vi-mezzo__testo > * + * {
+	margin-block-start: 1.1rem !important;
+}
+
+.vi-mezzo__testo h3 {
+	margin-block-start: 1.75rem !important;
+}
+
+.vi-mezzo__testo .wp-block-buttons {
+	margin-block-start: 2rem !important;
+}
+
+.vi-vele {
+	padding-top: 0;
+}
+
+.vi-evidenza {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.4rem;
+	font-weight: 600;
+	line-height: 1.2;
+}
+
+.vi-cifra {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(4rem, 8vw, 6.5rem);
+	font-weight: 800;
+	line-height: 0.85;
+}
+
+.vi-cifra span {
+	color: var(--wp--preset--color--primario);
+	font-size: 0.4em;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.vi-led .vi-etichetta {
+	color: inherit;
+	opacity: 0.8;
+}
+
+@media (max-width: 960px) {
+	.vi-mezzo__foto,
+	.vi-mezzo__testo,
+	.vi-mezzo--rovescio .vi-mezzo__foto,
+	.vi-mezzo--rovescio .vi-mezzo__testo {
+		grid-column: 1 / -1;
+		grid-row: auto;
+	}
+
+	.vi-mezzo__testo {
+		margin-top: 2rem !important;
+	}
+}
+
+/* ---------- Servizi ---------- */
+
+.vi-servizi__griglia {
+	border-top: var(--vi-filo);
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	margin-top: clamp(2.5rem, 5vw, 4rem) !important;
+}
+
+.vi-servizio {
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+	border-right: 1px solid var(--wp--preset--color--bordo);
+	margin: 0 !important;
+	padding: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.vi-servizio:nth-child(3n) {
+	border-right: 0;
+}
+
+.vi-servizio > * {
+	margin-block: 0 !important;
+}
+
+.vi-servizio > * + * {
+	margin-block-start: 0.75rem !important;
+}
+
+.vi-servizio h3 {
+	margin-block-start: 0.35rem !important;
+}
+
+/* Icone a filo nel rosso del logo: disegni semplici, uguali per spessore. */
+.vi-servizio::before {
+	background: var(--wp--preset--color--primario);
+	content: "";
+	display: block;
+	height: 3rem;
+	margin-bottom: 1.5rem;
+	-webkit-mask: var(--vi-icona) no-repeat left center / contain;
+	mask: var(--vi-icona) no-repeat left center / contain;
+	width: 3rem;
+}
+
+.vi-servizio--stampa {
+	--vi-icona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M7 8V3h10v5'/%3E%3Cpath d='M7 17H3V8h18v9h-4'/%3E%3Cpath d='M7 13h10v8H7z'/%3E%3Cpath d='M9.5 16h5M9.5 18.5h5'/%3E%3C/svg%3E");
+}
+
+.vi-servizio--grafica {
+	--vi-icona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M12 2.5 5 12.5l7 9 7-9z'/%3E%3Cpath d='M12 2.5v8'/%3E%3Ccircle cx='12' cy='12.2' r='1.6'/%3E%3C/svg%3E");
+}
+
+.vi-servizio--web {
+	--vi-icona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M2.5 4h19v12.5h-19z'/%3E%3Cpath d='M2.5 7.5h19'/%3E%3Cpath d='M8 20.5h8M12 16.5v4'/%3E%3C/svg%3E");
+}
+
+.vi-servizio--insegne {
+	--vi-icona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M3.5 2.5v19M3.5 5h17'/%3E%3Cpath d='M8 5v3M18 5v3'/%3E%3Cpath d='M6.5 8h13.5v8H6.5z'/%3E%3Cpath d='M9.5 12h7.5'/%3E%3C/svg%3E");
+}
+
+.vi-servizio--volantini {
+	--vi-icona: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.4' stroke-linejoin='round'%3E%3Cpath d='M3 9.5v5h3.5L15 19.5v-15L6.5 9.5z'/%3E%3Cpath d='M6.5 14.5 8 21h2.5l-1-5.4'/%3E%3Cpath d='M18 9a4 4 0 0 1 0 6'/%3E%3C/svg%3E");
+}
+
+.vi-servizio--invito {
+	background: var(--wp--preset--color--primario);
+	border-right: 0;
+	color: var(--wp--preset--color--su-primario);
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	gap: 1.5rem;
+}
+
+.vi-servizio--invito::before {
+	display: none;
+}
+
+.vi-servizio__domanda {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(1.8rem, 3vw, 2.4rem);
+	font-weight: 800;
+	line-height: 0.95;
+	text-transform: uppercase;
+}
+
+.vi-servizio--invito .vi-freccia a {
+	color: inherit;
+	border-bottom-color: currentColor;
+}
+
+@media (max-width: 960px) {
+	.vi-servizi__griglia {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.vi-servizio:nth-child(3n) {
+		border-right: 1px solid var(--wp--preset--color--bordo);
+	}
+
+	.vi-servizio:nth-child(2n) {
+		border-right: 0;
+	}
+}
+
+@media (max-width: 600px) {
+	.vi-servizi__griglia {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.vi-servizio,
+	.vi-servizio:nth-child(3n) {
+		border-right: 0;
+		padding-inline: 0;
+	}
+
+	.vi-servizio--invito {
+		padding-inline: 1.5rem;
+		margin-top: 1.5rem !important;
+	}
+}
+
+/* ---------- Contatti: invito rosso e modulo ---------- */
+
+.vi-contatti {
+	display: grid;
+	grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+	padding: 0 !important;
+}
+
+.vi-contatti > * {
+	margin: 0 !important;
+}
+
+.vi-contatti__invito {
+	background: var(--wp--preset--color--primario);
+	color: var(--wp--preset--color--su-primario);
+	padding: var(--vi-sezione) clamp(1.5rem, 4vw, 3.5rem) var(--vi-sezione) var(--vi-lato);
+}
+
+.vi-contatti__invito > * {
+	margin-block: 0 !important;
+}
+
+.vi-contatti__invito > * + * {
+	margin-block-start: 1.25rem !important;
+}
+
+.vi-contatti__invito h2 {
+	font-size: clamp(2.2rem, 4.2vw, 3.5rem);
+}
+
+.vi-contatti__invito .officina-contatti {
+	margin-top: 2rem !important;
+	font-size: 1.2rem;
+}
+
+.vi-contatti__invito a {
+	color: inherit;
+}
+
+.vi-contatti__modulo {
+	padding: var(--vi-sezione) var(--vi-lato) var(--vi-sezione) clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.vi-contatti .wpcf7 input[type="text"],
+.vi-contatti .wpcf7 input[type="email"],
+.vi-contatti .wpcf7 input[type="tel"],
+.vi-contatti .wpcf7 textarea {
+	border-color: var(--wp--preset--color--testo);
+}
+
+.vi-contatti .wpcf7 .wpcf7-submit {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.2rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+}
+
+@media (max-width: 960px) {
+	.vi-contatti {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.vi-contatti__invito,
+	.vi-contatti__modulo {
+		padding-inline: var(--vi-lato);
+	}
+
+	.vi-contatti__modulo {
+		padding-top: clamp(2.5rem, 6vw, 3.5rem);
+	}
+}
+
+/* ---------- La Rivista ---------- */
+
+.vi-rivista {
+	align-items: end;
+	padding: clamp(2.5rem, 6vw, 5rem) var(--vi-lato) var(--vi-sezione);
+}
+
+.vi-rivista__testo {
+	grid-column: 1 / span 6;
+}
+
+.vi-rivista__testo > * {
+	margin-block: 0 !important;
+}
+
+.vi-rivista__testo > * + * {
+	margin-block-start: 1.25rem !important;
+}
+
+.vi-rivista__testo h1 {
+	font-size: clamp(3rem, 7vw, 6rem);
+	margin-bottom: 0.5rem !important;
+}
+
+.vi-rivista__testo > p:not(.vi-sottotitolo) {
+	font-size: clamp(1.125rem, 1.6vw, 1.3rem);
+}
+
+.vi-rivista__foto {
+	grid-column: 8 / -1;
+}
+
+.vi-rivista__foto img {
+	aspect-ratio: 4 / 5;
+	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
+.vi-rivista-racconto {
+	background: var(--wp--preset--color--superficie);
+}
+
+.vi-rivista-racconto__colonne {
+	grid-column: 1 / span 8;
+	columns: 2 18rem;
+	column-gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.vi-rivista-racconto__colonne > * {
+	break-inside: avoid;
+	margin-top: 0 !important;
+}
+
+.vi-rivista-racconto__colonne > * + * {
+	margin-top: 1.1rem !important;
+}
+
+.vi-citazione {
+	grid-column: 1 / -1;
+	border-top: var(--vi-filo);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(2rem, 4.4vw, 3.6rem);
+	font-weight: 800;
+	line-height: 0.95;
+	margin-top: clamp(2.5rem, 5vw, 4rem) !important;
+	max-width: 22ch;
+	padding-top: 1.5rem;
+	text-transform: uppercase;
+	text-wrap: balance;
+}
+
+.vi-rivista-racconto .wp-block-buttons {
+	grid-column: 1 / -1;
+	margin-top: 2rem !important;
+}
+
+.vi-archivio__corrente {
+	border-top: var(--vi-filo);
+	display: flex;
+	align-items: baseline;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.5rem;
+	margin-top: clamp(2.5rem, 5vw, 4rem) !important;
+	padding-top: 1.5rem;
+}
+
+.vi-archivio__corrente > * {
+	margin: 0 !important;
+}
+
+.vi-archivio__anno {
+	background: var(--wp--preset--color--primario);
+	color: var(--wp--preset--color--su-primario);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: clamp(3.5rem, 8vw, 6rem);
+	font-weight: 800;
+	line-height: 0.9;
+	padding: 0.05em 0.15em 0;
+}
+
+.vi-archivio__annate {
+	columns: 4 9rem;
+	column-gap: clamp(1.5rem, 3vw, 2.5rem);
+	list-style: none;
+	margin-top: 2rem !important;
+	padding: 0;
+}
+
+.vi-archivio__annate li {
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+	break-inside: avoid;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.6rem;
+	font-weight: 600;
+	padding-block: 0.5rem;
+}
+
+@media (max-width: 960px) {
+	.vi-rivista__testo,
+	.vi-rivista__foto,
+	.vi-rivista-racconto__colonne {
+		grid-column: 1 / -1;
+	}
+
+	.vi-rivista__foto {
+		margin-top: 2.5rem !important;
+	}
+
+	.vi-rivista__foto img {
+		aspect-ratio: 3 / 2;
+	}
+}
+
+/* ---------- Piè di pagina ---------- */
+
+.vi-piede {
+	background: var(--wp--preset--color--superficie);
+	border-top: var(--vi-filo);
+	color: var(--wp--preset--color--testo);
+	padding: clamp(3rem, 6vw, 4.5rem) var(--vi-lato) 2rem;
+}
+
+.vi-piede > * {
+	margin: 0 !important;
+}
+
+.vi-piede__griglia {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+	gap: clamp(2rem, 4vw, 3rem);
+}
+
+.vi-piede__griglia > * {
+	margin: 0 !important;
+}
+
+.vi-piede__marchio img {
+	max-width: 200px;
+	height: auto;
+}
+
+.vi-piede__marchio p {
+	color: var(--wp--preset--color--testo-tenue);
+	max-width: 40ch;
+}
+
+.vi-piede__titolo {
+	font-size: 1rem;
+	letter-spacing: 0.12em;
+	margin: 0 0 0.75rem !important;
+}
+
+.vi-piede__link {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.vi-piede__link li {
+	padding-block: 0.25rem;
+}
+
+.vi-piede__fondo {
+	border-top: 1px solid var(--wp--preset--color--bordo);
+	color: var(--wp--preset--color--testo-tenue);
+	display: flex;
+	flex-wrap: wrap;
+	font-size: 0.875rem;
+	gap: 0.5rem 2rem;
+	justify-content: space-between;
+	margin-top: clamp(2rem, 4vw, 3rem) !important;
+	padding-top: 1.25rem;
+}
+
+.vi-piede__fondo p {
+	margin: 0;
+}
+
+@media (max-width: 781px) {
+	.vi-piede__griglia {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.wp-block-button__link,
+	.vi-circuito__mappa img {
+		transition: none;
+	}
+}

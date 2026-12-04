@@ -1,0 +1,21 @@
+{
+  "nome": "Il Vicino Pubblicitaria",
+  "tipo": "ProfessionalService",
+  "descrizione": "Pubblicità sul territorio di Orvieto: grandi affissioni 6×3 e 3×2, vele pubblicitarie, totem LED, stampa, grafica, siti web, insegne e volantinaggio. Dal 2005 anche la rivista free press Il Vicino.",
+  "indirizzo": {
+    "via": "",
+    "cap": "",
+    "citta": "Orvieto",
+    "provincia": "TR",
+    "paese": "IT"
+  },
+  "zona_servita": "Orvieto e territorio: Orvieto Scalo, Ciconia, Sferracavallo, Fabro Scalo",
+  "telefono": "0763 393024",
+  "whatsapp": "",
+  "email": "",
+  "orari": {},
+  "link_google": "",
+  "social": {},
+  "gtm_id": "",
+  "legale": {}
+}

@@ -19,3 +19,4 @@ falegnameria-bianchi|provvisorio|gnldm1105.siteground.biz|u2674-dp8xekojluna|187
 easy-media|provvisorio|ssh.demo.easymedia-communication.it|u50-scn585glxibb|18765|~/www/demo.easymedia-communication.it/public_html
 pasticceria-nando|provvisorio|gnldm1133.siteground.biz|u517-gqp3upbmp5gg|18765|~/www/pasticceria-nando.easymedia-communication.it/public_html
 cerquitelli|provvisorio|gnldm1133.siteground.biz|u696-1pa0ji9vuzli|18765|~/www/cerquitelli.easymedia-communication.it/public_html
+il-vicino|provvisorio|gnldm1133.siteground.biz|u760-ylpuouureco8|18765|~/www/ilvicino.easymedia-communication.it/public_html
