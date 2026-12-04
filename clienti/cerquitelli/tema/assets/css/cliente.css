@@ -1,0 +1,743 @@
+/*
+ * Cerquitelli — «Il grande emporio tra i campi».
+ * Ritocchi solo per questo cliente: quello che theme.json non fa. Sempre con i preset.
+ * Dettaglio distintivo: i cartelli di reparto gialli sulle foto, il filo verde del logo sotto i titoli.
+ */
+
+:root {
+	--cq-margine: clamp(1.25rem, 4.5vw, 3rem);
+	--cq-largo: 1200px;
+	/* Margine laterale che tiene il contenuto dentro 1200 px, a tutta larghezza su telefono. */
+	--cq-lato: max(var(--cq-margine), calc((100% - var(--cq-largo)) / 2));
+	--cq-sezione: clamp(3.5rem, 8vw, 6.5rem);
+}
+
+/* Titoli su più righe con le righe di lunghezza simile. */
+.sezione-prima-schermata h1,
+.sezione-intestazione-pagina h1,
+.wp-block-post-content h2 {
+	text-wrap: balance;
+}
+
+/* ---------- Filo verde sotto i titoli di sezione ---------- */
+
+.cq-manifesto h2,
+.cq-intro-sezione h2,
+.cq-reparto h2,
+.cq-mappa h2,
+.cq-spazi-sezione > h2,
+.cq-persone h2,
+.cq-contatti h2,
+.cq-servizi__testo > h2 {
+	padding-bottom: 0.45em;
+	background: linear-gradient(var(--wp--preset--color--verde-logo), var(--wp--preset--color--verde-logo)) left bottom / 3.5rem 4px no-repeat;
+}
+
+/* Sul verde il filo è giallo (solo nei titoli che hanno il filo, non nel piè di pagina). */
+.cq-servizi h2 {
+	background-image: linear-gradient(var(--wp--preset--color--primario), var(--wp--preset--color--primario));
+}
+
+/* Link «freccia» */
+.cq-freccia a {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 700;
+	text-decoration: none;
+	border-bottom: 2px solid var(--wp--preset--color--primario);
+	padding-bottom: 2px;
+}
+
+.cq-freccia a::after {
+	content: " →";
+}
+
+.cq-freccia a:hover,
+.cq-freccia a:focus-visible {
+	border-bottom-color: currentColor;
+}
+
+/* ---------- Intestazione ---------- */
+
+.cq-testata {
+	background: var(--wp--preset--color--sfondo);
+	padding-inline: var(--cq-lato);
+}
+
+.cq-testata__riga {
+	display: flex;
+	align-items: center;
+	gap: clamp(1rem, 3vw, 2.5rem);
+	min-height: 76px;
+}
+
+.cq-testata__logo {
+	margin-right: auto;
+}
+
+.cq-testata .wp-block-site-logo img {
+	max-height: none;
+	width: clamp(150px, 16vw, 190px);
+	height: auto;
+}
+
+.cq-testata__menu {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 600;
+}
+
+.cq-testata__menu .wp-block-navigation-item__content {
+	padding-block: 0.4rem;
+	border-bottom: 3px solid transparent;
+}
+
+.cq-testata__menu .wp-block-navigation-item__content:hover,
+.cq-testata__menu .current-menu-item > .wp-block-navigation-item__content,
+.cq-testata__menu [aria-current="page"] {
+	text-decoration: none;
+	border-bottom-color: var(--wp--preset--color--primario);
+}
+
+.cq-testata__chiama {
+	margin: 0;
+}
+
+/* ---------- Prima schermata: la foto aerea ---------- */
+
+.cq-apertura.wp-block-cover {
+	padding: 0 var(--cq-lato) clamp(2rem, 5vw, 3.5rem);
+	align-items: flex-end;
+}
+
+/* Più specifico della regola di WordPress che con dimRatio 0 mette opacità 0. */
+.cq-apertura.wp-block-cover .wp-block-cover__background.has-background-dim.has-background-dim-0 {
+	opacity: 1;
+	background: linear-gradient(to top, rgb(14 32 22 / 0.88) 0%, rgb(14 32 22 / 0.55) 34%, rgb(14 32 22 / 0) 62%),
+		linear-gradient(to right, rgb(14 32 22 / 0.45) 0%, rgb(14 32 22 / 0) 55%);
+}
+
+.cq-apertura .wp-block-cover__inner-container {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: end;
+	gap: var(--wp--preset--spacing--40);
+	width: 100%;
+	max-width: var(--cq-largo);
+	color: var(--wp--preset--color--su-scuro);
+}
+
+.cq-apertura h1 {
+	max-width: 13em;
+	margin: 0 0 0.35em;
+	color: inherit;
+}
+
+.cq-apertura .officina-introduzione {
+	max-width: 34em;
+	margin-top: 0;
+}
+
+.cq-apertura .wp-block-buttons {
+	margin-top: var(--wp--preset--spacing--30);
+}
+
+.cq-apertura .is-style-outline .wp-block-button__link {
+	color: var(--wp--preset--color--su-scuro);
+	border-color: currentColor;
+}
+
+.cq-apertura__orari {
+	border-left: 4px solid var(--wp--preset--color--primario);
+	padding: 0.2rem 0 0.2rem 1rem;
+	font-size: var(--wp--preset--font-size--piccolo);
+	line-height: 1.55;
+}
+
+.cq-apertura__orari p {
+	margin: 0;
+}
+
+.cq-apertura__luogo {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 700;
+	font-size: var(--wp--preset--font-size--normale);
+}
+
+@media (max-width: 781px) {
+	.cq-apertura.wp-block-cover {
+		min-height: 86svh !important;
+	}
+
+	.cq-apertura .wp-block-cover__inner-container {
+		grid-template-columns: 1fr;
+	}
+
+	.cq-apertura.wp-block-cover .wp-block-cover__background.has-background-dim.has-background-dim-0 {
+		background: linear-gradient(to top, rgb(14 32 22 / 0.92) 0%, rgb(14 32 22 / 0.6) 45%, rgb(14 32 22 / 0.1) 75%);
+	}
+}
+
+/* ---------- Sezioni a tutta larghezza: margini comuni ---------- */
+
+.cq-manifesto,
+.cq-reparti,
+.cq-servizi,
+.cq-marchi,
+.cq-mappa,
+.cq-reparto,
+.cq-spazi-sezione,
+.cq-persone,
+.cq-invito,
+.cq-contatti,
+.cq-intestazione,
+.cq-indice {
+	padding-inline: var(--cq-lato);
+}
+
+.cq-manifesto,
+.cq-reparti,
+.cq-servizi,
+.cq-mappa,
+.cq-spazi-sezione,
+.cq-persone,
+.cq-contatti {
+	padding-block: var(--cq-sezione);
+}
+
+/* ---------- Manifesto: testo e foto ---------- */
+
+.cq-manifesto {
+	display: grid;
+	grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+	gap: clamp(2rem, 6vw, 5rem);
+	align-items: center;
+}
+
+.cq-manifesto__testo > :first-child {
+	margin-top: 0;
+}
+
+.cq-manifesto__testo p:not(.cq-freccia) {
+	font-size: var(--wp--preset--font-size--medio);
+	max-width: 32em;
+}
+
+.cq-manifesto__foto,
+.cq-manifesto__foto img {
+	margin: 0;
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+}
+
+@media (max-width: 781px) {
+	.cq-manifesto {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ---------- Reparti: tessere con cartello ---------- */
+
+.cq-reparti {
+	background: var(--wp--preset--color--superficie);
+}
+
+.cq-intro-sezione {
+	max-width: 46rem;
+	margin-bottom: var(--wp--preset--spacing--40);
+}
+
+.cq-intro-sezione > :first-child {
+	margin-top: 0;
+}
+
+.cq-tessere {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: clamp(0.6rem, 1.4vw, 1rem);
+}
+
+.cq-tessera.wp-block-cover {
+	/* WordPress scrive aspect-ratio: unset in linea quando c'è un'altezza minima. */
+	aspect-ratio: 4 / 5 !important;
+	min-height: 0 !important;
+	padding: 0;
+	align-items: flex-end;
+	justify-content: flex-start;
+	overflow: hidden;
+}
+
+.cq-tessera .wp-block-cover__image-background {
+	transition: transform 0.5s ease;
+}
+
+.cq-tessera:hover .wp-block-cover__image-background,
+.cq-tessera:focus-within .wp-block-cover__image-background {
+	transform: scale(1.04);
+}
+
+.cq-tessera .wp-block-cover__inner-container {
+	width: auto;
+	margin: 0 0 0.75rem 0;
+}
+
+/* Il cartello di reparto: come la segnaletica gialla del negozio. */
+.cq-cartello {
+	margin: 0;
+}
+
+.cq-cartello a {
+	display: inline-block;
+	background: var(--wp--preset--color--primario);
+	color: var(--wp--preset--color--su-primario);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 800;
+	font-size: clamp(0.95rem, 1.3vw, 1.15rem);
+	line-height: 1.15;
+	padding: 0.55em 0.85em 0.55em 0.75em;
+	text-decoration: none;
+	border-left: 5px solid var(--wp--preset--color--scuro);
+}
+
+/* Tutta la tessera è cliccabile: il link del cartello la copre. */
+.cq-cartello a::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+}
+
+.cq-cartello a::after {
+	content: " →";
+}
+
+.cq-cartello a:focus-visible {
+	outline: 3px solid var(--wp--preset--color--su-scuro);
+	outline-offset: 2px;
+}
+
+.cq-anche {
+	margin-top: var(--wp--preset--spacing--40);
+	color: var(--wp--preset--color--testo-tenue);
+	max-width: 46rem;
+}
+
+@media (max-width: 960px) {
+	.cq-tessere {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+/* ---------- Servizi su verde campo ---------- */
+
+.cq-servizi__griglia {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+	gap: clamp(2rem, 6vw, 5rem);
+	align-items: start;
+}
+
+.cq-servizi__foto,
+.cq-servizi__foto img {
+	margin: 0;
+	width: 100%;
+	aspect-ratio: 4 / 5;
+	object-fit: cover;
+}
+
+.cq-servizi__foto {
+	position: sticky;
+	top: 2rem;
+}
+
+.cq-servizi__testo > :first-child {
+	margin-top: 0;
+}
+
+.cq-righe {
+	margin-block: var(--wp--preset--spacing--40);
+	border-top: 1px solid rgb(251 248 241 / 0.25);
+}
+
+.cq-riga {
+	display: grid;
+	grid-template-columns: minmax(10rem, 0.8fr) minmax(0, 1.2fr);
+	gap: 0.4rem 2rem;
+	padding-block: 1.1rem;
+	border-bottom: 1px solid rgb(251 248 241 / 0.25);
+}
+
+.cq-riga h3,
+.cq-riga p {
+	margin: 0;
+}
+
+.cq-riga h3 {
+	color: var(--wp--preset--color--primario);
+}
+
+.cq-servizi .cq-freccia a {
+	color: var(--wp--preset--color--su-scuro);
+}
+
+.cq-servizi > .cq-intro-sezione {
+	margin-bottom: var(--wp--preset--spacing--50);
+}
+
+@media (max-width: 781px) {
+	.cq-servizi__griglia,
+	.cq-riga {
+		grid-template-columns: 1fr;
+	}
+
+	.cq-servizi__foto {
+		position: static;
+	}
+
+	.cq-servizi__foto img {
+		aspect-ratio: 4 / 3;
+	}
+}
+
+/* ---------- Rivenditori ufficiali ---------- */
+
+.cq-marchi {
+	padding-block: clamp(2.5rem, 5vw, 3.5rem);
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+	display: grid;
+	grid-template-columns: auto minmax(0, 1fr);
+	gap: 1rem 3rem;
+	align-items: baseline;
+}
+
+.cq-marchi__titolo.wp-block-heading {
+	font-size: var(--wp--preset--font-size--normale);
+	font-weight: 700;
+	letter-spacing: 0.02em;
+	margin: 0;
+	color: var(--wp--preset--color--testo-tenue);
+}
+
+.cq-marchi__elenco {
+	margin: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem 0;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 800;
+	font-size: clamp(1.15rem, 2vw, 1.5rem);
+	line-height: 1.2;
+}
+
+.cq-marchi__elenco span {
+	padding-right: 1rem;
+	margin-right: 1rem;
+	border-right: 2px solid var(--wp--preset--color--primario);
+}
+
+.cq-marchi__elenco span:last-child {
+	border-right: 0;
+}
+
+@media (max-width: 781px) {
+	.cq-marchi {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* ---------- Dove siamo ---------- */
+
+.cq-mappa > h2,
+.cq-mappa > p {
+	max-width: var(--cq-largo);
+}
+
+.cq-mappa__colonne {
+	margin-top: var(--wp--preset--spacing--40);
+	gap: clamp(1.5rem, 5vw, 4rem);
+}
+
+.cq-mappa h3 {
+	margin-top: var(--wp--preset--spacing--30);
+}
+
+.cq-mappa h3:first-child {
+	margin-top: 0;
+}
+
+/* ---------- Pagine interne ---------- */
+
+.cq-intestazione {
+	padding-block: clamp(3rem, 7vw, 5.5rem) clamp(2.5rem, 5vw, 3.5rem);
+	border-bottom: 4px solid var(--wp--preset--color--primario);
+}
+
+.cq-intestazione h1 {
+	margin: 0 0 0.3em;
+	max-width: 16em;
+}
+
+.cq-intestazione .officina-introduzione {
+	margin: 0;
+}
+
+/* Indice dei reparti */
+.cq-indice {
+	position: sticky;
+	top: 0;
+	z-index: 5;
+	background: var(--wp--preset--color--sfondo);
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+}
+
+.cq-indice__voci {
+	margin: 0;
+	display: flex;
+	gap: 0.25rem 1.5rem;
+	overflow-x: auto;
+	padding-block: 0.85rem;
+	white-space: nowrap;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 600;
+	font-size: var(--wp--preset--font-size--piccolo);
+	scrollbar-width: thin;
+}
+
+.cq-indice__voci a {
+	text-decoration: none;
+	border-bottom: 2px solid transparent;
+}
+
+.cq-indice__voci a:hover,
+.cq-indice__voci a:focus-visible {
+	border-bottom-color: var(--wp--preset--color--primario);
+}
+
+.cq-reparto {
+	padding-block: clamp(3rem, 7vw, 5.5rem);
+	scroll-margin-top: 3.5rem;
+}
+
+.cq-reparto + .cq-reparto {
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+
+.cq-reparto__griglia {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	gap: clamp(2rem, 6vw, 5rem);
+	align-items: center;
+}
+
+.cq-reparto:nth-of-type(odd) .cq-reparto__foto {
+	order: 2;
+}
+
+.cq-reparto__foto {
+	display: grid;
+	grid-template-columns: 1.4fr 1fr;
+	gap: 0.75rem;
+	align-items: end;
+}
+
+.cq-reparto__foto figure,
+.cq-reparto__foto img {
+	margin: 0;
+	width: 100%;
+	object-fit: cover;
+}
+
+.cq-reparto__foto-1 img {
+	aspect-ratio: 4 / 5;
+}
+
+.cq-reparto__foto-2 img {
+	aspect-ratio: 1;
+}
+
+.cq-reparto__testo > :first-child {
+	margin-top: 0;
+}
+
+.cq-elenco {
+	padding-left: 0;
+	list-style: none;
+	border-top: 1px solid var(--wp--preset--color--bordo);
+}
+
+.cq-elenco li {
+	padding: 0.6rem 0 0.6rem 1.4rem;
+	border-bottom: 1px solid var(--wp--preset--color--bordo);
+	position: relative;
+}
+
+.cq-elenco li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 1.1rem;
+	width: 0.55rem;
+	height: 0.55rem;
+	background: var(--wp--preset--color--primario);
+}
+
+.cq-nota {
+	font-weight: 700;
+}
+
+.cq-servizi[id] {
+	scroll-margin-top: 3.5rem;
+}
+
+@media (max-width: 781px) {
+	.cq-reparto__griglia {
+		grid-template-columns: 1fr;
+	}
+
+	.cq-reparto:nth-of-type(odd) .cq-reparto__foto {
+		order: 0;
+	}
+}
+
+/* Chi siamo: gli spazi */
+.cq-spazi {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: clamp(1rem, 2vw, 1.5rem);
+	margin-top: var(--wp--preset--spacing--40);
+}
+
+.cq-spazio figure,
+.cq-spazio img {
+	margin: 0;
+	width: 100%;
+	aspect-ratio: 1;
+	object-fit: cover;
+}
+
+.cq-spazio h3 {
+	margin: 0.8rem 0 0;
+	font-size: var(--wp--preset--font-size--normale);
+}
+
+@media (max-width: 960px) {
+	.cq-spazi {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+.cq-persone__testo {
+	max-width: 46rem;
+}
+
+.cq-persone__testo > :first-child {
+	margin-top: 0;
+}
+
+.cq-citazione {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 700;
+	font-size: var(--wp--preset--font-size--grande);
+	line-height: 1.25;
+	border-left: 5px solid var(--wp--preset--color--primario);
+	padding-left: 1rem;
+}
+
+/* Fascia gialla */
+.cq-invito {
+	padding-block: clamp(2.5rem, 6vw, 4rem);
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	gap: 0.5rem 2rem;
+	align-items: center;
+}
+
+.cq-invito h2 {
+	margin: 0;
+}
+
+.cq-invito p {
+	margin: 0;
+	grid-column: 1;
+}
+
+.cq-invito .wp-block-buttons {
+	grid-column: 2;
+	grid-row: 1 / span 2;
+}
+
+.cq-invito .wp-block-button:not(.is-style-outline) .wp-block-button__link {
+	background: var(--wp--preset--color--scuro);
+	color: var(--wp--preset--color--su-scuro);
+}
+
+.cq-invito .is-style-outline .wp-block-button__link {
+	color: var(--wp--preset--color--testo);
+	border-color: currentColor;
+}
+
+@media (max-width: 781px) {
+	.cq-invito {
+		grid-template-columns: 1fr;
+	}
+
+	.cq-invito .wp-block-buttons {
+		grid-column: 1;
+		grid-row: auto;
+		margin-top: 1rem;
+	}
+}
+
+/* Contatti */
+.cq-contatti {
+	display: grid;
+	grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+	gap: clamp(2rem, 6vw, 5rem);
+	align-items: start;
+}
+
+.cq-contatti__dati > :first-child,
+.cq-contatti__modulo > :first-child {
+	margin-top: 0;
+}
+
+.cq-altri-contatti {
+	color: var(--wp--preset--color--testo-tenue);
+}
+
+.cq-contatti__modulo {
+	background: var(--wp--preset--color--superficie);
+	padding: clamp(1.5rem, 4vw, 2.5rem);
+	border-top: 4px solid var(--wp--preset--color--primario);
+}
+
+@media (max-width: 781px) {
+	.cq-contatti {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Movimento ridotto */
+@media (prefers-reduced-motion: reduce) {
+	.cq-tessera .wp-block-cover__image-background {
+		transition: none;
+	}
+
+	.cq-tessera:hover .wp-block-cover__image-background {
+		transform: none;
+	}
+}
+
+/* Nelle griglie WordPress mette un margine sopra a ogni blocco tranne il primo: le celle non sarebbero allineate. */
+body .cq-tessere > *,
+body .cq-manifesto > *,
+body .cq-servizi__griglia > *,
+body .cq-reparto__griglia > *,
+body .cq-reparto__foto > *,
+body .cq-spazi > *,
+body .cq-contatti > *,
+body .cq-apertura .wp-block-cover__inner-container > * {
+	margin-block: 0;
+}
+
+.cq-contatti__dati h3 {
+	margin-top: var(--wp--preset--spacing--40);
+}

@@ -1,0 +1,78 @@
+{
+  "nome": "Cerquitelli – Brico-Garden di Orvieto",
+  "tipo": "GardenStore",
+  "descrizione": "Brico-garden e agraria a Sferracavallo di Orvieto: giardino e orto, agricoltura, animali, ferramenta e chiavi, riscaldamento e legno per esterni, con consulenze agrarie e consegne con mezzi propri.",
+  "indirizzo": {
+    "via": "Località Sferracavallo 3a",
+    "cap": "05018",
+    "citta": "Orvieto",
+    "provincia": "TR",
+    "paese": "IT"
+  },
+  "telefono": "0763 341929",
+  "whatsapp": "",
+  "email": "",
+  "orari": {
+    "lun": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "19:00"
+    },
+    "mar": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "19:00"
+    },
+    "mer": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "19:00"
+    },
+    "gio": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "19:00"
+    },
+    "ven": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "19:00"
+    },
+    "sab": {
+      "stato": "aperto",
+      "dalle1": "08:00",
+      "alle1": "13:00"
+    },
+    "dom": {
+      "stato": "chiuso"
+    }
+  },
+  "link_google": "",
+  "social": {
+    "facebook": "https://www.facebook.com/Cerquitelli-1980-srl-139258196216817/",
+    "instagram": "https://www.instagram.com/cerquitelli1980/"
+  },
+  "gtm_id": "",
+  "legale": {
+    "ragione_sociale": "Cerquitelli 1980 s.r.l.",
+    "piva": "",
+    "codice_fiscale": "",
+    "sede_legale": "",
+    "pec": "amministrazione@pec.cerquitelli1980.it",
+    "email_privacy": "",
+    "rea": "",
+    "gestore_sito": "Easy Media",
+    "hosting": "SiteGround",
+    "conservazione_richieste": "12 mesi"
+  }
+}

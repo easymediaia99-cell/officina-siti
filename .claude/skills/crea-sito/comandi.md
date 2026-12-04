@@ -141,7 +141,8 @@ Il testo segue il sito: con Tag Manager parla di statistiche, pubblicità e bann
 ## Modulo
 ```
 S bozza -- wp plugin install contact-form-7 flamingo --activate
-S bozza -- wp language plugin install contact-form-7 flamingo it_IT   # prima del modulo: i messaggi di conferma si salvano nella lingua che c'è
+S bozza -- wp language plugin install contact-form-7 it_IT   # prima del modulo: i messaggi di conferma si salvano nella lingua che c'è
+S bozza -- wp language plugin install flamingo it_IT         # un plugin per comando: con due nomi WP-CLI prende il secondo per una lingua (verificato il 2026-12-04)
 S bozza -- wp officina modulo                      # modulo standard del tema, shortcode [officina_modulo]
 ```
 Il modulo standard prende destinatario e dati da `officina_attivita`. Solo se il brief chiede campi diversi, un modulo su misura: scrivi i campi in `clienti/<cliente>/modulo.txt` con la sintassi di Contact Form 7, con il consenso:
