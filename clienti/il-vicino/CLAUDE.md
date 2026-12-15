@@ -1,7 +1,7 @@
 # Il Vicino Pubblicitaria — contesto per Claude
 
 Attività: concessionaria di pubblicità sul territorio (grandi affissioni 6×3 e 3×2, vele, totem LED), servizi di stampa, grafica, siti, insegne, volantinaggio, e rivista free press «Il Vicino» dal 2005; Orvieto (TR). Tel. 0763 393024
-Sito: quello tipo di `agenzia/listino.md`; struttura chiesta dal cliente nell'albero del sito (`materiali/albero SITO Il vicino pubblicitaria.docx`): home a pagina unica con sezioni Chi siamo, Spazi pubblicitari, Servizi, Contatti, più la pagina «La Rivista» con archivio dei numeri per annate (aggiunta, da confermare nel preventivo)
+Sito: quello tipo di `agenzia/listino.md`; struttura chiesta dal cliente nell'albero del sito (`materiali/albero SITO Il vicino pubblicitaria.docx`): home a pagina unica con sezioni Chi siamo, Spazi pubblicitari, Servizi, Contatti, più la pagina «La Rivista» con archivio dei numeri per annate; in home anche galleria fotografica, recensioni Google e sezione blog (chieste il 2026-12-15). Tutte aggiunte, da confermare nel preventivo
 Referente: [DA CHIEDERE] — trattativa seguita da Francesco (Easy Media)
 Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Testi, struttura, logo e mappe dei circuiti dati dal cliente; foto di repertorio provvisorie; spunto di stile publiuno.it
 
@@ -15,6 +15,7 @@ Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Testi, strut
 - 2026-12-04: stile «Formato 6×3», tema figlio, home a pagina unica, pagina La Rivista, attivita.json, foto di repertorio e mappe dei circuiti pronti in locale.
 - 2026-12-04: bozza pronta e coperta su ilvicino.easymedia-communication.it, controllata a 1280/1440 e 375 px; link di anteprima in note.md. Messaggio per il cliente consegnato a chi segue la trattativa.
 - 2026-12-04: sessione chiusa, handoff `handoff/2026-12-04.md`.
+- 2026-12-15: modifiche chieste da Francesco: striscia gialla #EDBD4B, galleria (8 foto dalla scheda Google), recensioni Google, blog in home; indirizzo e orari dalla scheda Google. Controllata a 1440 e 375 px. Handoff `handoff/2026-12-15.md`.
 - Prossimo passo: mandare il link al cliente; poi «trattativa chiusa con Il Vicino» o «trattativa persa con Il Vicino».
 
 ## File

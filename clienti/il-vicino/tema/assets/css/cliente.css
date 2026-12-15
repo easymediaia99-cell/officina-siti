@@ -20,7 +20,7 @@
 	text-wrap: balance;
 }
 
-/* ---------- La striscia: la parola rossa incollata sul titolo ---------- */
+/* ---------- La striscia: la parola evidenziata in giallo sul titolo ---------- */
 
 :is(h1, h2, .vi-citazione) mark.has-inline-color {
 	padding: 0.02em 0.12em 0;
@@ -957,5 +957,189 @@
 	.wp-block-button__link,
 	.vi-circuito__mappa img {
 		transition: none;
+	}
+}
+
+/* ---------- Galleria: le affissioni dal vivo ---------- */
+
+.vi-galleria {
+	background: var(--wp--preset--color--superficie);
+	container-type: inline-size;
+	--vi-gal-spazio: clamp(0.5rem, 1vw, 0.875rem);
+	--vi-gal-colonne: 4;
+}
+
+.vi-galleria > * + * {
+	margin-block-start: clamp(2rem, 4vw, 3rem) !important;
+}
+
+.vi-galleria .wp-block-gallery.has-nested-images.vi-galleria__griglia {
+	display: grid;
+	gap: var(--vi-gal-spazio);
+	grid-template-columns: repeat(var(--vi-gal-colonne), minmax(0, 1fr));
+	grid-auto-rows: calc((100cqw - (var(--vi-gal-colonne) - 1) * var(--vi-gal-spazio)) / var(--vi-gal-colonne) * 0.75);
+}
+
+.vi-galleria .wp-block-gallery.has-nested-images figure.wp-block-image {
+	margin: 0 !important;
+	width: auto !important;
+}
+
+.vi-galleria .wp-block-gallery.has-nested-images figure.wp-block-image img {
+	height: 100% !important;
+	object-fit: cover;
+	width: 100%;
+}
+
+.vi-galleria figure.vi-galleria__grande {
+	grid-column: span 2;
+	grid-row: span 2;
+}
+
+.vi-galleria figure.vi-galleria__larga {
+	grid-column: span 2;
+}
+
+.vi-galleria figure.vi-galleria__alta {
+	grid-row: span 2;
+}
+
+/* ---------- Recensioni Google ---------- */
+
+.vi-recensioni > * + * {
+	margin-block-start: clamp(2rem, 4vw, 3.25rem) !important;
+}
+
+.vi-recensioni .vi-etichetta {
+	color: var(--wp--preset--color--evidenziatore);
+}
+
+.vi-recensioni__griglia {
+	border-top: 1px solid rgba(255, 255, 255, 0.22);
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.wp-block-quote.vi-recensione {
+	border: 0;
+	border-right: 1px solid rgba(255, 255, 255, 0.22);
+	display: flex;
+	flex-direction: column;
+	gap: 1.25rem;
+	margin: 0;
+	padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 2.5vw, 2.25rem) 0;
+}
+
+.wp-block-quote.vi-recensione:first-child {
+	padding-left: 0;
+}
+
+.wp-block-quote.vi-recensione:last-child {
+	border-right: 0;
+	padding-right: 0;
+}
+
+.wp-block-quote.vi-recensione::before {
+	color: var(--wp--preset--color--evidenziatore);
+	content: "“";
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 5rem;
+	font-weight: 800;
+	height: 2.25rem;
+	line-height: 1;
+}
+
+.wp-block-quote.vi-recensione p {
+	font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+	line-height: 1.55;
+	margin: 0;
+}
+
+.wp-block-quote.vi-recensione cite {
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 0.95rem;
+	font-style: normal;
+	font-weight: 600;
+	letter-spacing: 0.1em;
+	margin-top: auto;
+	opacity: 0.8;
+	text-transform: uppercase;
+}
+
+.vi-recensioni__azione .wp-block-button.is-style-outline > .wp-block-button__link {
+	border-color: currentColor;
+	color: var(--wp--preset--color--su-scuro);
+}
+
+.vi-recensioni__azione .wp-block-button.is-style-outline > .wp-block-button__link:hover,
+.vi-recensioni__azione .wp-block-button.is-style-outline > .wp-block-button__link:focus-visible {
+	background: var(--wp--preset--color--evidenziatore);
+	border-color: var(--wp--preset--color--evidenziatore);
+	color: var(--wp--preset--color--testo);
+}
+
+/* ---------- Blog: le ultime tre novità ---------- */
+
+.vi-blog > * + * {
+	margin-block-start: clamp(2rem, 4vw, 3rem) !important;
+}
+
+.vi-blog__elenco .wp-block-post-template {
+	gap: clamp(1.5rem, 3vw, 2.25rem);
+}
+
+.vi-blog__elenco .wp-block-post {
+	border-top: 2px solid var(--wp--preset--color--testo);
+	display: flex;
+	flex-direction: column;
+	gap: 0.75rem;
+	padding-top: 1rem;
+}
+
+.vi-blog__elenco .wp-block-post > * {
+	margin: 0 !important;
+}
+
+.vi-blog__elenco .wp-block-post-title a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.vi-blog__elenco .wp-block-post-title a:hover,
+.vi-blog__elenco .wp-block-post-title a:focus-visible {
+	color: var(--wp--preset--color--primario);
+}
+
+.vi-blog__elenco .wp-block-post-excerpt__more-link {
+	color: var(--wp--preset--color--primario);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+}
+
+.vi-blog__vuoto {
+	border-top: 2px solid var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--testo-tenue);
+	font-size: clamp(1.05rem, 1.4vw, 1.2rem);
+	max-width: 58ch;
+	padding-top: 1rem;
+}
+
+@media (max-width: 781px) {
+	.vi-galleria {
+		--vi-gal-colonne: 2;
+	}
+
+	.vi-recensioni__griglia {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.wp-block-quote.vi-recensione,
+	.wp-block-quote.vi-recensione:first-child,
+	.wp-block-quote.vi-recensione:last-child {
+		border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+		border-right: 0;
+		padding: 1.75rem 0;
 	}
 }

@@ -63,6 +63,11 @@
 					"slug": "circuito-arancio",
 					"name": "Impianto di Fabro",
 					"color": "#A65A22"
+				},
+				{
+					"slug": "evidenziatore",
+					"name": "Evidenziatore",
+					"color": "#EDBD4B"
 				}
 			]
 		},
