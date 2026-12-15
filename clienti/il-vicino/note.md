@@ -28,6 +28,7 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 - 2026-12-04: il sito della bozza è nato come ilvicino.easymedia-communication.it (senza trattino); la cartella del cliente resta `il-vicino`.
 - 2026-12-15 (Francesco): striscia dell'evidenziatore in giallo #EDBD4B; in home una galleria fotografica, un blocco di recensioni Google e un blocco blog.
 - 2026-12-15 (Francesco): blog come blocco pronto con gli ultimi 3 articoli, che scrive e pubblica il cliente; finché non ce ne sono si vede una riga di presentazione. Articoli scritti da noi no (fuori listino).
+- 2026-12-15 (Francesco): la rivista esce ogni mese. Nella pagina La Rivista il 2026 è diviso in 12 mesi, da gennaio a dicembre, ognuno con il PDF del numero da scaricare. Finché il PDF di un mese non c'è, la casella dice «PDF in arrivo»; quando arriva, al suo posto va il link «Scarica il PDF» (classe `vi-freccia vi-mese__scarica`, stile già pronto nel tema).
 
 ## Cose da non fare
 - 
@@ -47,7 +48,7 @@ Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, 
 - Blog: nessun articolo. Quando gli articoli sono più di tre serve una pagina «Blog» con l'archivio (impostazione Pagina articoli) e il link dalla sezione.
 - Dati legali per il piè di pagina, privacy e cookie: ragione sociale, P.IVA, sede legale, PEC. Mancano tutti.
 - Circuito Verde: l'albero dice «Orvieto Scalo, Ciconia e Sferracavallo», ma le tre postazioni del PDF sono a Orvieto Scalo (due) e Sferracavallo. Nella bozza: «tra Orvieto Scalo e Sferracavallo». Da confermare.
-- Archivio della rivista: servono i numeri (PDF o link, es. Issuu) e quanti numeri escono l'anno. «Com'è ora» nell'albero fa pensare a un archivio già online: chiedere dove sta. Nella bozza le annate 2005-2026 sono un elenco senza link.
+- Archivio della rivista: servono i numeri (PDF o link, es. Issuu) e quanti numeri escono l'anno. «Com'è ora» nell'albero fa pensare a un archivio già online: chiedere dove sta. Nella bozza le annate 2005-2025 sono un elenco senza link; il 2026 ha i 12 mesi, tutti ancora senza PDF: servono i 12 PDF del 2026.
 - Testi della home e della rivista: dall'albero del cliente, appena riscritti. Da far rileggere.
 - Il modulo ha il link «informativa privacy» verso una pagina che nella bozza non c'è (pagine legali al completamento).
 - Icona del sito: manca (il logo è orizzontale; serve una versione quadrata del marchio fatta dal cliente o dal suo grafico, non ricavata da noi).
