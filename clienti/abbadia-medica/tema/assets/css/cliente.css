@@ -320,21 +320,25 @@ main .wp-block-post-content > .alignfull.am-pannello {
 /* ---------- Prima schermata ---------- */
 
 .am-eroe {
-	align-content: center;
-	display: grid;
-	min-height: min(800px, calc(100vh - 150px));
-	padding-block: clamp(3.5rem, 7vw, 6.5rem);
+	padding-block: clamp(2.5rem, 4.5vw, 4.25rem);
 }
 
 /* Testo a sinistra, foto a destra. */
 .am-eroe .am-largo { max-width: 1320px; }
 
+/* Testo a sinistra su due righe; a destra la foto e sotto orari e punto prelievi. */
 .am-eroe__griglia {
-	align-items: center;
+	column-gap: clamp(2rem, 4.5vw, 4.5rem);
 	display: grid;
-	gap: clamp(2rem, 4.5vw, 4.5rem);
-	grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+	grid-template-areas: "testo foto" "testo fatti";
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+	grid-template-rows: auto auto;
+	row-gap: 1.5rem;
 }
+
+.am-eroe__testo { align-self: center; grid-area: testo; }
+.am-eroe__foto { align-self: end; grid-area: foto; }
+.am-eroe .am-fatti { align-self: start; grid-area: fatti; margin-top: 0 !important; max-width: none; }
 
 .am-eroe__griglia > * { margin: 0 !important; }
 
@@ -345,13 +349,13 @@ main .wp-block-post-content > .alignfull.am-pannello {
 }
 
 .am-eroe h1 {
-	font-size: clamp(2.7rem, 5.2vw, 4.9rem);
-	line-height: 1.03;
-	margin: 0 0 1.4rem;
+	font-size: clamp(2.5rem, 4.6vw, 4.25rem);
+	line-height: 1.04;
+	margin: 0 0 1.1rem;
 }
 
 .am-eroe__foto {
-	aspect-ratio: 4 / 3;
+	aspect-ratio: 16 / 10;
 	border-radius: calc(var(--am-raggio-pannello) - var(--am-margine));
 	overflow: hidden;
 	position: relative;
@@ -397,6 +401,7 @@ main .wp-block-post-content > .alignfull.am-pannello {
 		order: -1;
 		width: 100%;
 	}
+	.am-eroe .am-fatti { margin-top: 2rem !important; }
 }
 
 @media (max-width: 480px) {

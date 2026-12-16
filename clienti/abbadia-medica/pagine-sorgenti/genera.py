@@ -274,12 +274,12 @@ def home():
             ricerca('am-cerca-home'),
             p('Oppure chiama la sede che preferisci:', 'am-ricerca__aiuto'),
             prenota(),
-            gruppo([
-                p('<strong>Orari</strong>Lunedì-venerdì 9:00-20:00, sabato 9:00-12:00'),
-                p('<strong>Punto prelievi a Fanello</strong>Martedì e venerdì 8:00-10:00, senza prenotazione'),
-            ], 'am-fatti'),
         ], 'am-eroe__testo'),
-        img('eroe', 'Una dottoressa sorridente mostra un tablet a un paziente durante una visita in ambulatorio', 'am-eroe__foto'),
+        img('eroe', 'Una dottoressa in camice bianco ascolta una paziente durante una visita in ambulatorio', 'am-eroe__foto'),
+        gruppo([
+            p('<strong>Orari</strong>Lunedì-venerdì 9:00-20:00, sabato 9:00-12:00'),
+            p('<strong>Punto prelievi a Fanello</strong>Martedì e venerdì 8:00-10:00, senza prenotazione'),
+        ], 'am-fatti'),
     ], 'am-eroe__griglia')], 'sezione-prima-schermata am-eroe am-pannello am-scuro', scuro=True)
 
     diagnostica = sezione([
