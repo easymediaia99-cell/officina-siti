@@ -9,3 +9,25 @@
  */
 
 defined( 'ABSPATH' ) || exit;
+
+/**
+ * Slider della galleria e pulsante «Top»: un solo script piccolo, in fondo e differito.
+ * Non c'è nella pagina «presto online», come lo script del padre.
+ */
+function il_vicino_script() {
+	if ( function_exists( 'officina_copertura_mostra' ) && officina_copertura_mostra() ) {
+		return;
+	}
+	$file = get_stylesheet_directory() . '/assets/js/vicino.js';
+	wp_enqueue_script(
+		'il-vicino',
+		get_stylesheet_directory_uri() . '/assets/js/vicino.js',
+		array(),
+		file_exists( $file ) ? (string) filemtime( $file ) : null,
+		array(
+			'strategy'  => 'defer',
+			'in_footer' => true,
+		)
+	);
+}
+add_action( 'wp_enqueue_scripts', 'il_vicino_script' );

@@ -852,6 +852,35 @@
 	margin-top: 2rem !important;
 }
 
+/* Testo, citazione e pulsante a sinistra; la foto a destra, in basso, accanto alla citazione. */
+.vi-rivista-racconto__colonne,
+.vi-rivista-racconto .vi-citazione,
+.vi-rivista-racconto .wp-block-buttons {
+	grid-column: 1 / span 8;
+}
+
+.vi-rivista-racconto .vi-citazione {
+	grid-row: 2;
+}
+
+.vi-rivista-racconto .wp-block-buttons {
+	grid-row: 3;
+}
+
+.vi-rivista-racconto__foto {
+	align-self: end;
+	grid-column: 9 / -1;
+	grid-row: 1 / span 3;
+}
+
+.vi-rivista-racconto__foto img {
+	aspect-ratio: 4 / 5;
+	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
 .vi-archivio__corrente {
 	border-top: var(--vi-filo);
 	display: flex;
@@ -896,8 +925,17 @@
 @media (max-width: 960px) {
 	.vi-rivista__testo,
 	.vi-rivista__foto,
-	.vi-rivista-racconto__colonne {
+	.vi-rivista-racconto__colonne,
+	.vi-rivista-racconto .vi-citazione,
+	.vi-rivista-racconto .wp-block-buttons,
+	.vi-rivista-racconto__foto {
 		grid-column: 1 / -1;
+		grid-row: auto;
+	}
+
+	.vi-rivista-racconto__foto {
+		margin-top: 2rem !important;
+		max-width: 26rem;
 	}
 
 	.vi-rivista__foto {
@@ -987,48 +1025,130 @@
 	}
 }
 
-/* ---------- Galleria: le affissioni dal vivo ---------- */
+/* ---------- Galleria: slider delle affissioni dal vivo ---------- */
 
 .vi-galleria {
 	background: var(--wp--preset--color--superficie);
-	container-type: inline-size;
-	--vi-gal-spazio: clamp(0.5rem, 1vw, 0.875rem);
-	--vi-gal-colonne: 4;
+	overflow-x: clip;
+	--vi-slide-alta: clamp(16rem, 38vw, 33rem);
 }
 
 .vi-galleria > * + * {
 	margin-block-start: clamp(2rem, 4vw, 3rem) !important;
 }
 
-.vi-galleria .wp-block-gallery.has-nested-images.vi-galleria__griglia {
-	display: grid;
-	gap: var(--vi-gal-spazio);
-	grid-template-columns: repeat(var(--vi-gal-colonne), minmax(0, 1fr));
-	grid-auto-rows: calc((100cqw - (var(--vi-gal-colonne) - 1) * var(--vi-gal-spazio)) / var(--vi-gal-colonne) * 0.75);
+/* Una fila di foto alla stessa altezza: parte allineata al testo ed esce dal margine destro. */
+.vi-galleria .wp-block-gallery.has-nested-images.vi-slider {
+	display: flex;
+	flex-wrap: nowrap;
+	gap: clamp(0.75rem, 1.4vw, 1.25rem);
+	margin-right: calc(50% - 50vw) !important;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	padding-right: calc(50vw - 50%);
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
 }
 
-.vi-galleria .wp-block-gallery.has-nested-images figure.wp-block-image {
+.vi-galleria .vi-slider::-webkit-scrollbar {
+	display: none;
+}
+
+.vi-galleria .vi-slider:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primario);
+	outline-offset: 4px;
+}
+
+.vi-galleria .wp-block-gallery.has-nested-images.vi-slider figure.wp-block-image {
+	flex: 0 0 auto !important;
 	margin: 0 !important;
+	scroll-snap-align: start;
 	width: auto !important;
 }
 
-.vi-galleria .wp-block-gallery.has-nested-images figure.wp-block-image img {
-	height: 100% !important;
+.vi-galleria .wp-block-gallery.has-nested-images.vi-slider figure.wp-block-image img {
+	flex: none !important;
+	height: var(--vi-slide-alta) !important;
+	max-width: calc(100vw - 2.5rem) !important;
 	object-fit: cover;
-	width: 100%;
+	width: auto !important;
 }
 
-.vi-galleria figure.vi-galleria__grande {
-	grid-column: span 2;
-	grid-row: span 2;
+.vi-slider__comandi {
+	align-items: center;
+	display: flex;
+	gap: clamp(0.75rem, 2vw, 1.25rem);
+	margin-block-start: 1.5rem !important;
 }
 
-.vi-galleria figure.vi-galleria__larga {
-	grid-column: span 2;
+.vi-slider__conta {
+	color: var(--wp--preset--color--testo-tenue);
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1.15rem;
+	font-variant-numeric: tabular-nums;
+	font-weight: 600;
+	letter-spacing: 0.06em;
+	margin: 0;
+	white-space: nowrap;
 }
 
-.vi-galleria figure.vi-galleria__alta {
-	grid-row: span 2;
+.vi-slider__ora {
+	color: var(--wp--preset--color--testo);
+	font-weight: 800;
+}
+
+.vi-slider__avanzamento {
+	background: var(--wp--preset--color--bordo);
+	flex: 1;
+	height: 3px;
+	overflow: hidden;
+	position: relative;
+}
+
+.vi-slider__avanzamento span {
+	background: var(--wp--preset--color--testo);
+	inset: 0;
+	position: absolute;
+	transform: scaleX(0.08);
+	transform-origin: left;
+	transition: transform 0.2s ease;
+}
+
+.vi-slider__freccia {
+	align-items: center;
+	background: transparent;
+	border: 2px solid var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--testo);
+	cursor: pointer;
+	display: flex;
+	flex: 0 0 auto;
+	font-size: 1.3rem;
+	height: 3rem;
+	justify-content: center;
+	padding: 0;
+	width: 3rem;
+}
+
+.vi-slider__freccia:hover:not(:disabled),
+.vi-slider__freccia:focus-visible {
+	background: var(--wp--preset--color--testo);
+	color: var(--wp--preset--color--sfondo);
+}
+
+.vi-slider__freccia:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primario);
+	outline-offset: 2px;
+}
+
+.vi-slider__freccia:disabled {
+	cursor: default;
+	opacity: 0.3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vi-slider__avanzamento span {
+		transition: none;
+	}
 }
 
 /* ---------- Recensioni Google ---------- */
@@ -1154,10 +1274,6 @@
 }
 
 @media (max-width: 781px) {
-	.vi-galleria {
-		--vi-gal-colonne: 2;
-	}
-
 	.vi-recensioni__griglia {
 		grid-template-columns: minmax(0, 1fr);
 	}
@@ -1173,57 +1289,55 @@
 
 /* ---------- Rivista: i numeri dell'anno in corso, mese per mese ---------- */
 
+/* Sei copertine per riga, piccole e allineate; al clic si ingrandiscono (lightbox di WordPress). */
 .vi-archivio__mesi {
 	display: grid;
-	gap: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 2.5vw, 2rem);
-	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: clamp(2rem, 3.5vw, 2.75rem) clamp(1rem, 2vw, 1.75rem);
+	grid-template-columns: repeat(6, minmax(0, 1fr));
 	margin-top: clamp(2rem, 4vw, 3rem) !important;
 }
 
 .vi-mese {
 	display: flex;
 	flex-direction: column;
-	gap: 0.6rem;
+	gap: 0.15rem;
 	margin: 0 !important;
-}
-
-.vi-mese__copertina {
-	margin-bottom: 0.4rem !important;
-}
-
-.vi-mese__copertina img {
-	aspect-ratio: 1000 / 1414;
-	border: 1px solid var(--wp--preset--color--bordo);
-	display: block;
-	height: auto;
-	object-fit: cover;
-	width: 100%;
-}
-
-.vi-mese__copertina a {
-	display: block;
-	transition: transform 0.2s ease;
-}
-
-.vi-mese__copertina a:hover,
-.vi-mese__copertina a:focus-visible {
-	transform: translateY(-4px);
 }
 
 .vi-mese > * {
 	margin: 0 !important;
 }
 
+.vi-mese > .vi-mese__copertina {
+	margin-bottom: 0.85rem !important;
+}
+
+.vi-mese__copertina img {
+	aspect-ratio: 1000 / 1414;
+	box-shadow: 0 1px 2px rgb(22 22 22 / 0.14), 0 12px 24px -14px rgb(22 22 22 / 0.5);
+	display: block;
+	height: auto;
+	object-fit: cover;
+	transition: box-shadow 0.2s ease, transform 0.2s ease;
+	width: 100%;
+}
+
+.vi-mese__copertina:hover img {
+	box-shadow: 0 1px 2px rgb(22 22 22 / 0.14), 0 18px 30px -14px rgb(22 22 22 / 0.55);
+	transform: translateY(-4px);
+}
+
 .vi-mese__nome {
-	font-size: clamp(1.6rem, 2.4vw, 2.1rem);
+	font-size: clamp(1.15rem, 1.5vw, 1.35rem);
+	letter-spacing: 0.02em;
 }
 
 .vi-mese__stato {
 	color: var(--wp--preset--color--testo-tenue);
 	font-family: var(--wp--preset--font-family--titoli);
-	font-size: 1rem;
+	font-size: 0.82rem;
 	font-weight: 600;
-	letter-spacing: 0.06em;
+	letter-spacing: 0.08em;
 	text-transform: uppercase;
 }
 
@@ -1239,15 +1353,31 @@
 	margin-top: 1rem !important;
 }
 
-@media (max-width: 960px) {
+@media (max-width: 1100px) {
+	.vi-archivio__mesi {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 781px) {
 	.vi-archivio__mesi {
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 	}
 }
 
-@media (max-width: 600px) {
+@media (max-width: 480px) {
 	.vi-archivio__mesi {
 		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vi-mese__copertina img {
+		transition: none;
+	}
+
+	.vi-mese__copertina:hover img {
+		transform: none;
 	}
 }
 
@@ -1397,4 +1527,65 @@
 .single-post h1.wp-block-post-title {
 	font-size: clamp(2.4rem, 5.5vw, 4.75rem);
 	text-wrap: balance;
+}
+
+/* ---------- Pulsante «Top»: torna in cima (lo crea vicino.js dopo un po' di scorrimento) ---------- */
+
+.vi-su {
+	align-items: center;
+	background: var(--wp--preset--color--evidenziatore);
+	border: 0;
+	bottom: clamp(1rem, 2.5vw, 2rem);
+	box-shadow: 0 6px 18px -6px rgb(22 22 22 / 0.4);
+	color: var(--wp--preset--color--testo);
+	cursor: pointer;
+	display: flex;
+	font-family: var(--wp--preset--font-family--titoli);
+	font-size: 1rem;
+	font-weight: 800;
+	gap: 0.35rem;
+	letter-spacing: 0.08em;
+	min-height: 44px;
+	opacity: 0;
+	padding: 0.55rem 0.95rem;
+	position: fixed;
+	right: clamp(1rem, 2.5vw, 2rem);
+	text-transform: uppercase;
+	transform: translateY(0.5rem);
+	transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s;
+	visibility: hidden;
+	z-index: 40;
+}
+
+.vi-su.is-visibile {
+	opacity: 1;
+	transform: none;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+	visibility: visible;
+}
+
+.vi-su:hover,
+.vi-su:focus-visible {
+	background: var(--wp--preset--color--scuro);
+	color: var(--wp--preset--color--su-scuro);
+}
+
+.vi-su:focus-visible {
+	outline: 2px solid var(--wp--preset--color--primario);
+	outline-offset: 3px;
+}
+
+/* Su telefono sta sopra la barra dei contatti. */
+@media (max-width: 781px) {
+	body:has(.officina-barra-mobile) .vi-su {
+		bottom: calc(var(--wp--custom--altezza-barra-mobile, 64px) + 0.75rem + env(safe-area-inset-bottom, 0px));
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.vi-su,
+	.vi-su.is-visibile {
+		transform: none;
+		transition: none;
+	}
 }
