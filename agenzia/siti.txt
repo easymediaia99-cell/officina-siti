@@ -20,3 +20,4 @@ easy-media|provvisorio|ssh.demo.easymedia-communication.it|u50-scn585glxibb|1876
 pasticceria-nando|provvisorio|gnldm1133.siteground.biz|u517-gqp3upbmp5gg|18765|~/www/pasticceria-nando.easymedia-communication.it/public_html
 cerquitelli|provvisorio|gnldm1133.siteground.biz|u696-1pa0ji9vuzli|18765|~/www/cerquitelli.easymedia-communication.it/public_html
 il-vicino|provvisorio|gnldm1133.siteground.biz|u760-ylpuouureco8|18765|~/www/ilvicino.easymedia-communication.it/public_html
+abbadia-medica|provvisorio|gnldm1135.siteground.biz|u889-dtz9mzrmbgir|18765|~/www/abbadiamedica.easymedia-communication.it/public_html

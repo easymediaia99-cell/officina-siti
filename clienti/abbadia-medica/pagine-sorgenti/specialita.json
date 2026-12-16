@@ -1,0 +1,863 @@
+[
+ {
+  "titolo": "ALLERGOLOGIA",
+  "img": "img/Abbadia/Attiv/allergologia.jpg",
+  "descrizione": "Si occupa della prevenzione, della diagnosi e del trattamento delle allergie, patologie immunitarie caratterizzate da ipersensibilità verso particolari sostanze e delle malattie ad esse correlate.",
+  "prestazioni": [
+   "Visita allergologica",
+   "Prick test",
+   "Diagnosi e trattamento di allergie respiratorie (oculorinite ed asma bronchiale)",
+   "Diagnosi e trattamento di allergie alimentari",
+   "Sindrome orticaria",
+   "Angioedema",
+   "Dermatiti allergiche"
+  ],
+  "link": "allergologia.html"
+ },
+ {
+  "titolo": "ANALISI DI LABORATORIO",
+  "img": "img/Abbadia/Attiv/analisi.jpg",
+  "descrizione": "Tutte le analisi di laboratorio eseguite in laboratorio ad alta tecnologia con sistema di gestione qualità certificato UNI EN ISO 9001, con risposte in tempi rapidissimi.",
+  "prestazioni": [
+   "Esami di base",
+   "Esami speciali",
+   "Esami rari",
+   "Breath-test urea per Helicobacter pylori"
+  ],
+  "link": "analisi_laboratorio.html"
+ },
+ {
+  "titolo": "ANDROLOGIA",
+  "img": "img/Abbadia/Attiv/andrologia.jpg",
+  "descrizione": "Si occupa della prevenzione, diagnosi e cura delle patologie dell'apparato riproduttivo e sessuale maschile.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "andrologia.html"
+ },
+ {
+  "titolo": "ANGIOLOGIA",
+  "img": "img/Abbadia/Attiv/angiologia.jpg",
+  "descrizione": "La visita angiologica è la valutazione medica del circolo venoso e arterioso, allo scopo di diagnosticare e/o monitorare eventuali patologie.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Ecocolordoppler tronchi sovraortici",
+   "Ecocolordoppler aorta addominale",
+   "Ecocolordoppler arterioso e venoso arti inferiori",
+   "Visita flebologica con ecocolordoppler degli arti inferiori",
+   "Visita proctologica con anoscopia per patologia emorroidaria",
+   "Valutazione del grado della patologia emorroidaria",
+   "Valutazioni delle procedure di prevenzione e terapeutiche"
+  ],
+  "link": "angiologia.html"
+ },
+ {
+  "titolo": "CAMERA IPERBARICA",
+  "img": "img/Abbadia/Attiv/camera_iperbarica.jpg",
+  "descrizione": "Trattamento ossigeno-ossibarico che favorisce la guarigione di lesioni e patologie attraverso la respirazione di ossigeno puro in ambiente pressurizzato.",
+  "prestazioni": [
+   "Sedute di ossigenoterapia iperbarica"
+  ],
+  "link": "camera_iperbarica.html"
+ },
+ {
+  "titolo": "CARDIOLOGIA",
+  "img": "img/Abbadia/Attiv/cardiologia2.jpg",
+  "descrizione": "La cardiologia è la branca della medicina che si occupa di studiare e di trattare le malattie e i disturbi che colpiscono il cuore e le arterie.",
+  "prestazioni": [
+   "Visita specialistica con elettrocardiogramma",
+   "Elettrocardiogramma",
+   "Elettrocardiogramma da sforzo",
+   "Ecocolordoppler cardiaco",
+   "ECG dinamico secondo Holter 24 ore",
+   "ECG dinamico secondo Holter settimana",
+   "Controllo della terapia anticoagulante"
+  ],
+  "link": "cardiologia.html"
+ },
+ {
+  "titolo": "CHINESIOLOGIA",
+  "img": "img/Abbadia/Attiv/chinesiologia.jpg",
+  "descrizione": "Promuove il benessere psicofisico della persona, che sia normodotata o disabile, in ambito sportivo, rieducativo, preventivo, ricreativo e ludico. In base agli obiettivi che il paziente/atleta si è proposto, si interviene attivamente sulla postura, il dimagrimento, la rieducazione del movimento, il potenziamento della struttura muscolare, ecc… tramite varie tipologie di esercizi.",
+  "prestazioni": [
+   "Valutazione chinesiologica e trattamento"
+  ],
+  "link": "chinesiologia.html"
+ },
+ {
+  "titolo": "CHIRURGIA AMBULATORIALE",
+  "img": "img/Abbadia/Attiv/chiamb.jpg",
+  "descrizione": "Quando si parla di “Chirurgia Ambulatoriale” si intendono tutti gli interventi che possono essere eseguiti in anestesia locale., in un ambulatorio chirurgico appositamente attrezzato, che non richiedono nessun ricovero e che prevedono la dimissione del paziente alla fine della procedura chirurgica",
+  "prestazioni": [
+   "Piccola chirurgia ambulatoriale"
+  ],
+  "link": "chirurgia_ambulatoriale.html"
+ },
+ {
+  "titolo": "CHIRURGIA ANCA",
+  "img": "img/Abbadia/Attiv/chianc.jpg",
+  "descrizione": "Permette di intervenire nei casi più avanzati di degenerazione dell’articolazione e per i quali i trattamenti conservativi non sono più sufficienti o non hanno sortito risultati. La chirurgia protesica dell’anca (per esempio in caso di artrosi d’anca, detta anche coxartrosi)",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_anca.html"
+ },
+ {
+  "titolo": "CHIRURGIA COLONNA VERTEBRALE",
+  "img": "img/Abbadia/Attiv/chicol.jpg",
+  "descrizione": "La chirurgia della colonna vertebrale viene eseguita per correggere le patologie spinali che causano dolore al paziente. L'intervento alla schiena viene utilizzato per alleviare il dolore e/o l'intorpidimento associato a tale dolore, che spesso si irradia ad altre aree di schiena, braccia e gambe.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_colonna.html"
+ },
+ {
+  "titolo": "CHIRURGIA ESTETICA",
+  "img": "img/Abbadia/Attiv/estetica.jpg",
+  "descrizione": "La chirurgia estetica è la branca della chirurgia plastica che si occupa di migliorare l’aspetto del corpo e del viso, correggendo inestetismi congeniti o acquisiti.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_estetica.html"
+ },
+ {
+  "titolo": "CHIRURGIA GENERALE",
+  "img": "img/Abbadia/Attiv/chigen.jpg",
+  "descrizione": "La visita di chirurgia generale viene effettuata in presenza di una patologia, diagnosticata o sospetta, in cui si ritenga potenzialmente necessaria una soluzione chirurgica al problema. Il chirurgo può richiedere ulteriori accertamenti, per valutare se l’intervento sia la migliore opzione possibile.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_generale.html"
+ },
+ {
+  "titolo": "CHIRURGIA GINOCCHIO",
+  "img": "img/Abbadia/Attiv/chigin.jpg",
+  "descrizione": "La chirurgia del ginocchio è una procedura volta al trattamento delle patologie dell’articolazione del ginocchio. Queste possono essere dovute a traumi sportivi (es. lesioni del menisco o dei legamenti), a malformazioni o a malattie degenerative (es. artrosi, condropatia).",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_ginocchio.html"
+ },
+ {
+  "titolo": "CHIRURGIA MANO E POLSO",
+  "img": "img/Abbadia/Attiv/chirurgia_mano_polso.jpg",
+  "descrizione": "Diagnosi e trattamento chirurgico delle patologie traumatiche e degenerative della mano e del polso.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_mano_polso.html"
+ },
+ {
+  "titolo": "CHIRURGIA PIEDE E CAVIGLIA",
+  "img": "img/Abbadia/Attiv/chicav.jpg",
+  "descrizione": "Si occupa di migliorare la funzione del piede e della caviglia, agevolarne la ripresa dopo un trauma, portare ad un recupero che non è soltanto estetico ma soprattutto di movimento.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_piede.html"
+ },
+ {
+  "titolo": "CHIRURGIA SPALLA",
+  "img": "img/Abbadia/Attiv/chispa.jpg",
+  "descrizione": "Tratta le lesioni alle spalle riparando i muscoli, il tessuto connettivo o le articolazioni danneggiate che si verificano a causa di infortuni traumatici o di un uso eccessivo.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_spalla.html"
+ },
+ {
+  "titolo": "CHIRURGIA VASCOLARE",
+  "img": "img/Abbadia/Attiv/chivas.jpg",
+  "descrizione": "Diagnosi e preparazione del paziente affetto da una patologia vascolare (in particolare stenosi causati da aterosclerosi, insufficienza venosa cronica, malformazioni, diabete). aneurismi",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "chirurgia_vascolare.html"
+ },
+ {
+  "titolo": "CONSULENZE SPECIALISTICHE A DOMICILIO",
+  "img": "img/Abbadia/Attiv/consulenze_domicilio.jpg",
+  "descrizione": "Per i pazienti che non possono recarsi in ambulatorio, offriamo la possibilità di ricevere le nostre consulenze specialistiche direttamente a domicilio.",
+  "prestazioni": [
+   "Visita specialistica a domicilio"
+  ],
+  "link": "consulenze_domicilio.html"
+ },
+ {
+  "titolo": "DERMATOLOGIA",
+  "img": "img/Abbadia/Attiv/dermatologia.jpg",
+  "descrizione": "Si occupa delle patologie a carico della pelle e degli annessi cutanei (peli, capelli, unghie, ghiandole sudoripare).",
+  "prestazioni": [
+   "Clinica dermatologica e dermatologia chirurgica"
+  ],
+  "link": "dermatologia_tricologia.html"
+ },
+ {
+  "titolo": "DIABETOLOGIA",
+  "img": "img/Abbadia/Attiv/endocrinologia.jpg",
+  "descrizione": "La Diabetologia è una specializzazione dell’endocrinologia che si occupa della diagnosi e cura del diabete e della sindrome metabolica.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "diabetologia.html"
+ },
+ {
+  "titolo": "DIETOLOGIA CLINICA",
+  "img": "img/Abbadia/Attiv/dietologia.jpg",
+  "descrizione": "Si occupa di prevenire, diagnosticare e trattare le patologie legate alla nutrizione ed offre supporto per tutte le malattie acute o croniche che necessitano di interventi nutrizionali specifici.",
+  "prestazioni": [
+   "Diete personalizzate"
+  ],
+  "link": "dietologia.html"
+ },
+ {
+  "titolo": "ECODOPPLER CARDIACO",
+  "img": "img/Abbadia/Attiv/cardiologia.jpg",
+  "descrizione": "L’ecocolordoppler cardiaco è un esame non invasivo che, grazie agli ultrasuoni, permette di studiare la struttura e la funzione del cuore, delle valvole cardiache e il flusso del sangue al suo interno.",
+  "prestazioni": [
+   "Ecocolordoppler cardiaco"
+  ],
+  "link": "ecodoppler_cardiaco.html"
+ },
+ {
+  "titolo": "ECODOPPLER VENOSO ARTERIOSO",
+  "img": "img/Abbadia/Attiv/doppler.jpg",
+  "descrizione": "L’ecocolordoppler è una tecnica di diagnostica per immagini che sfrutta l’effetto “Doppler” dei fluidi in movimento consentendo di raffigurare graficamente il passaggio del sangue nei vasi sanguigni.",
+  "prestazioni": [
+   "Ecocolordoppler vasi arteriosi e venosi di collo, addome, arti superiori ed inferiori"
+  ],
+  "link": "diagnostica_ecodoppler.html"
+ },
+ {
+  "titolo": "ECOGRAFIA",
+  "img": "img/Abbadia/Attiv/ecogref.jpg",
+  "descrizione": "La Diagnostica Ecografica è una metodica di diagnostica per immagini che utilizza onde sonore (ultrasuoni). È una metodica affidabile, immediata, veloce e sicura, praticamente priva di controindicazioni. Allo stesso tempo permette di esaminare diversi organi e tessuti del nostro corpo.",
+  "prestazioni": [
+   "Ecografia muscolo-tendinea e parti molli",
+   "Ecografia tiroidea",
+   "Ecografia mammaria",
+   "Ecografia addominale completa",
+   "Ecografia epatobiliare e pancreatica",
+   "Ecografia renale e vescicale",
+   "Ecografia della pelvi (maschile per vescica e prostata e femminile per vescica utero ed ovaie)",
+   "Ecografia anca neonatale"
+  ],
+  "link": "diagnostica_ecografica.html"
+ },
+ {
+  "titolo": "ELETTROCARDIOGRAFIA",
+  "img": "img/Abbadia/Attiv/elettrocardiografia.jpg",
+  "descrizione": "Esame diagnostico non invasivo che registra l'attività elettrica del cuore, utile per individuare aritmie e altre patologie cardiache.",
+  "prestazioni": [
+   "Elettrocardiogramma"
+  ],
+  "link": "elettrocardiografia.html"
+ },
+ {
+  "titolo": "ELETTROCARDIOGRAFIA DA SFORZO",
+  "img": "img/Abbadia/Attiv/elettrocardiografia_sforzo.jpg",
+  "descrizione": "Elettrocardiogramma eseguito durante uno sforzo fisico controllato, per valutare la risposta del cuore sotto stress.",
+  "prestazioni": [
+   "ECG da sforzo"
+  ],
+  "link": "elettrocardiografia_sforzo.html"
+ },
+ {
+  "titolo": "ELETTROENCEFALOGRAFIA",
+  "img": "img/Abbadia/Attiv/elettroencefalografia.jpg",
+  "descrizione": "Esame che registra l'attività elettrica cerebrale, utilizzato nella diagnosi di epilessia e di altri disturbi neurologici.",
+  "prestazioni": [
+   "Elettroencefalogramma"
+  ],
+  "link": "elettroencefalografia.html"
+ },
+ {
+  "titolo": "ELETTROMIOGRAFIA",
+  "img": "img/Abbadia/Attiv/elettromiografia.jpg",
+  "descrizione": "Esame diagnostico che valuta l'attività elettrica dei muscoli e la funzionalità dei nervi periferici.",
+  "prestazioni": [
+   "Elettromiografia"
+  ],
+  "link": "elettromiografia.html"
+ },
+ {
+  "titolo": "ENDOCRINOLOGIA",
+  "img": "img/Abbadia/Attiv/endocrinologia.jpg",
+  "descrizione": "Si occupa di tutte quelle situazioni fisiologiche e patologiche legate alla funzionalità degli ormoni e delle ghiandole che li secernono.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "endocrinologia.html"
+ },
+ {
+  "titolo": "EPATOLOGIA",
+  "img": "img/Abbadia/Attiv/epatologia.jpg",
+  "descrizione": "L'epatologia è la branca della medicina che si occupa delle patologie di fegato, cistifellea e vie biliari.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "epatologia.html"
+ },
+ {
+  "titolo": "ESAMI DIAGNOSTICI A DOMICILIO",
+  "img": "img/Abbadia/Attiv/esami_domicilio.jpg",
+  "descrizione": "Un servizio dedicato ai pazienti impossibilitati a muoversi, che permette di effettuare esami diagnostici direttamente presso la propria abitazione.",
+  "prestazioni": [
+   "Esami diagnostici a domicilio"
+  ],
+  "link": "esami_domicilio.html"
+ },
+ {
+  "titolo": "FISIATRIA",
+  "img": "img/Abbadia/Attiv/fisiatria.jpg",
+  "descrizione": "Si occupa della riabilitazione e del recupero delle funzioni del paziente, in particolar modo dal punto di vista ortopedico, neurologico e respiratorio. Non si rivolge quindi soltanto al trattamento della patologia, ma interviene per migliorare la situazione globale in cui versa l’individuo che presenta condizioni problematiche di varia tipologia, in particolar modo dal punto di vista ortopedico, neurologico e respiratorio.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "fisiatria.html"
+ },
+ {
+  "titolo": "FISIOCHINESITERAPIA",
+  "img": "img/Abbadia/Attiv/fisioterapia.jpg",
+  "descrizione": "La fisiochinesiterapia è il trattamento volto alla riabilitazione motoria attraverso il recupero muscolare e articolare del paziente, mediante l'intervento manuale o strumentale.",
+  "prestazioni": [
+   "Elettroanalgesia",
+   "Magnetoterapia",
+   "Laserterapia",
+   "Ultrasuoni",
+   "Ionoforesi",
+   "Tecar",
+   "InterX",
+   "Laser YAG",
+   "Tesla",
+   "Frems Lorenz Therapy",
+   "Energia vibratoria",
+   "Massoterapia",
+   "Neurotaping e bendaggio funzionale",
+   "Preparazione ad interventi di chirurgia protesica",
+   "Riabilitazione neurologica",
+   "Rieducazione nella incontinenza urinaria",
+   "Rieducazione post-traumatica e post-operatoria, motoria e funzionale",
+   "Ginnastica posturale individuale e collettiva",
+   "Rieducazione posturale metodo Mezieres, metodo raggi-pancafit",
+   "Rieducazione in acqua"
+  ],
+  "link": "fisiochinesiterapia.html"
+ },
+ {
+  "titolo": "FOOTBALANCE",
+  "img": "img/Abbadia/Attiv/plantari2.jpg",
+  "descrizione": "FootBalance - plantari dinamici 100% personalizzati in pochi minuti.",
+  "prestazioni": [],
+  "link": "plantari.html"
+ },
+ {
+  "titolo": "GASTROENTEROLOGIA",
+  "img": "img/Abbadia/Attiv/gastroenterologia.jpg",
+  "descrizione": "Si occupa dei problemi legati all’apparato digerente, quali la cattiva digestione (dispepsia), il bruciore nella zona dello stomaco, il gonfiore addominale e i disturbi dell'alvo. (come, per esempio, stipsi o diarrea), con lo scopo di aiutare il paziente a capire e risolvere il proprio problema.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Gastroscopia",
+   "Colonscopia",
+   "PH impedenziometria esofagea 24 ore",
+   "Manometria esofagea",
+   "Manometria anorettale"
+  ],
+  "link": "gastroenterologia.html"
+ },
+ {
+  "titolo": "GERIATRIA",
+  "img": "img/Abbadia/Attiv/geriatria.jpg",
+  "descrizione": "Si occupa dell’anziano e delle malattie che accadono in tale età, con l’obiettivo di ritardare il declino funzionale e cognitivo e di mantenere quindi il miglior possibile grado di autonomia e di qualità della vita.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Valutazione demenze e disabilità",
+   "Valutazione delle cadute"
+  ],
+  "link": "geriatria.html"
+ },
+ {
+  "titolo": "GINECOLOGIA",
+  "img": "img/Abbadia/Attiv/ginecologia.jpg",
+  "descrizione": "La ginecologia è la branca della medicina che si occupa dello studio della fisiologia e delle patologie dell'apparato riproduttivo femminile.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "ginecologia.html"
+ },
+ {
+  "titolo": "GNATOLOGIA",
+  "img": "img/Abbadia/Attiv/gnatologia.jpg",
+  "descrizione": "Si occupa dello studio e della cura di tutte le patologie a carico degli organi responsabili della masticazione e delle relative funzioni. fonazione, deglutizione e postura. In particolare si occupa della cura delle articolazioni temporo-mandibolari, mandibola, mascella, lingua e denti.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "gnatologia.html"
+ },
+ {
+  "titolo": "HOLTER CARDIACO",
+  "img": "img/Abbadia/Attiv/holter_cardiaco.jpg",
+  "descrizione": "Monitoraggio continuo dell'attività cardiaca nelle 24 ore, utile per individuare aritmie non rilevabili con un elettrocardiogramma standard.",
+  "prestazioni": [
+   "Holter cardiaco (ECG dinamico)"
+  ],
+  "link": "holter_cardiaco.html"
+ },
+ {
+  "titolo": "HOLTER PRESSIONE",
+  "img": "img/Abbadia/Attiv/holter_pressione.jpg",
+  "descrizione": "Monitoraggio della pressione arteriosa nell'arco delle 24 ore, per una valutazione accurata dell'andamento pressorio quotidiano.",
+  "prestazioni": [
+   "Holter pressorio"
+  ],
+  "link": "holter_pressione.html"
+ },
+ {
+  "titolo": "LOGOPEDIA",
+  "img": "img/Abbadia/Attiv/logopedia.jpg",
+  "descrizione": "Prevenzione, valutazione e trattamento dei disturbi della comunicazione, del linguaggio, della voce e della deglutizione.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "logopedia.html"
+ },
+ {
+  "titolo": "MAMMOGRAFIA",
+  "img": "img/Abbadia/Attiv/mammografia2.jpg",
+  "descrizione": "La mammografia è un esame radiologico che, attraverso l'utilizzazione di raggi X a basso dosaggio permette di visualizzare eventuali noduli non palpabili.",
+  "prestazioni": [
+   "Mammografia con tomosintesi"
+  ],
+  "link": "mammografia.html"
+ },
+ {
+  "titolo": "MEDICINA DELLO SPORT",
+  "img": "img/Abbadia/Attiv/sport.jpg",
+  "descrizione": "Effettua direttamente tutti gli esami clinico strumentali previsti dalle normative vigenti in materia di accertamento e certificazione dell’idoneità alla pratica sportiva agonistica e non agonistica per gli atleti di tutte le età.",
+  "prestazioni": [
+   "Certificazione per idoneità sport agonistico"
+  ],
+  "link": "medicina_sport.html"
+ },
+ {
+  "titolo": "MEDICINA ESTETICA",
+  "img": "img/Abbadia/Attiv/estetica.jpg",
+  "descrizione": "La medicina estetica è una branca medica, a carattere internistico, che si occupa di migliorare la qualità della vita di chi vive un disagio per un inestetismo. Inoltre propone un programma di prevenzione e terapia dell'invecchiamento generale e cutaneo e si occupa della correzione degli inestetismi dell'intero organismo.",
+  "prestazioni": [
+   "Biorivivitalizzazione",
+   "Biostimolazione",
+   "Botulino",
+   "Carbossiterapia",
+   "Cavitazione",
+   "Filler",
+   "Linfodrenaggio",
+   "Mesoterapia omotossicologia",
+   "Radiofrequenza"
+  ],
+  "link": "medicina_estetica.html"
+ },
+ {
+  "titolo": "MEDICINA INTERNA",
+  "img": "img/Abbadia/Attiv/medicina_interna.jpg",
+  "descrizione": "La medicina interna è una branca della medicina molto ampia che si occupa di diagnosticare e trattare patologie molto diverse e complesse affrontandole dal punto di vista medico, contrapposto a quello più prettamente chirurgico.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "medicina_interna.html"
+ },
+ {
+  "titolo": "MEDICINA LEGALE",
+  "img": "img/Abbadia/Attiv/legale.jpg",
+  "descrizione": "La medicina legale si occupa dei rapporti tra la medicina e la legge e fa parte della medicina pubblica. Si suddivide in medicina giuridica, che si occupa dell'evoluzione del diritto, dell'interpretazione delle norme e della loro applicabilità dal punto di vista medico e in medicina forense, che utilizza la medicina al fine di accertamento di singoli casi di interesse giudiziario.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "medicina_legale.html"
+ },
+ {
+  "titolo": "MOC",
+  "img": "img/Abbadia/Attiv/moc.jpg",
+  "descrizione": "La valutazione della densità minerale ossea è un passo particolarmente importante nella diagnosi di fragilità scheletrica, poiché consente di stimare il rischio di frattura. La densitometria ossea (conosciuta anche con l’acronimo MOC) eseguita mediante la tecnica a doppio raggio X (DEXA – Densitometria Ossea) è un esame semplice, affidabile e a bassa esposizione radiante, che analizza la densità minerale ossea dello scheletro, dunque la massa e la quantità di minerali (tra cui ha particolare importanza il fosfato di calcio) in esso presenti, a livello della colonna vertebrale e al femore prossimale.",
+  "prestazioni": [
+   "Mineralometria ossea computerizzata con tecnica DEXA"
+  ],
+  "link": "moc.html"
+ },
+ {
+  "titolo": "NEFROLOGIA",
+  "img": "img/Abbadia/Attiv/nefrologia.jpg",
+  "descrizione": "Si occupa di disturbi che colpiscono le unità funzionali dei reni o i vasi a essi associati, ma anche le malattie del metabolismo dei minerali. tubulari/interstiziali glomerulari/vascolari",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "nefrologia.html"
+ },
+ {
+  "titolo": "NEUROCHIRURGIA",
+  "img": "img/Abbadia/Attiv/neurochirurgia.jpg",
+  "descrizione": "Interviene sul sistema nervoso centrale e sul sistema nervoso periferico accedendo perciò al cervello, al midollo spinale, alla colonna vertebrale e ai nervi. Si occupa del trattamento chirurgico e della diagnosi di patologie neurochirurgiche (es: neoplasie, tumori, patologie del rachide, scoliosi, idrocefalo, epilessia, demenze e Parkinson farmaco-resistenti).",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "neurochirurgia.html"
+ },
+ {
+  "titolo": "NEUROFISIOLOGIA",
+  "img": "img/Abbadia/Attiv/neurologia.jpg",
+  "descrizione": "Contribuisce a ottenere una diagnosi delle malattie e dei disturbi che possono colpire il sistema nervoso, influenzando di conseguenza anche il funzionamento dei muscoli.",
+  "prestazioni": [
+   "Elettroencefalografia",
+   "Elettromiografia"
+  ],
+  "link": "neurofisiologia.html"
+ },
+ {
+  "titolo": "NEUROLOGIA",
+  "img": "img/Abbadia/Attiv/neurologia2.jpg",
+  "descrizione": "Si occupa dello studio e del trattamento dei disturbi del sistema nervoso, sia quello centrale (il cervello e il midollo spinale) che quello periferico. (costituito da tutti gli altri elementi nervosi, incluse le strutture presenti negli occhi, nelle orecchie e nella pelle).",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "neurologia.html"
+ },
+ {
+  "titolo": "NEUROPSICHIATRIA INFANTILE",
+  "img": "img/Abbadia/Attiv/neuropsichiatriainf.jpg",
+  "descrizione": "Si occupa dello sviluppo neuropsichico e dei suoi disturbi, neurologici o psichici nel bambino dall’età da zero ai diciotto anni. Prevede la presa in carico di patologie neurologiche e psichiatriche del bambino, di origine ereditaria o acquisita dall’ambiente esterno, che compromettono i processi di maturazione dell’individuo e di sviluppo dell’area motoria, sensoriale, linguistica, intellettiva e relazionale.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "neuropsichiatria_infantile.html"
+ },
+ {
+  "titolo": "OCULISTICA",
+  "img": "img/Abbadia/Attiv/oculistica2.jpg",
+  "descrizione": "Si occupa di prevenzione, diagnosi, riabilitazione e terapia sia medica sia chirurgica delle malattie dell'apparato visivo. dell'occhio e dei suoi annessi, della correzione dei vizi refrattivi (vizi di rifrazione o ametropia) e delle patologie visive correlate.",
+  "prestazioni": [
+   "Visita specialistica con tonometria e fundus oculi",
+   "Visita specialistica per chirurgia della cataratta, del glaucoma, degli annessi e della retina",
+   "Consulenza per laser terapia Argon e YAG per la patologia della retina, del glaucoma e della cataratta, per esami diagnostici strumentali per la patologia del glaucoma e della retina (GLAID, campo visivo computerizzato, OCT, ecografia oculare, ecc.), per l’eliminazione di miopia, astigmatismo ed ipermetropia"
+  ],
+  "link": "oculistica.html"
+ },
+ {
+  "titolo": "ORTOPEDIA",
+  "img": "img/Abbadia/Attiv/ortopedia.jpg",
+  "descrizione": "Si occupa di prevenire e di curare le alterazioni anatomiche e funzionali dell'apparato motore, congenite o acquisite. (per cause patologiche o traumatiche, o anche posturali)",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "ortopedia.html"
+ },
+ {
+  "titolo": "ORTOPEDIA PEDIATRICA",
+  "img": "img/Abbadia/Attiv/ortopediaped.jpg",
+  "descrizione": "Si occupa della diagnosi e della terapia di tutte le patologie di pertinenza ortopedica, primitive e secondarie, che possono fare la loro comparsa dalla nascita fino al diciottesimo anno di vita.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "ortopedia_pediatrica.html"
+ },
+ {
+  "titolo": "ORTOTTICA",
+  "img": "img/Abbadia/Attiv/oculistica.jpg",
+  "descrizione": "L’obiettivo della visita ortottica è diagnosticare la presenza di anomalie a carico dell’apparato neuromuscolare dell’occhio e le alterazioni che da questi derivano. (alterazioni a carico dei muscoli degli occhi, deficit dei nervi che comandano i muscoli degli occhi) (visione doppia, confusione, strabismo, ambliopia, anisometropia, paralisi oculari, ecc) e disporre il trattamento adatto al disturbo riscontrato. Attraverso la visita ortottica si può anche monitorare l’eventuale evoluzione di una patologia già diagnosticata.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "ortottica.html"
+ },
+ {
+  "titolo": "OSTEOPATIA",
+  "img": "img/Abbadia/Attiv/osteopatia.jpg",
+  "descrizione": "Attraverso manipolazioni e manovre specifiche si dimostra efficace per la prevenzione, valutazione ed il trattamento di disturbi che interessano l’apparato neuro-muscolo scheletrico. È una medicina manuale, un sistema di diagnosi e trattamento che pur basandosi sulle scienze fondamentali e le conoscenze mediche tradizionali (anatomia, fisiologia, biomeccanica, neurologia, ecc..) non prevede l’uso di farmaci né il ricorso alla chirurgia,",
+  "prestazioni": [
+   "Valutazione e trattamenti"
+  ],
+  "link": "osteopatia.html"
+ },
+ {
+  "titolo": "OSTETRICIA",
+  "img": "img/Abbadia/Attiv/ostetricia.jpg",
+  "descrizione": "Si occupa della gravidanza, dal concepimento al parto, e si interessa del benessere, della prevenzione e delle patologie dell’apparato femminile.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Pap test",
+   "Colposcopia",
+   "Visita senologica e ecografia mammaria",
+   "Ecografia ginecologica: Ecocolordoppler",
+   "Isterosonoscopia",
+   "Ecografia ostetrica: Ecografia morfologica",
+   "Ecografia 3D, 4D, 5D",
+   "Flussimetria",
+   "Diagnosi prenatale: Amniocentesi",
+   "Screening biochimico anomalie cromosomiche fetali",
+   "Cardiotocografia",
+   "Sterilità: Ecomonitoraggio ovulazione"
+  ],
+  "link": "ostetricia.html"
+ },
+ {
+  "titolo": "OTORINOLARINGOIATRIA",
+  "img": "img/Abbadia/Attiv/otorino.jpg",
+  "descrizione": "Si occupa della salute delle strutture presenti nell’orecchio, nel naso e nella gola diagnosticando, trattando e monitorando le patologie e i disturbi che possono colpirli.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Esame audiometrico e impedenziometrico",
+   "Consulenza per chirurgia del naso, per chirurgia faringolaringea, per chirurgia dell’orecchio e per chirurgia del collo, per chirurgia oncologica ORL",
+   "Diagnosi e terapia vertigine, sordità e acufeni"
+  ],
+  "link": "otorinolaringoiatria.html"
+ },
+ {
+  "titolo": "OTORINOLARINGOIATRIA PEDIATRICA",
+  "img": "img/Abbadia/Attiv/otorinoped.jpg",
+  "descrizione": "Si occupa della salute delle strutture presenti nell’orecchio, nel naso e nella gola diagnosticando, trattando e monitorando le patologie e i disturbi che possono colpirli e che possono fare la loro comparsa dalla nascita fino al diciottesimo anno di vita.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "otorinolaringoiatria_pediatrica.html"
+ },
+ {
+  "titolo": "PALESTRA MEDICA",
+  "img": "img/Abbadia/Attiv/palestra.jpg",
+  "descrizione": "Al suo interno si svolgono attività di ginnastica riabilitativa, di riabilitazione e di rieducazione motoria. programmi personalizzati per la preparazione fisica e atletica oltre che a percorsi di prevenzione per gli infortuni di tipo muscolare",
+  "prestazioni": [],
+  "link": "palestra_medica.html"
+ },
+ {
+  "titolo": "PEDIATRIA",
+  "img": "img/Abbadia/Attiv/pediatria.jpg",
+  "descrizione": "Si occupa dello sviluppo psicofisico dei bambini e della diagnosi e terapia delle malattie infantili.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "pediatria.html"
+ },
+ {
+  "titolo": "PNEUMOLOGIA",
+  "img": "img/Abbadia/Attiv/pneumologia.jpg",
+  "descrizione": "Si occupa delle malattie dell'apparato respiratorio, e quindi dei polmoni, dei suoi annessi e delle vie respiratorie. I suoi obiettivi sono quelli di escludere, diagnosticare o monitorare un disturbo a carico di queste strutture indispensabili alla vita. Il consulto dello pneumologo può essere richiesto per accertare la natura di sintomi quali la sensazione di oppressione al torace e dolore, difficoltà nella respirazione, l'affanno a riposo, rumori e sibili durante la respirazione ma anche tosse persistente, espettorazioni di catarro magari con tracce di sangue oppure apnee notturne.",
+  "prestazioni": [
+   "Visita specialistica con spirometria semplice",
+   "Spirometria con test di broncodilatazione",
+   "Test del cammino ( 6 MWT )",
+   "Diagnosi e terapia della interstiziopatia polmonare"
+  ],
+  "link": "pneumologia.html"
+ },
+ {
+  "titolo": "PODOLOGIA",
+  "img": "img/Abbadia/Attiv/plantari.jpg",
+  "descrizione": "Si occupa dello studio delle malattie e delle anomalie che colpiscono i piedi per diagnosticare e trattare le diverse condizioni e deformità per mezzo di tecniche terapeutiche tipiche della podologia.",
+  "prestazioni": [
+   "Trattamento di unghie ipertrofiche, micotiche, deformate, di lesioni periungueali e verruche plantari e digitali, di ipercheratosi cutanee, cheratosi, discheratosi e lesioni conseguenti, e ulcerazioni trofiche",
+   "Prevenzione e cura del piede piatto infantile, del piede doloroso e artrosico, del piede diabetico",
+   "Ortesi digitali in silicone per dita a martello e alluce valgo",
+   "Valutazione dei carichi plantari ed eventuale indicazione per plantari",
+   "Rieducazione ungueale",
+   "Lumix",
+   "Laser Multidiodico"
+  ],
+  "link": "podologia.html"
+ },
+ {
+  "titolo": "POLISONNOGRAFIA",
+  "img": "img/Abbadia/Attiv/polisonnografia.jpg",
+  "descrizione": "Consente di diagnosticare disturbi del sonno di origine respiratoria e neurologica in pazienti adulti e bambini. In base ad un’accurata diagnosi e attenta valutazione dei risultati del test, si può diagnosticare la natura del disturbo notturno e pianificare, tenendo conto le esigenze del paziente, la terapia più opportuna.",
+  "prestazioni": [
+   "Polisonnografia"
+  ],
+  "link": "polisonnografia.html"
+ },
+ {
+  "titolo": "POSTUROLOGIA",
+  "img": "img/Abbadia/Attiv/posturologia.jpg",
+  "descrizione": "Studia i rapporti tra la postura del corpo e determinate patologie algiche che deriverebbero da un errato assetto posturale. I vari recettori del corpo se squilibrati potrebbero alterare la postura dell'individuo causando posizioni corporee scorrette nei tre assi dello spazio che, se in un primo tempo risultano anche asintomatiche, nel tempo potrebbero causare patologie algiche riferibili anche e/o solamente in altri apparati corporei lontani dal distretto in disfunzione.",
+  "prestazioni": [
+   "Valutazione specialistica"
+  ],
+  "link": "posturologia.html"
+ },
+ {
+  "titolo": "PSICHIATRIA",
+  "img": "img/Abbadia/Attiv/psichiatria.jpg",
+  "descrizione": "Si occupa dello studio sperimentale, della prevenzione, della cura e della riabilitazione dei disturbi mentali. Essa è definibile come una \"disciplina di sintesi\", in quanto il mantenimento e il perseguimento della salute mentale, che è lo scopo fondamentale della psichiatria, viene ottenuto prendendo in considerazione diversi ambiti: medico-farmacologici, neurologici, psicologici, sociologici, giuridici, politici.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Disturbi della sessualità",
+   "Psicoterapia individuale e di coppia"
+  ],
+  "link": "psichiatria.html"
+ },
+ {
+  "titolo": "PSICOLOGIA",
+  "img": "img/Abbadia/Attiv/psicologia.jpg",
+  "descrizione": "Serve a capire le origini del nostro modo di funzionare, di comportarci e di essere studiandolo in relazione alla nostra esperienza. La psicologia è la scienza che studia i meccanismi della mente, analizza le dinamiche comportamentali e affettive.",
+  "prestazioni": [
+   "Consulenza specialistica"
+  ],
+  "link": "psicologia.html"
+ },
+ {
+  "titolo": "PUNTO PRELIEVI",
+  "img": "img/Abbadia/Attiv/prelievi.jpg",
+  "descrizione": "Prelievi per tutte le analisi di laboratorio, breath-test urea per helicobacter pylori e servizio prelievi a domicilio. Prelievi senza prenotazione il martedì e il venerdì dalle 8.00 alle 10.00.",
+  "prestazioni": [],
+  "link": "prelievi.html"
+ },
+ {
+  "titolo": "RADIOLOGIA DOMICILIARE",
+  "img": "img/Abbadia/Attiv/radiologia_domiciliare.jpg",
+  "descrizione": "Esami radiologici eseguiti direttamente a domicilio per i pazienti con difficoltà di spostamento.",
+  "prestazioni": [
+   "Radiologia a domicilio"
+  ],
+  "link": "radiologia_domiciliare.html"
+ },
+ {
+  "titolo": "RADIOLOGIA TRADIZIONALE",
+  "img": "img/Abbadia/Attiv/radiologia.jpg",
+  "descrizione": "La radiologia tradizionale costituisce la metodica di diagnostica per immagini più classica e di più ampio utilizzo per studiare diverse strutture anatomiche. Metodica di imaging di prima scelta per esaminare il torace (ed avere informazioni sull’ apparato respiratorio e cardiovascolare), l’apparato scheletrico e,in particolari casi, l’addome.",
+  "prestazioni": [
+   "Rx torace",
+   "Rx addome",
+   "Rx anca",
+   "Rx bacino",
+   "Rx scapola",
+   "Rx spalla",
+   "Rx omero",
+   "Rx femore",
+   "Rx gamba",
+   "Rx ginocchio",
+   "Rx caviglia",
+   "Rx polso",
+   "Rx mano",
+   "Rx piede",
+   "Rx clavicola",
+   "Rx sterno",
+   "Rx emicostato",
+   "Rx coste o rx scheletro costale bilaterale",
+   "Rx gomito",
+   "Rx braccio",
+   "Rx ossa nasali",
+   "Rx seni paranasali",
+   "Rx colonna vertebrale cervicale",
+   "Rx colonna vertebrale dorsale",
+   "Rx colonna vertebrale lombo sacrale",
+   "Rx bacino sotto carico",
+   "Rx ginocchia sotto carico"
+  ],
+  "link": "radiologia.html"
+ },
+ {
+  "titolo": "RIABILITAZIONE",
+  "img": "img/Abbadia/Attiv/riabilitazione.jpg",
+  "descrizione": "Percorsi personalizzati di recupero funzionale e motorio a seguito di traumi, interventi chirurgici o patologie neurologiche.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "riabilitazione.html"
+ },
+ {
+  "titolo": "RISONANZA MAGNETICA SETTORIALE TOTAL BODY APERTA",
+  "img": "img/Abbadia/Attiv/risonanza.jpg",
+  "descrizione": "Risonanza magnetica settoriale total body aperta di ultima generazione e con immagini di elevata qualità.",
+  "prestazioni": [
+   "SPALLA",
+   "GOMITO",
+   "POLSO",
+   "MANO",
+   "ANCA",
+   "GINOCCHIO",
+   "CAVIGLIA",
+   "PIEDE",
+   "COLONNA CERVICALE",
+   "COLONNA DORSALE",
+   "COLONNA LOMBARE",
+   "BACINO",
+   "SENI PARANASALI",
+   "ALTRO"
+  ],
+  "link": "risonanza.html"
+ },
+ {
+  "titolo": "SCIENZE DELLA ALIMENTAZIONE",
+  "img": "img/Abbadia/Attiv/scienzealim.jpg",
+  "descrizione": "Si occupa del rapporto tra alimentazione, nutrizione e stato di benessere psicofisico della persona.",
+  "prestazioni": [
+   "Obesità e sorveglianza nutrizionale nelle varie età della vita: infanzia, adolescenza, età matura, senescenza",
+   "Diete alimentari specifiche per individui affetti da particolari patologie per esempio diabete, ipertensione arteriosa e sindrome metabolica",
+   "Consulenze nutrizionali per vegani e vegetariani",
+   "Consigli dietetici pre e post chirurgia bariatrica",
+   "Consigli nutrizionali pediatrici, in gravidanza e post-parto",
+   "Valutazione rischio e sicurezza alimenti",
+   "Preparazioni galeniche",
+   "Test intolleranze e Test genetici"
+  ],
+  "link": "scienze_alimentazione.html"
+ },
+ {
+  "titolo": "SENOLOGIA",
+  "img": "img/Abbadia/Attiv/senologia.jpg",
+  "descrizione": "Si occupa in particolare dello studio delle malattie che riguardano la mammella, con particolare attenzione ai tumori che coinvolgono questa parte del corpo femminile.",
+  "prestazioni": [
+   "Visita specialistica con ecografia",
+   "Mammografia con tomosintesi",
+   "Il GIOTTO CLASS è un dispositivo per mammografia con tomosintesi realizzato con tecnologie originali e all’avanguardia che garantiscono il migliore risultato clinico utilizzando dosi basse."
+  ],
+  "link": "senologia.html"
+ },
+ {
+  "titolo": "TERAPIA DEL DOLORE OSTEOARTICOLARE",
+  "img": "img/Abbadia/Attiv/terdol.jpg",
+  "descrizione": "Il dolore muscoloscheletrico, considerato per molto tempo come sintomo di una malattia, oggi rappresenta una vera patologia da diagnosticare, misurare e trattare con appropriatezza secondo percorsi clinici definiti.",
+  "prestazioni": [
+   "Terapia medica antalgica",
+   "Mesoterapia antalgica",
+   "Agopuntura di sintesi funzionale antalgica",
+   "Carbossiterapia antalgica",
+   "Terapie infiltrative articolari ecoguidate"
+  ],
+  "link": "diagnosi_dolore.html"
+ },
+ {
+  "titolo": "TRICOLOGIA",
+  "img": "img/Abbadia/Attiv/dermatologia.jpg",
+  "descrizione": "Si occupa della diagnosi e della cura delle patologie dei capelli e del cuoio capelluto, come la caduta dei capelli (alopecia), la forfora e la dermatite seborroica.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "tricologia.html"
+ },
+ {
+  "titolo": "UROLOGIA",
+  "img": "img/Abbadia/Attiv/urologia.jpg",
+  "descrizione": "Si occupa delle patologie a carico dell'apparato urinario maschile e femminile e degli organi genitali maschili esterni. Tra le principali patologie di pertinenza urologica si annoverano i tumori dell'apparato urinario e riproduttivo maschile, tra cui il tumore della prostata che è il tumore di riscontro più frequente negli uomini, i disturbi della minzione e la calcolosi urinaria che è tra le prime cause di accesso ai pronto soccorso.",
+  "prestazioni": [
+   "Visita specialistica",
+   "Ecografia renale e vescicale",
+   "Ecografia vescico prostatica, sovrapubica e transrettale",
+   "Uroflussimetria"
+  ],
+  "link": "urologia.html"
+ },
+ {
+  "titolo": "VISITE PER PATENTE DI GUIDA",
+  "img": "img/Abbadia/Attiv/rinnovopatenti.jpg",
+  "descrizione": "Il rinnovo consiste in una visita per l'accertamento dei requisiti fisici e psichici di idoneità alla guida. La patente di guida deve essere rinnovata a scadenze diverse a seconda della categoria posseduta e dell’età del conducente.",
+  "prestazioni": [
+   "Visite per rinnovo e rilascio patenti di guida"
+  ],
+  "link": "visite_rinnovo_patente.html"
+ },
+ {
+  "titolo": "VULNOLOGIA",
+  "img": "img/Abbadia/Attiv/vulnologia.jpg",
+  "descrizione": "Si occupa della prevenzione delle lesioni cutanee croniche e di tutte quelle attività di assistenza e terapia per favorirne la guarigione.",
+  "prestazioni": [
+   "Visita specialistica"
+  ],
+  "link": "vulnologia.html"
+ }
+]

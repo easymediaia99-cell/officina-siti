@@ -8,3 +8,4 @@ Una riga per ogni bozza fatta con la procedura `bozza-trattativa`, che la aggior
 | 2026-12-03 | pasticceria-nando | Lara Udini | pasticceria-nando.easymedia-communication.it | bozza mandata, in attesa | — |
 | 2026-12-04 | cerquitelli | Francesco | cerquitelli.easymedia-communication.it | bozza mandata, in attesa | — |
 | 2026-12-04 | il-vicino | Francesco | ilvicino.easymedia-communication.it | bozza pronta, da mandare | — |
+| 2026-12-16 | abbadia-medica | Lara Udini | abbadiamedica.easymedia-communication.it | bozza pronta, da mandare | — |

@@ -1,0 +1,27 @@
+{
+  "nome": "Abbadia Medica",
+  "tipo": "MedicalClinic",
+  "descrizione": "Poliambulatorio medico specialistico con due sedi a Orvieto, Arcone e Fanello: visite specialistiche, punto prelievi, risonanza magnetica aperta, radiologia, MOC, ecografia e mammografia.",
+  "indirizzo": { "via": "Strada dell'Arcone 13Q", "cap": "05018", "citta": "Orvieto", "provincia": "TR", "paese": "IT" },
+  "zona_servita": "Orvieto e dintorni",
+  "telefono": "0763 301592",
+  "whatsapp": "0763 301592",
+  "email": "",
+  "orari": {
+    "lun": { "stato": "aperto", "dalle1": "09:00", "alle1": "20:00" },
+    "mar": { "stato": "aperto", "dalle1": "09:00", "alle1": "20:00" },
+    "mer": { "stato": "aperto", "dalle1": "09:00", "alle1": "20:00" },
+    "gio": { "stato": "aperto", "dalle1": "09:00", "alle1": "20:00" },
+    "ven": { "stato": "aperto", "dalle1": "09:00", "alle1": "20:00" },
+    "sab": { "stato": "aperto", "dalle1": "09:00", "alle1": "12:00" },
+    "dom": { "stato": "chiuso" }
+  },
+  "note_orari": "Chiuso nelle festività e il 19 marzo, San Giuseppe, patrono di Orvieto.",
+  "social": { "facebook": "https://www.facebook.com/AbbadiaMedica" },
+  "gtm_id": "",
+  "legale": {
+    "gestore_sito": "Easy Media",
+    "hosting": "SiteGround",
+    "conservazione_richieste": "12 mesi"
+  }
+}

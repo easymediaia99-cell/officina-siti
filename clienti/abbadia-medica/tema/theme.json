@@ -1,0 +1,190 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.8/theme.json",
+	"version": 3,
+	"settings": {
+		"color": {
+			"palette": [
+				{
+					"slug": "sfondo",
+					"name": "Bianco",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "superficie",
+					"name": "Nebbia",
+					"color": "#F2F6FA"
+				},
+				{
+					"slug": "testo",
+					"name": "Testo",
+					"color": "#212529"
+				},
+				{
+					"slug": "testo-tenue",
+					"name": "Grigio",
+					"color": "#5F6670"
+				},
+				{
+					"slug": "bordo",
+					"name": "Filo",
+					"color": "#DDE5ED"
+				},
+				{
+					"slug": "primario",
+					"name": "Blu del logo",
+					"color": "#0069B4"
+				},
+				{
+					"slug": "su-primario",
+					"name": "Testo sul blu",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "scuro",
+					"name": "Notte",
+					"color": "#151719"
+				},
+				{
+					"slug": "su-scuro",
+					"name": "Testo sulla notte",
+					"color": "#FFFFFF"
+				},
+				{
+					"slug": "accento",
+					"name": "Azzurro",
+					"color": "#099CF4"
+				},
+				{
+					"slug": "risonanza",
+					"name": "Verde risonanza",
+					"color": "#00B22D"
+				},
+				{
+					"slug": "prelievi",
+					"name": "Rosso prelievi",
+					"color": "#B20000"
+				},
+				{
+					"slug": "ecografia",
+					"name": "Verde acqua ecografia",
+					"color": "#00B2B2"
+				}
+			]
+		},
+		"custom": {
+			"raggio": "14px",
+			"raggio-pulsante": "999px",
+			"ombra": "0 1px 2px rgb(21 23 25 / 0.06), 0 8px 24px rgb(21 23 25 / 0.06)"
+		},
+		"typography": {
+			"fontFamilies": [
+				{
+					"slug": "testo",
+					"name": "Testo",
+					"fontFamily": "\"Red Hat Text\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Red Hat Text",
+							"fontWeight": "400 600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/red-hat-text-latin.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Red Hat Text",
+							"fontWeight": "400 600",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/red-hat-text-latin-ext.woff2"
+							],
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+						}
+					]
+				},
+				{
+					"slug": "titoli",
+					"name": "Titoli",
+					"fontFamily": "\"Red Hat Display\", system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+					"fontFace": [
+						{
+							"fontFamily": "Red Hat Display",
+							"fontWeight": "500 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/red-hat-display-latin.woff2"
+							],
+							"unicodeRange": "U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD"
+						},
+						{
+							"fontFamily": "Red Hat Display",
+							"fontWeight": "500 700",
+							"fontStyle": "normal",
+							"fontDisplay": "swap",
+							"src": [
+								"file:./assets/fonts/red-hat-display-latin-ext.woff2"
+							],
+							"unicodeRange": "U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF"
+						}
+					]
+				}
+			]
+		}
+	},
+	"styles": {
+		"typography": {
+			"fontSize": "1.0625rem",
+			"lineHeight": "1.65"
+		},
+		"elements": {
+			"heading": {
+				"typography": {
+					"fontWeight": "600",
+					"lineHeight": "1.12",
+					"letterSpacing": "-0.02em"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "clamp(2.2rem, 4.6vw, 3.6rem)",
+					"fontWeight": "700"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "clamp(1.7rem, 3vw, 2.4rem)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "clamp(1.15rem, 1.6vw, 1.3rem)",
+					"lineHeight": "1.25",
+					"letterSpacing": "-0.01em"
+				}
+			},
+			"button": {
+				"typography": {
+					"fontFamily": "var:preset|font-family|titoli",
+					"fontWeight": "600",
+					"fontSize": "1rem"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--primario)"
+				}
+			}
+		},
+		"blocks": {
+			"core/site-title": {
+				"typography": {
+					"fontWeight": "600"
+				}
+			}
+		}
+	}
+}

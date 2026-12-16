@@ -1,0 +1,58 @@
+{
+ "apertura": {
+  "id": 9,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-apertura.webp"
+ },
+ "sede-arcone": {
+  "id": 10,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-sede-arcone.webp"
+ },
+ "sede-fanello": {
+  "id": 11,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-sede-fanello.webp"
+ },
+ "ambulatorio": {
+  "id": 12,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-ambulatorio.webp"
+ },
+ "risonanza": {
+  "id": 13,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-risonanza.webp"
+ },
+ "radiologia": {
+  "id": 14,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-radiologia.webp"
+ },
+ "moc": {
+  "id": 15,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-moc.webp"
+ },
+ "ecografia": {
+  "id": 16,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-ecografia.webp"
+ },
+ "mammografia": {
+  "id": 17,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-mammografia.webp"
+ },
+ "prelievi": {
+  "id": 18,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-prelievi.webp"
+ },
+ "logo": {
+  "id": 19,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/abbadia-logo.png"
+ },
+ "pdf-brochure": {
+  "id": 20,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/brochure-abbadia-medica.pdf"
+ },
+ "pdf-modulo": {
+  "id": 21,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/modulo-raccolta-dati-prelievo.pdf"
+ },
+ "pdf-consenso": {
+  "id": 22,
+  "url": "https://abbadiamedica.easymedia-communication.it/wp-content/uploads/2026/12/consenso-informato-sars-cov2.pdf"
+ }
+}

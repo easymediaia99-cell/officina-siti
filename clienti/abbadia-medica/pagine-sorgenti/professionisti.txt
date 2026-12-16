@@ -1,0 +1,101 @@
+# Dalla brochure https://abbadiamedica.it/Abbadia%20Medica.pdf, pagina 2 (periodo Covid): da aggiornare con il cliente.
+Alberti Domenico|chirurgia vascolare, chirurgia ambulatoriale, medicina estetica
+Allegrini Claudio|diagnostica per immagini, ecografia, ecodoppler vascolare
+Aloisio Pierluigi|diagnostica per immagini
+Andreani Delio|medicina dello sport
+Belardini Valentina|endocrinologia, malattie della tiroide, ecografia tiroidea
+Bellini Diego|ortopedia, ortopedia infantile, piede torto
+Bensi Giuseppe|ortopedia
+Berrettini Mauro|medicina interna
+Bisacci Carlo|flebologia, ecodoppler venoso degli arti inferiori, patologia emorroidale
+Biserni Michele|ortopedia
+Bocchino Lorenzo|ortopedia, chirurgia della mano
+Bonanno Paolo|chirurgia vascolare
+Caiello Mauro|chirurgia generale
+Calistri Michela|chirurgia vascolare, cura delle ulcere e delle lesioni da decubito
+Capitò Gino|angiologia, fisiatria
+Capoccia Silvia|diagnostica per immagini, ecografia
+Capozzi Antonella|psicologia
+Cappannella Elisa|nutrizione
+Carletti Sandro|neurochirurgia
+Ceccarelli Renzo|oculistica
+Chacko Sheila|yoga
+Ciocchetti Riccardo|diagnostica per immagini
+Collura Alberto|diagnostica per immagini, ecografia, ecodoppler arterioso, visita senologica, ecografia della mammella, mammografia
+Dallera Vittorio|chirurgia maxillo-facciale
+De Cristofaro Raffaele|cardiologia, ecocardiografia
+De Francesco Gian Paolo|senologia
+De Luca Patrizia|ginecologia, ostetricia
+De Santis Luigi|neurologia, psichiatria
+Di Loreto Chiara|endocrinologia, diabetologia
+Eroli Michelangelo|nefrologia
+Fagotto Delio|otorinolaringoiatria
+Fausto Sergio|anestesia, terapia del dolore
+Favilli Giulia|ortopedia
+Ferdinandi Angelo|diagnostica per immagini
+Fiaschini Imolo|medicina legale
+Fini Azzurra|nutrizione
+Franci Michele|ortopedia
+Gabrielli Feliciana|podologia
+Gambera Dario|ortopedia
+Giacomi Alessandra|gnatologia
+Gioiosi Ugo|certificazione per patenti auto e nautiche
+Giordano Andrea|malattie reumatiche autoimmuni, terapia del dolore articolare e muscoloscheletrico, medicina interna, nefrologia
+Giordano Giampiero|cardiologia, ECG da sforzo, ECG dinamico
+Girardi Damiano|ortopedia, chirurgia della colonna vertebrale, vertebroplastica
+Iadicola Roberto|cardiologia, ecocardiografia
+Ignagni Sabrina|oculistica
+Lalli Francesco|neurologia
+Lechiancole Franco|dermatologia
+Leone Gelsomina|pediatria
+Li Voti Pietro|neurologia, neurofisiatria
+Longaroni Maurizio|gastroenterologia, esofagogastroduodenoscopia, pH-metria esofagea
+Lorenzetti Tommaso|chirurgia maxillo-facciale, chirurgia estetica facciale
+Loretoni Riccardo|diagnostica per immagini, senologia
+Maggiorelli Claudia|pneumologia, spirometria
+Morelli Riccardo|ginecologia, ostetricia
+Moroni Franca|neurofisiologia
+Nguyen Hao|geriatria
+Nicolucci Daniela|medicina estetica
+Olimpieri Gianfranco|logopedia
+Pace Tiziana|ginecologia, ostetricia
+Pagliuca Valentino|angiologia, medicina estetica
+Palagonia Erika|urologia
+Paoletti Giorgio|urologia
+Pazzaglia Luca|ortopedia
+Perotti Marta|psicologia
+Piciullo Antonella|neuropsichiatria infantile
+Pirola Giacomo|urologia
+Polchi Gabriella|dietologia
+Profeta Franco|psichiatria, agopuntura
+Profeta Niccolò|pneumologia, allergologia
+Pupo Eleonora|psicologia
+Rapalli Franco|osteopatia
+Repaci Salvatore|cardiologia, ecocardiografia
+Ricci Giampietro|otorinolaringoiatria
+Riccitelli Francesca|oculistica
+Riscaldati Tiziana|analisi cliniche di laboratorio, ematologia
+Roccalto Salvatore|ortopedia, chirurgia della colonna vertebrale
+Roselli Paola|gastroenterologia
+Rossi Giuseppe|dermatologia, medicina estetica, chirurgia ambulatoriale
+Rossi Maurizio|fisiatria
+Saccomanni Mauro|urologia, andrologia
+Sarti Elisabetta|chirurgia maxillo-facciale
+Taddei Cecilia|dermatologia, medicina estetica
+Tomassini Marco|dermatologia, tricologia
+Torroni Giovanni|oculistica
+Turreni Federico|cardiologia, aritmologia
+Turreni Matilde|psicologia
+Vento Claudio|neurologia, ecodoppler TSA, ecodoppler transcranico, psichiatria
+Vera Luisa|logopedia
+## SportSalus
+Trentavizi Francesco
+Pifferi Giovanni
+Saiu Maurizio
+Scurti Maria Vittoria
+Nuccioni Francesco
+Ercoli Elisa
+Valentini Irene
+Valentini Chiara
+Monsignori Filippo
+Del Turco Devincentis Emiliano

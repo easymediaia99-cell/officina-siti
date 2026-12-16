@@ -1,0 +1,103 @@
+# Note — Abbadia Medica
+
+La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai password o token.
+
+## Dalla trattativa
+2026-12-16, richiesta in chat (nessun modulo interno): restyling di abbadiamedica.it. Contenuti uguali al sito attuale, esperienza d'uso migliorata, grafica più moderna e pulita, colori del marchio invariati. La segue Lara Udini.
+
+Dati raccolti (letti il 2026-12-16):
+- Sito attuale https://abbadiamedica.it/ — HTML statico del 2019 (modello Bootstrap), 13 pagine principali più 80 pagine di specialità (una per scheda di attività.html, con lo stesso testo della scheda e il riquadro «Prenota ora una visita»). Testi estratti in sessione dalle pagine index, filosofia, attività, professionisti, contatti, download, prelievi, risonanza, radiologia, moc, diagnostica_ecografica, mammografia, allergologia.
+- Nome e definizione: «Abbadia Medica — Poliambulatorio Medico Specialistico», «Autorizzazione regione Umbria», «Direttore Sanitario: dott. Giampiero Giordano» (piè di pagina di tutte le pagine).
+- Sede Arcone: Strada dell'Arcone 13Q, Orvieto, tel. 0763 301592 (contatti.html). Sede Fanello: Piazza del Fanello 22, Orvieto, tel. 0763 630216 (contatti.html); un elenco online dà «Piazza Del Fanello 22/23, 05018 Ciconia» (oraridiapertura24.it).
+- Email: segreteria@abbadiamedica.it, amministrazione@abbadiamedica.it (piè di pagina).
+- WhatsApp: gli stessi numeri delle sedi (wa.me/0763301592 e wa.me/0763630216 nelle pagine di specialità, senza prefisso 39: oggi i link probabilmente non funzionano).
+- Orari: lun-ven 9:00-20:00, sabato 9:00-12:00, domenica chiuso (contatti.html). Un elenco online dà sabato 9:00-13:00 (oraridiapertura24.it): vale il sito del cliente. Chiuso nelle festività e il 19 marzo, San Giuseppe, patrono di Orvieto.
+- Punto prelievi alla sede Fanello: prelievi per analisi martedì e venerdì 8:00-10:00 senza prenotazione; tamponi rapidi e molecolari, servizio prelievi a domicilio martedì e venerdì con prenotazione; breath-test urea giovedì con prenotazione, tutti al 0763 630216 (prelievi.html).
+- Numeri del sito attuale (filosofia.html, contatori): 30.000+ pazienti l'anno, 25 anni di attività, 60+ specialità, 80+ medici specialisti. Scritti nel 2019: gli anni non tornano più e una pagina di SportSalus parla di «trent'anni».
+- Partner con logo in home: SportSalus, Footbalance, Samsung, Studi Medici; marchi d'area: Risonanza Magnetica (verde #00B22D), Punto Prelievi (rosso #B20000), Diagnostica Ecografica (verde acqua #00B2B2).
+- Facebook: https://www.facebook.com/AbbadiaMedica (non letto). Scheda Google: non trovata con la ricerca.
+- Documenti scaricabili (download.html): «Modulo raccolta dati per prelievo», «Consenso informato per prelievo analisi quantitativa SARS-COV2»; brochure «Abbadia Medica.pdf» (home, attività, professionisti).
+- Notizie (notizie.html): la pagina è vuota, le notizie venivano da un servizio esterno (powr.io) che oggi non mostra niente.
+- Colori del sito attuale: azzurro #099CF4 (titoli, pulsanti, link), blu del logo #0069B4, testo #212529 e grigio #777777, fondi bianchi e grigio chiaro, piè di pagina quasi nero #151719.
+
+Foto e loghi (in `materiali/`, dalle righe dello strumento):
+- logo-01.png ← https://abbadiamedica.it/img/Abbadia/Abbadia%20Medica%20Logo.png (sigla AM, 100×48)
+- logo-02.png ← https://abbadiamedica.it/img/Abbadia/Abbadia%20Medica%20Logo%20Esteso.png (scritta, 723×95)
+- logo-03.png ← https://abbadiamedica.it/img/Abbadia/Abbadia%20Medica%20Logo%20Esteso%20Inv.png (scritta bianca)
+- logo-04.png ← https://abbadiamedica.it/img/Abbadia/Risonanza%20Logo%20Esteso.png
+- logo-05.png ← https://abbadiamedica.it/img/Abbadia/Prelievi%20Logo%20Esteso.png
+- logo-06.png ← https://abbadiamedica.it/img/Abbadia/Diagnosticai%20Logo%20Esteso.png
+- sito-01.jpg ← https://abbadiamedica.it/img/Abbadia/Foto/foto1.jpg (repertorio, 185 px)
+- sito-02.jpg ← https://abbadiamedica.it/img/Abbadia/Foto/foto2.jpg (repertorio)
+- sito-03.jpg ← https://abbadiamedica.it/img/Abbadia/Foto/foto3.jpg (repertorio)
+- sito-04.jpg ← https://abbadiamedica.it/img/Abbadia/Sedi/arcone.jpg (vera, 100 px)
+- sito-05.jpg ← https://abbadiamedica.it/img/Abbadia/Sedi/fanello.jpg (vera, 100 px)
+- sito-06.png ← https://abbadiamedica.it/img/Abbadia/ingressoarcone.png (vera: ingresso di Arcone, 460×381)
+- sito-07.png ← https://abbadiamedica.it/img/Abbadia/multi.png (repertorio)
+- sito-08.jpg ← https://abbadiamedica.it/img/page-header/page-header-filosofia.jpg (repertorio)
+- sito-09.jpg ← https://abbadiamedica.it/img/page-header/page-header-attivit%C3%A0.jpg (repertorio)
+- sito-10.jpg ← https://abbadiamedica.it/img/page-header/page-header-professionisti.jpg (repertorio)
+- sito-11.jpg ← https://abbadiamedica.it/img/page-header/page-header-contatti.jpg (repertorio)
+- sito-12.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/analisi.jpg (repertorio)
+- sito-13.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/risonanza.jpg (immagine del produttore dell'apparecchio)
+- sito-14.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/radiologia.jpg (immagine del produttore dell'apparecchio)
+- sito-15.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/moc.jpg (sembra vera: apparecchio MOC in ambulatorio)
+- sito-16.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/ecogref.jpg (repertorio)
+- sito-17.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/mammografia2.jpg (sembra vera: mammografo)
+- sito-18.jpg ← https://abbadiamedica.it/img/Abbadia/Attiv/prelievi.jpg (repertorio)
+- brochure-01.png ← foto della sede Arcone, ritagliata da pagina 1 della brochure https://abbadiamedica.it/Abbadia%20Medica.pdf (in `materiali/documenti/`)
+- brochure-02.png ← foto della sede Fanello, stessa brochure
+- brochure-03.png ← ecografo in ambulatorio, stessa brochure
+- brochure-04.png ← ambulatorio di piccola chirurgia, stessa brochure
+- brochure-05.png ← mammografo, stessa brochure
+Le foto della brochure sono vere ma a bassa risoluzione: vanno bene in riquadri piccoli, non a tutta pagina.
+
+Dalla brochure (stampata da Il Vicino, periodo Covid): elenco dei professionisti con le loro specialità (pagina 2), elenco completo delle attività con le prestazioni, Fanello a «Ciconia», Arcone a «Orvieto Scalo», CAP 05018 per tutte e due, «80 attività specialistiche e diagnostiche con altrettanti professionisti», dott.ssa Tiziana Riscaldati responsabile del punto prelievi.
+
+## Stile scelto
+Deciso il 2026-12-16 (bozza, senza approvazione: la bozza serve a farla vedere).
+- Direzione: «Una segreteria, due sedi». Il sito fa quello che il centro dice di sé, cioè orienta: si trova la visita o l'esame, poi si chiama la sede giusta. Molto bianco, blu del marchio, niente di decorativo.
+- Caratteri: Red Hat Display 500-700 (titoli) / Red Hat Text 400-600 (testo), in locale nel tema.
+- Palette (colori del sito attuale, ruoli nuovi): bianco #FFFFFF, nebbia #F2F6FA, testo #212529, grigio #5F6670 (il #777777 di oggi non arriva a 4,5:1), filo #DDE5ED, blu del logo #0069B4 per pulsanti e link, azzurro #099CF4 come accento (fili, segni, numeri grandi: su bianco fa 2,97:1, mai per testo piccolo), notte #151719 per il piè. Segni d'area dai marchi del centro: verde #00B22D risonanza, rosso #B20000 prelievi, verde acqua #00B2B2 ecografia.
+- Struttura della home: testata bianca con logo, menu e invito doppio Arcone | Fanello → prima schermata con H1, frase e ricerca «Cerca una visita o un esame», a destra la foto dell'ingresso di Arcone → diagnostica in 6 tessere (risonanza, radiologia, MOC, ecografia, mammografia, punto prelievi) → visite specialistiche: le 80 specialità dalla A alla Z, collegate alla pagina con la ricerca → come lavora il centro (segreteria, direzione sanitaria, multidisciplinarietà) con i numeri su una riga → le due sedi affiancate con orari e telefono → piè notte con autorizzazione e direttore sanitario.
+- Dettaglio distintivo: ogni invito a prenotare è un pulsante doppio «Arcone | Fanello», così si sceglie la sede invece di cercare il numero; il colore del marchio d'area come filo sulle tessere della diagnostica.
+- Evita di proposito: video e foto di repertorio con icone esagonali, slider, contatori animati, tessere con icone generiche, 80 pagine quasi vuote (diventano una pagina con la ricerca).
+
+## Decisioni e preferenze del cliente
+- 2026-12-16: contenuti uguali al sito attuale, esperienza d'uso migliorata, grafica più moderna e pulita, colori invariati (richiesta di Lara per la trattativa).
+
+## Cose da non fare
+- Non cambiare i colori del marchio.
+- Non dare alle foto un titolo uguale al nome di una pagina: lo slug dell'allegato prende l'indirizzo della pagina (successo con «MOC» e «Punto prelievi», corretto il 2026-12-16).
+
+## Da sistemare prima di pubblicare
+Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, dati presi da fonti pubbliche e non confermati dal cliente, dati che mancano. `pubblica` non parte finché qui c'è qualcosa.
+- Foto: le foto vere del sito attuale sono poche e piccole (ingresso di Arcone 460 px, sedi 100 px). Servono foto vere e grandi di sedi, sale, apparecchi e persone.
+- Tutti i dati presi da abbadiamedica.it (sedi, telefoni, orari, specialità, prestazioni, orari del punto prelievi, direttore sanitario) sono da confermare con il cliente: il sito è del 2019.
+- Sabato 9-12 (sito) o 9-13 (elenco online)?
+- Indirizzo di Fanello: Orvieto o Ciconia, civico 22 o 22/23, CAP.
+- WhatsApp: i numeri delle sedi sono attivi su WhatsApp?
+- Numeri (30.000+ pazienti, 60+ specialità, 80+ medici) da confermare; gli anni di attività da chiedere.
+- Notizie: la sezione del sito attuale è vuota. Il cliente vuole una pagina notizie? (Blog non incluso nel sito tipo.)
+- Documenti: il consenso informato SARS-COV2 serve ancora? Brochure aggiornata?
+- Elenco dei professionisti: il sito attuale non lo ha; il cliente lo vuole?
+- Quali servizi si fanno in quale sede (oggi è scritto solo per il punto prelievi, a Fanello).
+- Dati legali (ragione sociale, P.IVA, sede legale, PEC) per piè di pagina, privacy e cookie policy.
+- Foto nella bozza: prima schermata con l'ingresso di Arcone (460 px, sito attuale); sedi, ambulatorio ed ecografo ritagliati dalla brochure (bassa risoluzione); MOC e mammografia dal sito attuale; risonanza e radiologia sono immagini del produttore dell'apparecchio prese dal sito attuale; punto prelievi è una foto di repertorio del sito attuale. Tutte da sostituire con foto vere e grandi.
+- Elenco dei professionisti (pagina Chi siamo) preso dalla brochure del periodo Covid: da aggiornare. Nella brochure lo stesso ortopedico è scritto «Girardi Damiano» e «Giraldi Damiano»: nella bozza c'è Girardi.
+- Loghi dei partner della home attuale (SportSalus, Footbalance, Samsung, Studi Medici) non messi: nella bozza SportSalus è citato in Chi siamo. Da chiedere se li vuole.
+- Icona del sito: il logo AM del sito attuale è 100 px, serve almeno 512 px.
+- Il link «informativa privacy» del modulo porta a una pagina che nella bozza non c'è (pagine legali al completamento).
+
+## Accessi (senza password)
+- Dominio: abbadiamedica.it (del cliente; registrar e accessi da chiedere)
+- Indirizzo temporaneo (cliente con un sito già online, o bozza di trattativa): https://abbadiamedica.easymedia-communication.it (creato senza trattino)
+- Link di anteprima: https://abbadiamedica.easymedia-communication.it/?anteprima=kiyvp6krrxzxe957 (2026-12-16)
+- Riga in `agenzia/siti.txt`: aggiunta il 2026-12-16 (provvisorio, ~/www/abbadiamedica.easymedia-communication.it/public_html)
+- Link del brief:
+- ID Google Tag Manager:
+- Plugin in più approvati:
+
+## Pubblicazione
+- Data:
+- URL:
