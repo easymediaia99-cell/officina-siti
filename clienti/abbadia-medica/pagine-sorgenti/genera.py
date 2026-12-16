@@ -270,7 +270,7 @@ def home():
     eroe = sezione([gruppo([
         gruppo([
             h(1, 'Visite specialistiche ed esami a Orvieto, <em>in due sedi</em>'),
-            p('In ogni fase della vita, dalla gravidanza all’età avanzata, i medici di Abbadia Medica ti seguono nella prevenzione e nella cura.', 'am-frase'),
+            p('Abbadia Medica è un ambulatorio medico polispecialistico: ha selezionato consulenti medici e sanitari per offrirti 80 attività specialistiche e diagnostiche, ognuna con il suo professionista.', 'am-frase'),
             ricerca('am-cerca-home'),
             p('Oppure chiama la sede che preferisci:', 'am-ricerca__aiuto'),
             prenota(),
@@ -279,7 +279,12 @@ def home():
                 p('<strong>Punto prelievi a Fanello</strong>Martedì e venerdì 8:00-10:00, senza prenotazione'),
             ], 'am-fatti'),
         ], 'am-eroe__testo'),
-        img('apertura', "Ingresso della sede di Arcone, con le vetrate e le piante in vaso", 'am-eroe__foto', 'Sede di Arcone, Strada dell’Arcone 13Q'),
+        gruppo([
+            img('apertura', "Ingresso della sede di Arcone, con le vetrate e le piante in vaso", 'am-eroe__sede',
+                '<strong>Sede Arcone</strong><span class="am-eroe__indirizzo"> · Strada dell’Arcone 13Q</span>'),
+            img('sede-fanello', 'Facciata della sede di Fanello con la scritta Abbadia Medica', 'am-eroe__sede',
+                '<strong>Sede Fanello</strong><span class="am-eroe__indirizzo"> · Piazza del Fanello 22</span>'),
+        ], 'am-eroe__sedi'),
     ], 'am-eroe__griglia')], 'sezione-prima-schermata am-eroe am-pannello am-scuro', scuro=True)
 
     diagnostica = sezione([
