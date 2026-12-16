@@ -65,9 +65,9 @@ def gruppo(dentro, cls, tag='div', full=False, layout='default', ident=None):
     return f'<!-- wp:group{a(at)} -->\n<{tag} class="{classi}"{i}>{corpo}</{tag}>\n<!-- /wp:group -->'
 
 
-def sezione(dentro, cls, tenue=False):
-    """Sezione a tutta larghezza con contenuto largo."""
-    stile = ' is-style-sezione-tenue' if tenue else ''
+def sezione(dentro, cls, tenue=False, scuro=False):
+    """Sezione a tutta larghezza con contenuto largo. scuro: pannello notte (stile scuro del tema padre)."""
+    stile = ' is-style-sezione-tenue' if tenue else (' is-style-sezione-scura' if scuro else '')
     interno = gruppo(dentro, 'am-largo', layout='default')
     at = {'tagName': 'section', 'align': 'full', 'className': cls + stile, 'layout': {'type': 'constrained', 'wideSize': '1200px', 'contentSize': '1200px'}}
     return (f'<!-- wp:group{a(at)} -->\n<section class="wp-block-group alignfull {cls}{stile}">{interno}</section>\n<!-- /wp:group -->')
@@ -250,27 +250,27 @@ def numeri(cls='am-numeri'):
     ], cls)
 
 
-def invito(titolo='Prenota una visita o un esame', testo=None):
+def invito(titolo='Prenota una visita <em>o un esame</em>', testo=None):
     testo = testo or 'La segreteria risponde per informazioni su prestazioni, orari e appuntamenti. ' + ORARI.split('. Chiuso')[0] + '.'
-    return sezione([gruppo([h(2, titolo), p(testo, 'am-tenue'), prenota()], 'am-invito')], 'sezione-invito am-sezione am-sezione--stretta')
+    return sezione([gruppo([h(2, titolo), p(testo, 'am-tenue'), prenota()], 'am-invito')], 'sezione-invito am-sezione am-invito-sez')
 
 
 def intestazione(titolo, frase, briciole=None, extra=None):
     dentro = []
     if briciole:
         dentro.append(p(briciole, 'am-briciole'))
-    dentro += [h(1, titolo), p(frase, 'am-apertura__frase')]
+    dentro += [h(1, titolo), p(frase, 'am-frase')]
     dentro += extra or []
-    return sezione([gruppo(dentro, 'am-intestazione')], 'sezione-intestazione-pagina am-apertura', tenue=True)
+    return sezione([gruppo(dentro, 'am-intestazione')], 'sezione-intestazione-pagina am-intestazione-sez am-pannello am-nebbia am-righe')
 
 
 # ---------- pagine ----------
 
 def home():
-    apertura = sezione([gruppo([
+    eroe = sezione([gruppo([
         gruppo([
-            h(1, 'Visite specialistiche ed esami a Orvieto, in due sedi'),
-            p('In ogni fase della vita, dalla gravidanza all’età avanzata, i medici di Abbadia Medica ti seguono nella prevenzione e nella cura.', 'am-apertura__frase'),
+            h(1, 'Visite specialistiche ed esami a Orvieto, <em>in due sedi</em>'),
+            p('In ogni fase della vita, dalla gravidanza all’età avanzata, i medici di Abbadia Medica ti seguono nella prevenzione e nella cura.', 'am-frase'),
             ricerca('am-cerca-home'),
             p('Oppure chiama la sede che preferisci:', 'am-ricerca__aiuto'),
             prenota(),
@@ -278,36 +278,38 @@ def home():
                 p('<strong>Orari</strong>Lunedì-venerdì 9:00-20:00, sabato 9:00-12:00'),
                 p('<strong>Punto prelievi a Fanello</strong>Martedì e venerdì 8:00-10:00, senza prenotazione'),
             ], 'am-fatti'),
-        ], 'am-apertura__testo'),
-        img('apertura', "Ingresso della sede di Arcone, con le vetrate e le piante in vaso", 'am-apertura__foto', 'Sede di Arcone, Strada dell’Arcone 13Q'),
-    ], 'am-apertura__griglia')], 'sezione-prima-schermata am-apertura')
+        ], 'am-eroe__testo'),
+        img('apertura', "Ingresso della sede di Arcone, con le vetrate e le piante in vaso", 'am-eroe__foto', 'Sede di Arcone, Strada dell’Arcone 13Q'),
+    ], 'am-eroe__griglia')], 'sezione-prima-schermata am-eroe am-pannello am-scuro', scuro=True)
 
     diagnostica = sezione([
-        gruppo([h(2, 'Diagnostica ed esami'), p('Apparecchi di ultima generazione per la diagnostica per immagini e un punto prelievi per tutte le analisi di laboratorio.')], 'am-titolo-sezione'),
+        gruppo([h(2, 'Diagnostica <em>ed esami</em>'), p('Apparecchi di ultima generazione per la diagnostica per immagini e un punto prelievi per tutte le analisi di laboratorio.')], 'am-titolo-sezione am-titolo-sezione--centro'),
         gruppo([tessera(x) for x in AREE], 'am-aree'),
-    ], 'sezione-diagnostica am-sezione', tenue=True)
+    ], 'sezione-diagnostica am-sezione')
 
     az = sezione([
-        gruppo([h(2, 'Visite specialistiche dalla A alla Z'), p('80 attività specialistiche e diagnostiche. Tocca un nome per vedere le prestazioni e come prenotare.')], 'am-titolo-sezione'),
+        gruppo([h(2, 'Visite specialistiche <em>dalla A alla Z</em>'), p('80 attività specialistiche e diagnostiche. Tocca un nome per vedere le prestazioni e come prenotare.')], 'am-titolo-sezione am-titolo-sezione--centro'),
         ul([f'<a href="{v["pagina"] or "/visite-ed-esami/#" + v["slug"]}">{e(v["nome"])}</a>' for v in VOCI], 'am-az'),
-        pulsanti([('Cerca tra visite ed esami', '/visite-ed-esami/', 'contorno')]),
-    ], 'sezione-specialita am-sezione')
+        pulsanti([('Cerca tra visite ed esami', '/visite-ed-esami/', 'contorno')], 'am-centrati'),
+    ], 'sezione-specialita am-sezione am-pannello am-nebbia am-righe')
 
-    chi = sezione([gruppo([
+    centro = sezione([
         gruppo([
-            h(2, 'Un solo centro, tanti specialisti che lavorano insieme'),
-            p('Abbadia Medica ha scelto medici e professionisti sanitari per offrire visite ed esami in molte specialità, con attrezzature di ultima generazione. I medici si confrontano tra loro: chi ti segue può chiedere un approfondimento, una terapia o un percorso di riabilitazione restando nello stesso centro.'),
-            p('E se un esame qui non si fa, la segreteria ti aiuta lo stesso: la direzione sanitaria, con i suoi contatti nell’alta specializzazione, organizza per esempio scintigrafie, coronarografie, arteriografie e consulenze di cardiochirurgia, chirurgia vascolare e toracica.'),
-            pulsanti([('Chi siamo e i professionisti', '/chi-siamo/', 'contorno')]),
-        ], 'am-due__testo'),
-        numeri('am-numeri am-numeri--pila'),
-    ], 'am-due')], 'sezione-chi-siamo am-sezione', tenue=True)
+            h(2, 'Un solo centro, <em>tanti specialisti</em> che lavorano insieme'),
+            gruppo([
+                p('Abbadia Medica ha scelto medici e professionisti sanitari per offrire visite ed esami in molte specialità, con attrezzature di ultima generazione. I medici si confrontano tra loro: chi ti segue può chiedere un approfondimento, una terapia o un percorso di riabilitazione restando nello stesso centro.'),
+                p('E se un esame qui non si fa, la segreteria ti aiuta lo stesso: la direzione sanitaria, con i suoi contatti nell’alta specializzazione, organizza per esempio scintigrafie, coronarografie, arteriografie e consulenze di cardiochirurgia, chirurgia vascolare e toracica.', 'am-tenue'),
+                pulsanti([('Chi siamo e i professionisti', '/chi-siamo/', 'contorno')]),
+            ], 'am-centro__testo'),
+        ], 'am-due am-due--titolo'),
+        numeri(),
+    ], 'sezione-chi-siamo am-sezione am-centro am-pannello am-scuro', scuro=True)
 
     sedi_s = sezione([
-        gruppo([h(2, 'Due sedi a Orvieto'), p(ORARI)], 'am-titolo-sezione'),
+        gruppo([h(2, 'Due sedi <em>a Orvieto</em>'), p(ORARI)], 'am-titolo-sezione am-titolo-sezione--riga'),
         sedi(),
     ], 'sezione-sedi am-sezione')
-    return '\n\n'.join([apertura, diagnostica, az, chi, sedi_s, invito()])
+    return '\n\n'.join([eroe, diagnostica, az, centro, sedi_s, invito()])
 
 
 def visite():
@@ -336,12 +338,12 @@ def visite():
                     p('Chiama la segreteria: ti dice se la visita o l’esame si fa da noi e, se non si fa in sede, ti aiuta a trovare la soluzione.'),
                     prenota(False)], 'am-vuoto am-riquadro')
     vuoto = vuoto.replace('class="wp-block-group am-vuoto am-riquadro"', 'class="wp-block-group am-vuoto am-riquadro" id="am-vuoto" hidden')
-    testa = intestazione('Visite ed esami',
+    testa = intestazione('Visite <em>ed esami</em>',
                          'Le 80 attività specialistiche e diagnostiche di Abbadia Medica. Cerca per nome: per ognuna trovi le prestazioni e il numero per prenotare.',
                          extra=[ricerca('am-cerca', True)])
     diag = sezione([h(2, 'Diagnostica'), gruppo([tessera(x, False) for x in AREE], 'am-aree am-aree--compatte')], 'sezione-diagnostica am-sezione am-sezione--stretta')
     elenco = sezione([indice] + blocchi + [vuoto], 'sezione-specialita am-sezione am-sezione--stretta')
-    return '\n\n'.join([testa, diag, elenco, invito('Non sai a quale specialista rivolgerti?', 'Chiama la segreteria: ti aiuta a scegliere la visita giusta e ti dice dove e quando.')])
+    return '\n\n'.join([testa, diag, elenco, invito('Non sai a quale <em>specialista</em> rivolgerti?', 'Chiama la segreteria: ti aiuta a scegliere la visita giusta e ti dice dove e quando.')])
 
 
 def pagina_area(slug):
@@ -349,17 +351,17 @@ def pagina_area(slug):
     v = next(x for x in VOCI if x['pagina'] == f'/{slug}/')
     colore = f' am-area--{ar["colore"]}' if ar['colore'] else ''
     testi = {
-        'risonanza-magnetica': ('Risonanza magnetica settoriale total body aperta',
+        'risonanza-magnetica': ('Risonanza magnetica settoriale total body <em>aperta</em>',
                                 'Una risonanza magnetica aperta di ultima generazione, con immagini di elevata qualità, per le articolazioni, la colonna e altri distretti.'),
-        'radiologia': ('Radiologia tradizionale',
+        'radiologia': ('Radiologia <em>tradizionale</em>',
                        'La diagnostica per immagini più classica e più usata per studiare diverse strutture anatomiche.'),
-        'moc': ('MOC, densitometria ossea',
+        'moc': ('MOC, <em>densitometria ossea</em>',
                 'Un esame semplice, affidabile e a bassa esposizione radiante che misura la densità minerale delle ossa.'),
-        'ecografia': ('Ecografia ed ecocolordoppler',
+        'ecografia': ('Ecografia <em>ed ecocolordoppler</em>',
                       'Diagnostica per immagini con gli ultrasuoni: affidabile, immediata, veloce e sicura, praticamente senza controindicazioni.'),
-        'mammografia': ('Mammografia con tomosintesi',
+        'mammografia': ('Mammografia <em>con tomosintesi</em>',
                         'Un esame radiologico con raggi X a basso dosaggio che permette di vedere eventuali noduli non palpabili.'),
-        'punto-prelievi': ('Punto prelievi',
+        'punto-prelievi': ('Punto <em>prelievi</em>',
                            'Nella sede di Fanello: prelievi per tutte le analisi di laboratorio, breath test all’urea per l’Helicobacter pylori e prelievi a domicilio.'),
     }
     titolo, frase = testi[slug]
@@ -409,7 +411,7 @@ def pagina_area(slug):
                           f'Chiama la sede Arcone al <a href="{TEL_A}">{NUM_A}</a> o la sede Fanello al <a href="{TEL_F}">{NUM_F}</a>.'),
                         p(ORARI, 'am-tenue')], 'am-riquadro')]
     corpo_s = sezione([gruppo([gruppo(corpo, 'am-area-corpo' + colore), gruppo(laterale, 'am-area-lato')], 'am-due am-due--area')], 'sezione-esami am-sezione am-sezione--stretta')
-    altre = sezione([h(2, 'Altri esami di diagnostica'), gruppo([tessera(x, False) for x in AREE if x['slug'] != slug], 'am-aree am-aree--compatte')], 'sezione-altri-esami am-sezione am-sezione--stretta', tenue=True)
+    altre = sezione([h(2, 'Altri esami <em>di diagnostica</em>'), gruppo([tessera(x, False) for x in AREE if x['slug'] != slug], 'am-aree am-aree--compatte')], 'sezione-altri-esami am-sezione am-sezione--stretta am-pannello am-nebbia')
     return '\n\n'.join([testa, corpo_s, altre, invito()])
 
 
@@ -427,24 +429,24 @@ def chi_siamo():
         else:
             n, s = r.split('|')
             medici.append(f'<strong>{e(n)}</strong> {e(s)}')
-    testa = intestazione('Chi siamo',
+    testa = intestazione('Chi <em>siamo</em>',
                          'Abbadia Medica è un poliambulatorio medico specialistico autorizzato dalla Regione Umbria, con due sedi a Orvieto. Il direttore sanitario è il dott. Giampiero Giordano.')
     filosofia = sezione([gruppo([
-        gruppo([h(2, 'Specialisti della diagnosi, della cura e della riabilitazione'),
+        gruppo([h(2, 'Specialisti della diagnosi, <em>della cura</em> e della riabilitazione'),
                 p('La nostra filosofia parte dall’accoglienza e dal lavoro di squadra. Il poliambulatorio offre visite specialistiche, un punto prelievi per tutti gli esami ematochimici, diagnostica per immagini, fisioterapia e palestre attrezzate per il mantenimento e il potenziamento muscolare.'),
                 p('La multidisciplinarietà si vede ogni volta che un medico chiede per il suo paziente un approfondimento diagnostico, una terapia fisica o un percorso di riabilitazione. Grazie al confronto continuo tra i professionisti del centro, il medico segue passo passo il percorso che ha prescritto, e il paziente ha un solo riferimento affidabile, senza perdere tempo a cercarne altri.'),
                 p('Accanto alle specialità mediche ci sono attività per il benessere della persona: la palestra per la riabilitazione, per l’attività motoria individuale e di gruppo e per il relax.')], 'am-due__testo'),
         img('apertura', "Ingresso della sede di Arcone, con le vetrate e le piante in vaso"),
     ], 'am-due')], 'sezione-chi-siamo am-sezione')
     segreteria = sezione([
-        h(2, 'Una segreteria che ti orienta'),
+        h(2, 'Una segreteria <em>che ti orienta</em>'),
         p('La segreteria è a disposizione per ogni richiesta: se la visita o l’esame si fa nel centro, ti prenota; se non si fa in sede, ti aiuta a trovare la soluzione.'),
         p('La direzione sanitaria mette a disposizione i suoi contatti nell’alta specializzazione e organizza, per esempio, scintigrafie, coronarografie e arteriografie, oltre a consulenze di cardiochirurgia, chirurgia vascolare e chirurgia toracica.'),
         p('Ambienti confortevoli, rispetto degli orari degli appuntamenti, materiale informativo su carta e online, tutela della privacy: fanno parte del nostro modo di lavorare.'),
         numeri(),
-    ], 'sezione-segreteria am-sezione am-sezione--stretta am-stretto', tenue=True)
+    ], 'sezione-segreteria am-sezione am-stretto am-pannello am-scuro am-centro', scuro=True)
     prof = sezione([
-        gruppo([h(2, 'I professionisti'), p('Nel centro si alternano professionisti di molte specializzazioni, che affrontano ogni problema con percorsi personalizzati, tecniche moderne e strumenti diagnostici all’avanguardia.')], 'am-titolo-sezione'),
+        gruppo([h(2, 'I <em>professionisti</em>'), p('Nel centro si alternano professionisti di molte specializzazioni, che affrontano ogni problema con percorsi personalizzati, tecniche moderne e strumenti diagnostici all’avanguardia.')], 'am-titolo-sezione'),
         ul(medici, 'am-professionisti'),
         h(3, 'Fisioterapia e riabilitazione con SportSalus'),
         p('Fisioterapia, riabilitazione, rieducazione, posturologia e osteopatia: ' + ', '.join(e(x) for x in sport) + '.'),
@@ -454,13 +456,13 @@ def chi_siamo():
 
 
 def contatti():
-    testa = intestazione('Contatti e prenotazioni',
+    testa = intestazione('Contatti <em>e prenotazioni</em>',
                          'La segreteria è a disposizione per qualsiasi informazione su prestazioni, orari e appuntamenti.', extra=[prenota()])
     sedi_s = sezione([sedi(True)], 'sezione-contatti am-sezione am-sezione--stretta')
     orari = sezione([gruppo([
         gruppo([h(2, 'Orari'), shortcode('[officina_orari]'), p('Gli orari valgono per tutte e due le sedi. Punto prelievi a Fanello: martedì e venerdì 8:00-10:00, senza prenotazione.', 'am-tenue')], 'am-colonna'),
         gruppo([h(2, 'Mappa della sede di Arcone'), shortcode('[officina_mappa]'), p(f'Per la sede di Fanello: <a href="{MAPPA_F}">indicazioni su Google Maps</a>.')], 'am-colonna'),
-    ], 'am-due am-due--alto')], 'sezione-mappa am-sezione am-sezione--stretta', tenue=True)
+    ], 'am-due am-due--alto')], 'sezione-mappa am-sezione am-sezione--stretta am-pannello am-nebbia')
     modulo = sezione([gruppo([
         h(2, 'Scrivici'),
         p('Per una richiesta non urgente. Per prenotare è più rapido telefonare.', 'am-tenue'),

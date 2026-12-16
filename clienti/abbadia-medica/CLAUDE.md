@@ -14,6 +14,7 @@ Fase: trattativa (bozza), aperta il 2026-12-16, la segue Lara Udini
 - 2026-12-16: cartella aperta per la bozza di trattativa (restyling di abbadiamedica.it).
 - 2026-12-16: stile scelto, tema figlio, 10 pagine (home, visite ed esami con ricerca, 6 pagine di diagnostica, chi siamo, contatti), foto e attivita.json pronti in locale. Passaggi del pannello SiteGround dati a Lara.
 - 2026-12-16: bozza pronta e coperta su abbadiamedica.easymedia-communication.it, controllata a 1440 e 375 px; link di anteprima in note.md. Messaggio per il cliente consegnato a Lara.
+- 2026-12-16: grafica rifatta («Pannelli e corsivo», riferimento mavenclinic.com, colori invariati), controllata a 1440 e 375 px.
 - Prossimo passo: mandare il link al cliente; poi «trattativa chiusa con Abbadia Medica» o «trattativa persa con Abbadia Medica».
 
 ## File

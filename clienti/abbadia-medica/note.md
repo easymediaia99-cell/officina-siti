@@ -55,16 +55,18 @@ Le foto della brochure sono vere ma a bassa risoluzione: vanno bene in riquadri 
 Dalla brochure (stampata da Il Vicino, periodo Covid): elenco dei professionisti con le loro specialità (pagina 2), elenco completo delle attività con le prestazioni, Fanello a «Ciconia», Arcone a «Orvieto Scalo», CAP 05018 per tutte e due, «80 attività specialistiche e diagnostiche con altrettanti professionisti», dott.ssa Tiziana Riscaldati responsabile del punto prelievi.
 
 ## Stile scelto
-Deciso il 2026-12-16 (bozza, senza approvazione: la bozza serve a farla vedere).
-- Direzione: «Una segreteria, due sedi». Il sito fa quello che il centro dice di sé, cioè orienta: si trova la visita o l'esame, poi si chiama la sede giusta. Molto bianco, blu del marchio, niente di decorativo.
-- Caratteri: Red Hat Display 500-700 (titoli) / Red Hat Text 400-600 (testo), in locale nel tema.
-- Palette (colori del sito attuale, ruoli nuovi): bianco #FFFFFF, nebbia #F2F6FA, testo #212529, grigio #5F6670 (il #777777 di oggi non arriva a 4,5:1), filo #DDE5ED, blu del logo #0069B4 per pulsanti e link, azzurro #099CF4 come accento (fili, segni, numeri grandi: su bianco fa 2,97:1, mai per testo piccolo), notte #151719 per il piè. Segni d'area dai marchi del centro: verde #00B22D risonanza, rosso #B20000 prelievi, verde acqua #00B2B2 ecografia.
-- Struttura della home: testata bianca con logo, menu e invito doppio Arcone | Fanello → prima schermata con H1, frase e ricerca «Cerca una visita o un esame», a destra la foto dell'ingresso di Arcone → diagnostica in 6 tessere (risonanza, radiologia, MOC, ecografia, mammografia, punto prelievi) → visite specialistiche: le 80 specialità dalla A alla Z, collegate alla pagina con la ricerca → come lavora il centro (segreteria, direzione sanitaria, multidisciplinarietà) con i numeri su una riga → le due sedi affiancate con orari e telefono → piè notte con autorizzazione e direttore sanitario.
-- Dettaglio distintivo: ogni invito a prenotare è un pulsante doppio «Arcone | Fanello», così si sceglie la sede invece di cercare il numero; il colore del marchio d'area come filo sulle tessere della diagnostica.
-- Evita di proposito: video e foto di repertorio con icone esagonali, slider, contatori animati, tessere con icone generiche, 80 pagine quasi vuote (diventano una pagina con la ricerca).
+Deciso il 2026-12-16 (bozza, senza approvazione del cliente: la bozza serve a farla vedere). Rifatto lo stesso giorno su richiesta della persona, che ha dato come riferimento mavenclinic.com: se ne riprende il linguaggio, non i contenuti né il marchio. Prima versione: «Una segreteria, due sedi».
+- Direzione: «Pannelli e corsivo». Il sito orienta come prima (si trova la visita o l'esame, poi si chiama la sede giusta), con un tono più editoriale: pannelli arrotondati staccati dal bordo, notte e nebbia alternati, molta aria.
+- Caratteri: Red Hat Display 300 per i titoli, con una parola in Instrument Serif corsivo (`<em>` nei titoli); Red Hat Text 400-600 per il testo. Tutti in locale nel tema.
+- Palette invariata: bianco #FFFFFF, nebbia #F2F6FA, testo #212529, grigio #5F6670, filo #DDE5ED, blu del logo #0069B4 per pulsanti, link e corsivo su chiaro, azzurro #099CF4 per corsivo, pulsanti e anelli su notte (su bianco fa 2,97:1, mai per testo piccolo), notte #151719 per i pannelli scuri e il piè. Segni d'area: verde #00B22D risonanza, rosso #B20000 prelievi, verde acqua #00B2B2 ecografia.
+- Struttura della home: striscia «Punto prelievi a Fanello» sopra la testata (solo da 782 px) → prima schermata notte con H1, ricerca e pulsante doppio a sinistra, foto dell'ingresso di Arcone al bordo destro sfumata nel nero → diagnostica in 6 tessere con la foto e il testo sopra → specialità dalla A alla Z su nebbia con righe verticali → pannello notte «Un solo centro» con i numeri negli anelli → due sedi a schede con foto → invito con bagliore azzurro → piè notte a pannello.
+- Dettagli: pulsanti squadrati (raggio 6 px), pulsante doppio «Arcone | Fanello», lettere dell'indice di Visite ed esami in corsivo blu, voci che si aprono con un «+» in un cerchio.
+- Evita di proposito: video e foto di repertorio, slider, contatori animati, 80 pagine quasi vuote.
+- Le foto del cliente sono piccole (al massimo 807 px): per questo la foto grande sta solo in metà della prima schermata e sfuma nel nero. Con foto vere e grandi la prima schermata può diventare a tutta foto.
 
 ## Decisioni e preferenze del cliente
 - 2026-12-16: contenuti uguali al sito attuale, esperienza d'uso migliorata, grafica più moderna e pulita, colori invariati (richiesta di Lara per la trattativa).
+- 2026-12-16: nuova grafica della bozza con riferimento mavenclinic.com, colori invariati (richiesta della persona in sessione).
 - 2026-12-16: menu con la voce «Home» (nel menu aperto del telefono il logo non si vede); menu a icona fino a 1023 px, perché sotto quella larghezza le cinque voci, il logo e il pulsante doppio non stanno su una riga.
 
 ## Cose da non fare
