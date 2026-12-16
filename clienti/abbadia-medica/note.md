@@ -65,9 +65,11 @@ Deciso il 2026-12-16 (bozza, senza approvazione: la bozza serve a farla vedere).
 
 ## Decisioni e preferenze del cliente
 - 2026-12-16: contenuti uguali al sito attuale, esperienza d'uso migliorata, grafica più moderna e pulita, colori invariati (richiesta di Lara per la trattativa).
+- 2026-12-16: menu con la voce «Home» (nel menu aperto del telefono il logo non si vede); menu a icona fino a 1023 px, perché sotto quella larghezza le cinque voci, il logo e il pulsante doppio non stanno su una riga.
 
 ## Cose da non fare
 - Non cambiare i colori del marchio.
+- Non rimettere `backdrop-filter` (sfocatura) sulla testata: chiude il menu del telefono dentro la testata e se ne vede una voce sola (corretto il 2026-12-16).
 - Non dare alle foto un titolo uguale al nome di una pagina: lo slug dell'allegato prende l'indirizzo della pagina (successo con «MOC» e «Punto prelievi», corretto il 2026-12-16).
 
 ## Da sistemare prima di pubblicare

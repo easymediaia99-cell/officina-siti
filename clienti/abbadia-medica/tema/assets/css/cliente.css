@@ -44,8 +44,9 @@ a:where(:not(.wp-element-button)) {
 /* ---------- Testata ---------- */
 
 .am-testata {
-	background: rgb(255 255 255 / 0.94);
-	backdrop-filter: saturate(1.4) blur(10px);
+	/* Fondo pieno, senza backdrop-filter: il filtro farebbe da contenitore al menu a tutto
+	   schermo del telefono (position: fixed) e lo chiuderebbe dentro la testata. */
+	background: var(--wp--preset--color--sfondo);
 	border-bottom: var(--am-filo);
 	position: sticky;
 	top: 0;
@@ -655,3 +656,87 @@ a:where(:not(.wp-element-button)) {
 }
 
 .am-prenota .wp-block-button:only-of-type .wp-block-button__link { border-left: 0; border-radius: 999px; padding-inline: 1.35rem; }
+
+/* ---------- Menu su telefono (overlay del blocco Navigazione) ---------- */
+
+/* Solo l'area del tocco: la visibilità del pulsante la decide WordPress (sotto i 600 px). */
+.am-testata__menu .wp-block-navigation__responsive-container-open,
+.am-testata__menu .wp-block-navigation__responsive-container-close {
+	align-items: center;
+	border-radius: 999px;
+	height: 44px;
+	justify-content: center;
+	width: 44px;
+}
+
+@media (max-width: 599px) {
+	.am-testata__menu .wp-block-navigation__responsive-container-open { display: flex; }
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation__responsive-container-close { display: flex; }
+
+.am-testata__menu .wp-block-navigation__responsive-container-open:hover,
+.am-testata__menu .wp-block-navigation__responsive-container-close:hover {
+	background: var(--wp--preset--color--superficie);
+}
+
+.am-testata__menu .wp-block-navigation__responsive-container.is-menu-open {
+	background: var(--wp--preset--color--sfondo);
+	color: var(--wp--preset--color--testo);
+	padding: 1rem var(--wp--preset--spacing--30) calc(var(--wp--custom--altezza-barra-mobile, 64px) + 1.5rem);
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation__responsive-close { max-width: none; }
+
+.am-testata__menu .is-menu-open .wp-block-navigation__responsive-container-close {
+	right: 0;
+	top: 0;
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation__responsive-container-content {
+	align-items: stretch;
+	padding-top: 4rem;
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation__container {
+	align-items: stretch;
+	gap: 0;
+	width: 100%;
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation-item {
+	border-bottom: var(--am-filo);
+	width: 100%;
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation-item__content {
+	color: var(--wp--preset--color--testo);
+	display: block;
+	font-size: 1.5rem;
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	padding: 1rem 0 !important;
+	width: 100%;
+}
+
+.am-testata__menu .is-menu-open .current-menu-item > .wp-block-navigation-item__content {
+	color: var(--wp--preset--color--primario);
+}
+
+.am-testata__menu .is-menu-open .wp-block-navigation__container,
+.am-testata__menu .is-menu-open .wp-block-navigation-item {
+	align-items: flex-start;
+	justify-content: flex-start;
+	text-align: left;
+}
+
+/* Tra 600 e 1023 px le cinque voci non stanno su una riga: menu a icona anche qui
+   (WordPress lo passa a icona solo sotto i 600 px). */
+@media (min-width: 600px) and (max-width: 1023px) {
+	.am-testata__menu .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+	.am-testata__menu .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+	.am-testata__menu .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-close { display: flex; }
+	/* L'icona va in fondo a destra, dopo il pulsante Arcone | Fanello. */
+	.am-testata__riga > .am-prenota { margin-left: auto; }
+	.am-testata__riga > .am-testata__menu { flex: 0 0 auto; order: 3; }
+}
