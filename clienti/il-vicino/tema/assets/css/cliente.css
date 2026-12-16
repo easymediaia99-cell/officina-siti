@@ -123,6 +123,14 @@
 	}
 }
 
+/* Sotto i 1024 px le sei voci non stanno su una riga: menu a icona
+   (WordPress lo passa a icona solo sotto i 600 px). */
+@media (min-width: 600px) and (max-width: 1023px) {
+	.vi-testata__menu .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+	.vi-testata__menu .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+	.vi-testata__menu .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-close { display: flex; }
+}
+
 /* ---------- Griglia comune delle sezioni ---------- */
 
 .vi-sezione {
