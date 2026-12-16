@@ -15,8 +15,8 @@ Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Testi, strut
 - 2026-12-04: stile «Formato 6×3», tema figlio, home a pagina unica, pagina La Rivista, attivita.json, foto di repertorio e mappe dei circuiti pronti in locale.
 - 2026-12-04: bozza pronta e coperta su ilvicino.easymedia-communication.it, controllata a 1280/1440 e 375 px; link di anteprima in note.md. Messaggio per il cliente consegnato a chi segue la trattativa.
 - 2026-12-04: sessione chiusa, handoff `handoff/2026-12-04.md`.
-- 2026-12-15: modifiche chieste da Francesco: striscia gialla #EDBD4B, galleria (8 foto dalla scheda Google), recensioni Google, blog in home; indirizzo e orari dalla scheda Google; La Rivista con i 12 mesi del 2026 pronti per i PDF.
-- 2026-12-16: modifiche chieste da Francesco: «Contattaci» nella testata, tolto «I nostri impianti», pagina in cui sei in giallo nel menu; La Rivista con «Il Vicino cerca artisti», copertine di esempio nei mesi e «Archivio del Vicino»; tre articoli di esempio nel blog. Controllata a 1440 e 375 px. Handoff `handoff/2026-12-16.md`. Controllata a 1440 e 375 px. Handoff `handoff/2026-12-15.md`.
+- 2026-12-15: modifiche chieste da Francesco: striscia gialla #EDBD4B, galleria (8 foto dalla scheda Google), recensioni Google, blog in home; indirizzo e orari dalla scheda Google; La Rivista con i 12 mesi del 2026 pronti per i PDF. Controllata a 1440 e 375 px. Handoff `handoff/2026-12-15.md`.
+- 2026-12-16: modifiche chieste da Francesco: «Contattaci» nella testata, tolto «I nostri impianti», pagina in cui sei in giallo nel menu; La Rivista con «Il Vicino cerca artisti», copertine di esempio nei mesi e «Archivio del Vicino»; tre articoli di esempio nel blog. Poi il testo del box «Ogni brand ha una storia…» a destra del titolo. Controllata a 1440 e 375 px. Handoff `handoff/2026-12-16.md`.
 - Prossimo passo: mandare il link al cliente; poi «trattativa chiusa con Il Vicino» o «trattativa persa con Il Vicino».
 
 ## File
