@@ -326,7 +326,7 @@ main .wp-block-post-content > .alignfull.am-pannello {
 	padding-block: clamp(3.5rem, 7vw, 6.5rem);
 }
 
-/* Testo a sinistra, foto orizzontale delle due sedi affiancate a destra. */
+/* Testo a sinistra, foto a destra. */
 .am-eroe .am-largo { max-width: 1320px; }
 
 .am-eroe__griglia {
@@ -351,7 +351,7 @@ main .wp-block-post-content > .alignfull.am-pannello {
 }
 
 .am-eroe__foto {
-	aspect-ratio: 16 / 10;
+	aspect-ratio: 4 / 3;
 	border-radius: calc(var(--am-raggio-pannello) - var(--am-margine));
 	overflow: hidden;
 	position: relative;
@@ -364,27 +364,6 @@ main .wp-block-post-content > .alignfull.am-pannello {
 	width: 100%;
 }
 
-.am-eroe__foto figcaption { margin: 0; }
-
-.am-eroe__etichetta {
-	background: rgb(21 23 25 / 0.68);
-	border-radius: 999px;
-	bottom: 0.9rem;
-	color: var(--am-bianco-tenue);
-	font-size: 0.85rem;
-	line-height: 1.3;
-	padding: 0.45rem 0.9rem;
-	position: absolute;
-}
-
-.am-eroe__etichetta--sx { left: 0.9rem; }
-.am-eroe__etichetta--dx { right: 0.9rem; }
-.am-eroe__etichetta strong { color: var(--wp--preset--color--su-scuro); font-weight: 500; }
-
-/* Sotto i 1280 px le due etichette con l'indirizzo non stanno affiancate: resta il nome. */
-@media (max-width: 1279px) {
-	.am-eroe__indirizzo { display: none; }
-}
 
 .am-ricerca__aiuto { font-size: 0.95rem; margin: 1.75rem 0 0.65rem !important; }
 .am-scuro .am-ricerca__aiuto { color: var(--am-bianco-tenue); }
@@ -1109,10 +1088,6 @@ main .wp-block-post-content > .alignfull.am-pannello {
 :is(.am-sedi, .am-aree, .am-numeri, .am-fatti, .am-due, .am-titolo-sezione--riga, .am-piede__griglia) > * { margin-block: 0; }
 
 @media (max-width: 599px) {
-	.am-eroe__etichetta { bottom: 0.55rem; font-size: 0.76rem; padding: 0.3rem 0.65rem; }
-	.am-eroe__etichetta--sx { left: 0.55rem; }
-	.am-eroe__etichetta--dx { right: 0.55rem; }
-	.am-eroe__indirizzo { display: none; }
 	.am-numeri p { display: grid; grid-template-columns: 9.5rem 1fr; }
 	.am-numeri strong { font-size: 2rem; min-width: 0; }
 	.am-area p.am-area__nota { font-size: 0.74rem; line-height: 1.3; }

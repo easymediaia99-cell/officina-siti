@@ -279,9 +279,7 @@ def home():
                 p('<strong>Punto prelievi a Fanello</strong>Martedì e venerdì 8:00-10:00, senza prenotazione'),
             ], 'am-fatti'),
         ], 'am-eroe__testo'),
-        img('eroe-sedi', "A sinistra la sede di Fanello con l'insegna Abbadia Medica, a destra l'ingresso della sede di Arcone con la pensilina e le piante", 'am-eroe__foto',
-            '<span class="am-eroe__etichetta am-eroe__etichetta--sx"><strong>Sede Fanello</strong><span class="am-eroe__indirizzo"> · Piazza del Fanello 22</span></span>'
-            '<span class="am-eroe__etichetta am-eroe__etichetta--dx"><strong>Sede Arcone</strong><span class="am-eroe__indirizzo"> · Strada dell’Arcone 13Q</span></span>'),
+        img('eroe', 'Una dottoressa sorridente mostra un tablet a un paziente durante una visita in ambulatorio', 'am-eroe__foto'),
     ], 'am-eroe__griglia')], 'sezione-prima-schermata am-eroe am-pannello am-scuro', scuro=True)
 
     diagnostica = sezione([
