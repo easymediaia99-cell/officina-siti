@@ -65,14 +65,17 @@
   "gtm_id": "",
   "legale": {
     "ragione_sociale": "Cerquitelli 1980 s.r.l.",
-    "piva": "",
+    "piva": "01365510559",
     "codice_fiscale": "",
-    "sede_legale": "",
+    "sede_legale": "Via della Gabelletta 24/A, 05018 Orvieto (TR)",
     "pec": "amministrazione@pec.cerquitelli1980.it",
-    "email_privacy": "",
+    "email_privacy": "info@cerquitelli1980.it",
     "rea": "",
     "gestore_sito": "Easy Media",
     "hosting": "SiteGround",
-    "conservazione_richieste": "12 mesi"
+    "conservazione_richieste": "12 mesi",
+    "servizi_esterni": [
+      "mappa"
+    ]
   }
 }

@@ -15,6 +15,7 @@ Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Richiesta: r
 - 2026-12-04: stile scelto («Il grande emporio tra i campi»), tema figlio, quattro pagine (home, reparti e servizi, chi siamo, contatti), 23 foto in WebP e attivita.json pronti in locale.
 - 2026-12-04: bozza pronta e coperta su cerquitelli.easymedia-communication.it, controllata a 1440 e 375 px; link di anteprima in note.md. Messaggio per il cliente consegnato a chi segue la trattativa.
 - 2026-12-04: valutato Astra come tema padre, si resta su officina-base. Sessione chiusa, handoff `handoff/2026-12-04.md`.
+- 2026-12-18: privacy e cookie policy nella bozza (dati legali da Francesco, P.IVA da elenchi pubblici), link nel piè di pagina e nel modulo funzionanti.
 - Prossimo passo: mandare il link al cliente; poi «trattativa chiusa con Cerquitelli» o «trattativa persa con Cerquitelli».
 
 ## File

@@ -5,6 +5,8 @@ La memoria del cliente. Si aggiorna appena si decide qualcosa, con la data. Mai 
 ## Dalla trattativa
 2026-12-04 — chiesta in chat da Francesco: restyling grafico del sito attuale cerquitelli1980.it, con le foto e i contenuti di quel sito. Deciso di fare una bozza di trattativa (vetrina del listino, non una copia delle 53 pagine). Nessuna nota del cliente su gusti o richieste.
 
+2026-12-18 — dati legali scritti in chat da Francesco: titolare Cerquitelli 1980 S.r.l., sede legale Via della Gabelletta 24/A, 05018 Orvieto (TR); email per i diritti privacy info@cerquitelli1980.it; PEC amministrazione@pec.cerquitelli1980.it; telefono 0763 341929. L'informativa completa dell'azienda è quella di Mondo Garden, il suo e-commerce: non usata, riguarda un altro sito. P.IVA 01365510559 da https://registroaziende.it/azienda/cerquitelli-1980-srl-orvieto e https://topaziende.quotidiano.net/?p=75036 (stessa sede legale).
+
 Dati trovati (fonte: sito attuale, letto il 2026-12-04):
 - Ragione sociale: Cerquitelli 1980 s.r.l. (marchio «Cerquitelli – una scelta naturale», titolo del sito «Cerquitelli – Brico-Garden di Orvieto») — https://cerquitelli1980.it/ (piè di pagina, logo)
 - Indirizzo: Località Sferracavallo 3a, 05018 Orvieto (TR) — https://cerquitelli1980.it/ (piè di pagina e «I nostri servizi»)
@@ -105,6 +107,7 @@ Foto e logo scaricati dal sito attuale (in `materiali/`, fuori da GitHub):
 - 2026-12-04 (agenzia, non ancora il cliente): bozza con quattro pagine del listino (home, reparti e servizi, chi siamo, contatti); le 53 pagine del sito attuale riassunte in 8 reparti e 7 servizi. Le schede prodotto (singoli forni, potatori, stufe) non sono riportate.
 - Il pulsante «Chiama 0763 341929» nell'intestazione ha il numero scritto nel testo (`tema/parts/header.html`): se cambia il telefono, va cambiato anche lì.
 - 2026-12-04 (agenzia): valutato Astra come tema padre; si resta su officina-base, con layout e personalizzazioni nel tema figlio `cerquitelli` (regole dell'officina: copertura, cookie, eventi, manutenzione comune).
+- 2026-12-18 (Francesco): privacy e cookie policy già nella bozza, con i link nel piè di pagina (`wp officina pagine-legali`).
 
 ## Cose da non fare
 - 
@@ -116,8 +119,8 @@ Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, 
 - Numero di dipendenti («oltre 15») e consegne «in tutta Italia» dal testo del 2016-2020: da confermare se ancora veri.
 - WhatsApp: non trovato.
 - Referente per la trattativa e intestatario del dominio: da chiedere.
-- Pagine legali, Yoast e Tag Manager non fatte (si fanno al completamento); il link «informativa privacy» del modulo porta a una pagina che nella bozza non c'è.
-- Dati legali per piè di pagina e privacy: P.IVA, codice fiscale, sede legale, REA, email per la privacy.
+- Yoast e Tag Manager non fatti (si fanno al completamento). Privacy e cookie policy fatte il 2026-12-18 dal modello del tema: il testo va verificato da agenzia e cliente.
+- Dati legali: P.IVA 01365510559 presa da elenchi pubblici, da confermare con il cliente; mancano codice fiscale e REA.
 - Email del sito (`email` in attivita.json) vuota apposta: le richieste del modulo arrivano a lara@easy-media.it. A trattativa chiusa va messo l'indirizzo del cliente.
 - In Contatti l'email info@ e il fax sono scritti a mano nella pagina (non vengono da attivita.json).
 - HTTPS: il certificato c'è (scade il 4 marzo 2027) ma «HTTPS Enforce» è spento. Una persona lo accende nel pannello di SiteGround (Sicurezza → HTTPS Enforce) per cerquitelli.easymedia-communication.it.
