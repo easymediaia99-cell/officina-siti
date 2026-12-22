@@ -107,6 +107,7 @@ Foto e logo scaricati dal sito attuale (in `materiali/`, fuori da GitHub):
 - 2026-12-04 (agenzia, non ancora il cliente): bozza con quattro pagine del listino (home, reparti e servizi, chi siamo, contatti); le 53 pagine del sito attuale riassunte in 8 reparti e 7 servizi. Le schede prodotto (singoli forni, potatori, stufe) non sono riportate.
 - Il pulsante «Chiama 0763 341929» nell'intestazione ha il numero scritto nel testo (`tema/parts/header.html`): se cambia il telefono, va cambiato anche lì.
 - 2026-12-04 (agenzia): valutato Astra come tema padre; si resta su officina-base, con layout e personalizzazioni nel tema figlio `cerquitelli` (regole dell'officina: copertura, cookie, eventi, manutenzione comune).
+- 2026-12-22 (Francesco): trattativa chiusa, il cliente prende il sito come la bozza, con le sue modifiche. Dominio cerquitelli1980.it intestato al cliente, accesso di Easy Media.
 - 2026-12-18 (Francesco): privacy e cookie policy già nella bozza, con i link nel piè di pagina (`wp officina pagine-legali`).
 
 ## Cose da non fare
@@ -118,7 +119,7 @@ Per i siti nati da una bozza di trattativa: foto di repertorio o prese dal web, 
 - Orari, telefono, indirizzo e servizi presi dal sito attuale: da confermare (scheda Google non trovata).
 - Numero di dipendenti («oltre 15») e consegne «in tutta Italia» dal testo del 2016-2020: da confermare se ancora veri.
 - WhatsApp: non trovato.
-- Referente per la trattativa e intestatario del dominio: da chiedere.
+- Referente del cliente (nome e telefono di chi segue il sito per loro): da chiedere. Posta @cerquitelli1980.it: dove sta, da chiedere prima di toccare i DNS.
 - Yoast e Tag Manager non fatti (si fanno al completamento). Privacy e cookie policy fatte il 2026-12-18 dal modello del tema: il testo va verificato da agenzia e cliente.
 - Dati legali: P.IVA 01365510559 presa da elenchi pubblici, da confermare con il cliente; mancano codice fiscale e REA.
 - Email del sito (`email` in attivita.json) vuota apposta: le richieste del modulo arrivano a lara@easy-media.it. A trattativa chiusa va messo l'indirizzo del cliente.

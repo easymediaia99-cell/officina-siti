@@ -1,14 +1,14 @@
 # Cerquitelli – Brico-Garden di Orvieto — contesto per Claude
 
 Attività: brico-garden, ferramenta, agraria e pet shop (Cerquitelli 1980 s.r.l.), Località Sferracavallo 3a, Orvieto (TR)
-Sito: quello tipo di `agenzia/listino.md`; aggiunte concordate: nessuna (trattativa in corso)
-Referente: [DA CHIEDERE] — trattativa seguita da Francesco (Easy Media)
-Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Richiesta: restyling del sito attuale con le sue foto e i suoi contenuti, riorganizzati nella vetrina del listino
+Sito: quello tipo di `agenzia/listino.md`; aggiunte concordate: nessuna
+Referente: [DA CHIEDERE] — vendita seguita da Francesco (Easy Media)
+Fase: venduto il 2026-12-22 (trattativa aperta il 2026-12-04, seguita da Francesco). Percorso: come la bozza, con le modifiche e i dati del cliente. Richiesta iniziale: restyling del sito attuale con le sue foto e i suoi contenuti, riorganizzati nella vetrina del listino
 
 ## Dominio
-- Dominio: per ora bozza su cerquitelli.easymedia-communication.it. Il cliente ha già cerquitelli1980.it (intestatario, registrar e accessi [DA CHIEDERE a trattativa chiusa])
+- Dominio: cerquitelli1980.it, intestato al cliente (Cerquitelli 1980 s.r.l.); l'accesso ce l'ha Easy Media (detto da Francesco il 2026-12-22; registrar da segnare). Il sito nuovo per ora è su cerquitelli.easymedia-communication.it
 - Sito già online da tenere acceso fino alla pubblicazione: sì, cerquitelli1980.it (WordPress su SiteGround, tema Inventor Pro, 53 pagine; modificato da Cooperativa Elzevira secondo il piè di pagina). A trattativa chiusa vale l'eccezione del dominio temporaneo
-- Posta sul dominio: sì, indirizzi @cerquitelli1980.it in uso (dove sta la posta [DA CHIEDERE a trattativa chiusa])
+- Posta sul dominio: sì, indirizzi @cerquitelli1980.it in uso (dove sta la posta [DA CHIEDERE]: va saputo prima di toccare i DNS)
 
 ## Stato
 - 2026-12-04: cartella aperta per la bozza di trattativa. Testi, dati e foto raccolti dal sito attuale.
@@ -16,7 +16,8 @@ Fase: trattativa (bozza), aperta il 2026-12-04, la segue Francesco. Richiesta: r
 - 2026-12-04: bozza pronta e coperta su cerquitelli.easymedia-communication.it, controllata a 1440 e 375 px; link di anteprima in note.md. Messaggio per il cliente consegnato a chi segue la trattativa.
 - 2026-12-04: valutato Astra come tema padre, si resta su officina-base. Sessione chiusa, handoff `handoff/2026-12-04.md`.
 - 2026-12-18: privacy e cookie policy nella bozza (dati legali da Francesco, P.IVA da elenchi pubblici), link nel piè di pagina e nel modulo funzionanti.
-- Prossimo passo: mandare il link al cliente; poi «trattativa chiusa con Cerquitelli» o «trattativa persa con Cerquitelli».
+- 2026-12-22: trattativa chiusa, venduto. Percorso «come la bozza». Messaggio per il cliente con i dati e le foto che mancano consegnato a Francesco.
+- Prossimo passo: quando il cliente risponde, «continua il sito di Cerquitelli» (crea-sito riparte dalla bozza: «Da sistemare prima di pubblicare», email del cliente, fasi 5 e 6).
 
 ## File
 - `brief.md` — chi è il cliente e cosa vuole. Si cambia solo con informazioni nuove del cliente.
