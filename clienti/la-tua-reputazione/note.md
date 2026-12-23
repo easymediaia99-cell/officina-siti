@@ -15,6 +15,7 @@ Mai password o token.
 
 - 2026-12-23: prova dei file del tema fatta in locale con una pagina ricomposta (non un WordPress vero): va ricontrollato tutto sul sito coperto, soprattutto menu a icona, modulo e piè di pagina.
 - 2026-12-23: nella home non ci sono foto (regola 4 di `CLAUDE.md`): la pagina mostra il servizio con riquadri dimostrativi, come nella proposta approvata.
+- 2026-12-23: anteprima WordPress rivista, «va bene così»: grafica e struttura non si toccano. Non è l'ok a pubblicare né a provare il modulo.
 
 ## Cose da non fare
 - Non scrivere che le recensioni negative vengono «frenate» o deviate, come fa il sito attuale: filtrare chi può recensire è vietato dalle norme di Google. Il feedback privato è «un canale in più», come nella presentazione.
