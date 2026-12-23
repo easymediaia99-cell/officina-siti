@@ -14,7 +14,8 @@ Fase: redesign approvato il 2026-12-23, da costruire in WordPress con `crea-sito
 - 2026-12-23: letti sito attuale, climbo.com/it e presentazione Keynote; fatta la proposta in `design/home.html`.
 - 2026-12-23: proposta approvata, si costruisce in WordPress su SiteGround. Pagina unica come la proposta, più privacy e cookie policy.
 - 2026-12-23: sito creato su latuareputazione.easymedia-communication.it, coperto; caricati tema, home, menu, modulo, pagine legali, Yoast (fasi 2-5).
-- Prossimo passo: certificato Let's Encrypt dal pannello, poi fase 6 («continua il sito di La Tua Reputazione»).
+- 2026-12-23: certificato installato, sito controllato su telefono e computer; tema figlio 1.0.1.
+- Prossimo passo: far rivedere l'anteprima, raccogliere le conferme di `note.md`, provare il modulo con l'ok, poi `revisore-sito` e «pubblichiamo».
 
 ## File
 - `note.md` — decisioni, stile proposto, cose da confermare.

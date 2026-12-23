@@ -30,7 +30,7 @@ Mai password o token.
 - Prezzi: non ci sono.
 - Privacy e cookie policy: si creano dal modello del tema; mancano codice fiscale, sede legale, PEC ed email privacy di EasyMedia srl.
 - Demo: carica `app.latuareputazione.it` solo al clic; verificare se quella piattaforma usa cookie da citare nella cookie policy.
-- Certificato: SiteGround ha messo quello provvisorio non riconosciuto; installare Let's Encrypt (Site Tools → Security → SSL Manager) e accendere HTTPS Enforce.
+- Certificato Let's Encrypt installato il 2026-12-23. HTTPS Enforce ancora spento: `http://` non rimanda a `https://` (Site Tools → Security → HTTPS Enforce).
 - Modulo: fare una prova di invio vera (arriva a info@easy-media.it) e controllare che non finisca nello spam. **Non inviarla senza un ok: chiesto il 2026-12-23, risposta «Non ancora».**
 - Tag Manager: nessun ID, quindi niente tracciamento e niente banner dei cookie.
 
