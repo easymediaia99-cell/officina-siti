@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>La Tua Reputazione: proposta di redesign</title>
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blu:#17213c;--blu-2:#222e4f;--oro:#ffca02;--testo:#46506a;--nebbia:#f1f4f9;--filo:#dce2ec;--bianco:#fff;
+  --verde:#1d7a4c;--rosso:#b3382c;
+  --r-g:28px;--r-m:16px;--aria:clamp(80px,11vw,144px);--testata:72px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--testata);-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.6 Onest,system-ui,sans-serif;color:var(--testo);background:var(--bianco);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,strong,dt{color:var(--blu)}
+h1,h2,h3{font-weight:600;letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,5.3vw,4.35rem);line-height:1.04}
+h2{font-size:clamp(2rem,3.7vw,3.05rem);line-height:1.1}
+h3{font-size:clamp(1.5rem,2.3vw,1.95rem);line-height:1.2}
+p{text-wrap:pretty}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;box-shadow:0 0 0 3px var(--blu)}
+.largo{width:min(1200px,100% - 40px);margin-inline:auto}
+.salta{position:absolute;left:-999px}.salta:focus{left:16px;top:16px;z-index:99;background:#fff;padding:12px}
+.guida{font-size:clamp(1.1rem,1.4vw,1.25rem);line-height:1.55}
+.star{width:1em;height:1em;flex:none;fill:currentColor}
+
+.btn{display:inline-flex;white-space:nowrap;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:99px;border:1.5px solid transparent;font:600 1rem/1 Onest,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,border-color .2s}
+.btn-oro{background:var(--oro);color:var(--blu)}.btn-oro:hover{background:#ffd945}
+.btn-filo{border-color:var(--filo);color:var(--blu);background:#fff}.btn-filo:hover{border-color:var(--blu)}
+
+/* testata */
+.testata{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--filo)}
+.testata .largo{display:flex;align-items:center;gap:32px;height:var(--testata)}
+.testata .logo{margin-right:auto}.testata .logo img{width:228px}
+.menu{display:flex;gap:28px;white-space:nowrap}.menu a{font-weight:500;font-size:.97rem;color:var(--blu);text-decoration:none;padding:12px 0}
+.menu a:hover{text-decoration:underline;text-decoration-color:var(--oro);text-decoration-thickness:3px;text-underline-offset:7px}
+.testata .btn{min-height:44px;padding:0 20px;font-size:.95rem}
+.apri{display:none}
+
+/* apertura */
+.apertura{padding:clamp(40px,6vw,80px) 0 var(--aria)}
+.apertura .largo{display:grid;grid-template-columns:1.04fr 1fr;gap:clamp(40px,6vw,88px);align-items:center}
+.apertura .guida{margin:24px 0 34px;max-width:33em}
+.azioni{display:flex;flex-wrap:wrap;gap:12px}
+.percorso{position:relative;overflow:hidden;background:var(--blu);border-radius:var(--r-g);padding:clamp(24px,3.2vw,42px)}
+.percorso>img{position:absolute;right:-90px;top:-70px;width:330px;max-width:none;opacity:.09}
+.percorso ol{position:relative}
+.percorso li{position:relative;padding:0 0 26px 40px}
+.percorso li:last-child{padding-bottom:0}
+.percorso li::before{content:"";position:absolute;left:10px;top:26px;bottom:-2px;width:2px;background:#46527a}
+.percorso li:last-child::before{display:none}
+.percorso li>.star{position:absolute;left:0;top:1px;font-size:22px;color:var(--oro)}
+.percorso li>p{color:#fff;font-weight:600;line-height:1.4}
+.percorso li>p+p{color:#c3cbdf;font-weight:400;font-size:.95rem}
+.percorso .carta{margin-top:12px}
+.carta{background:#fff;border-radius:var(--r-m);padding:18px 20px;font-size:.95rem;line-height:1.5}
+.carta b{color:var(--blu);font-weight:600}
+.voto{display:flex;gap:2px;color:#e2a400;font-size:16px;margin:3px 0 7px}
+.voto .no{color:#d3d9e4}
+.nota{font-size:.875rem;line-height:1.5;color:#626c85;margin-top:14px}
+@media (prefers-reduced-motion:no-preference){
+  .percorso li{animation:arriva .6s both cubic-bezier(.2,.7,.2,1)}
+  .percorso li:nth-child(2){animation-delay:.45s}.percorso li:nth-child(3){animation-delay:.9s}.percorso li:nth-child(4){animation-delay:1.25s}
+  @keyframes arriva{from{transform:translateY(22px)}}
+}
+
+/* scenario */
+.scenario{background:var(--nebbia);padding:var(--aria) 0}
+.scenario .largo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,104px);align-items:center}
+.scenario .testo p{margin-top:20px;max-width:34em}
+.scenario .testo .domanda{color:var(--blu);font-weight:600;font-size:1.25rem}
+.scelta{display:inline-flex;background:#e1e7f1;border-radius:99px;padding:4px;margin-bottom:16px}
+.scelta button{min-height:44px;padding:0 22px;border:0;border-radius:99px;background:none;font:600 .97rem Onest,sans-serif;color:var(--testo);cursor:pointer}
+.scelta button[aria-pressed=true]{background:var(--blu);color:#fff}
+.scheda{background:#fff;border-radius:var(--r-g);padding:clamp(22px,3vw,36px);min-height:396px}
+.scheda h3{font-size:1.4rem}
+.scheda dl{margin:16px 0 20px;border-top:1px solid var(--filo)}
+.scheda dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--filo);font-size:.97rem}
+.scheda dt{font-weight:500}.scheda dd{text-align:right}
+.manca{color:var(--rosso)}.ok{color:var(--verde)}
+.scheda .rec{font-size:.97rem}
+.scheda .rec+.risp{margin-top:12px}
+.risp{border-radius:12px;background:var(--nebbia);padding:12px 16px;font-size:.95rem;line-height:1.5}
+.risp.vuota{background:none;border:1.5px dashed #c6cede}
+[hidden]{display:none!important}
+
+/* cinque lavori */
+.lavori{padding:var(--aria) 0}
+.lavori .largo{display:grid;grid-template-columns:320px 1fr;gap:clamp(48px,8vw,120px);align-items:start}
+.indice{position:sticky;top:calc(var(--testata) + 48px)}
+.indice h2{font-size:clamp(2rem,2.8vw,2.4rem)}
+.indice ol{margin-top:28px}
+.indice a{display:flex;align-items:center;gap:14px;min-height:48px;text-decoration:none;font-weight:500;color:#626c85;transition:color .2s}
+.indice a .star{font-size:24px;color:#d5dbe7;transition:color .3s}
+.indice a.fatto .star{color:var(--oro)}
+.indice a:hover,.indice a[aria-current]{color:var(--blu)}.indice a[aria-current]{font-weight:600}
+.lavoro{scroll-margin-top:48px}
+.lavoro+.lavoro{margin-top:clamp(72px,9vw,120px)}
+.lavoro>p{margin-top:14px;max-width:38em}
+.quadro{background:var(--nebbia);border-radius:var(--r-g);padding:clamp(20px,4.5vw,52px);margin:28px 0 26px;display:grid;justify-items:center;align-items:center;min-height:330px}
+.quadro .carta{width:100%;max-width:440px;box-shadow:0 1px 2px #17213c14,0 14px 34px -14px #17213c33}
+.facciamo{display:grid;grid-template-columns:9.5em 1fr;gap:8px 24px}
+.facciamo strong{font-weight:600}
+.v1 .carta+.carta{margin-top:12px;max-width:400px;justify-self:center;background:var(--blu);color:#dde3f1;translate:28px 0}
+.v1 .carta+.carta b{color:#fff}
+.v2 .carta{max-width:360px;padding:26px}
+.v2 .campo{border:1.5px solid var(--filo);border-radius:12px;padding:12px 14px;min-height:88px;margin:14px 0 12px}
+.finto{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:99px;background:var(--blu);color:#fff;font-weight:600}
+.finto+.finto{margin-top:8px;background:none;color:var(--blu);border:1.5px solid var(--filo)}
+.v3 .chiede{justify-self:end;max-width:320px;background:var(--blu);color:#fff;border-radius:18px 18px 4px 18px;padding:13px 18px;font-size:.97rem}
+.v3 .carta{justify-self:start;margin-top:14px;border-radius:18px 18px 18px 4px}
+.v3 mark{background:#fff0b3;color:var(--blu);font-weight:600;padding:1px 4px;border-radius:4px}
+.v4{grid-template-columns:minmax(0,320px) minmax(0,200px);justify-content:center;align-items:start;gap:20px}
+.v4 figure{width:100%}
+.v4 .post{background:var(--blu);color:#fff;border-radius:var(--r-m);padding:22px;display:flex;flex-direction:column;justify-content:space-between;width:100%}
+.v4 .post .star{font-size:20px;color:var(--oro)}.v4 .post .st{display:flex;gap:3px}
+.v4 .post p{font-weight:600;font-size:clamp(1.05rem,1.8vw,1.35rem);line-height:1.3;letter-spacing:-.01em}
+.v4 .post small{font-size:.85rem}
+.v4 .q{aspect-ratio:1}.v4 .s{aspect-ratio:9/15;max-width:210px;background:var(--oro);color:var(--blu)}.v4 .s .star{color:var(--blu)}
+.v4 .s p{font-size:1.1rem}
+.v4 figcaption{font-size:.875rem;margin-top:8px}
+.v5 .carta{max-width:480px;padding:26px}
+.v5 li{padding:13px 0;border-top:1px solid var(--filo);display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.v5 ul{margin-top:14px}.v5 li span:last-child{font-weight:600;text-align:right}
+
+/* vantaggi */
+.vantaggi{background:var(--blu);color:#c3cbdf;padding:var(--aria) 0}
+.vantaggi h2,.vantaggi dt{color:#fff}
+.vantaggi .largo{display:grid;grid-template-columns:1fr 1.25fr;gap:clamp(40px,7vw,104px)}
+.vantaggi .testo p{margin-top:22px;max-width:27em}
+.vantaggi dl div{display:grid;grid-template-columns:1fr 1.35fr;gap:8px 28px;padding:21px 0;border-top:1px solid #39466c;align-items:baseline}
+.vantaggi dl div:last-child{border-bottom:1px solid #39466c}
+.vantaggi dt{font-weight:600;font-size:1.45rem;letter-spacing:-.02em;line-height:1.2}
+
+/* esempio */
+.esempio{padding:var(--aria) 0}
+.testa{max-width:760px}.testa .guida{margin-top:20px}
+.tabella{width:100%;border-collapse:collapse;margin-top:44px;text-align:left}
+.tabella th,.tabella td{padding:24px 24px 24px 0;border-bottom:1px solid var(--filo);vertical-align:top}
+.tabella thead th{padding:0 24px 12px 0;font-weight:500;font-size:.95rem;border-color:var(--blu)}
+.tabella tbody th{font-weight:600;color:var(--blu);width:22%}
+.tabella .num{font-weight:600;font-size:clamp(1.9rem,3vw,2.6rem);line-height:1;letter-spacing:-.03em;color:var(--blu);white-space:nowrap;width:19%}
+.tabella td:last-child{padding-right:0}
+
+/* demo */
+#demo,#clienti{scroll-margin-top:56px}
+.demo{padding-bottom:var(--aria)}
+.demo .riquadro{background:var(--oro);border-radius:var(--r-g);padding:clamp(28px,5vw,64px);color:var(--blu)}
+.demo .sopra{display:flex;justify-content:space-between;align-items:end;gap:32px;flex-wrap:wrap}
+.demo .sopra p{margin-top:14px;max-width:36em}
+.btn-blu{background:var(--blu);color:#fff}.btn-blu:hover{background:var(--blu-2)}
+.demo iframe{display:block;width:100%;height:640px;border:0;border-radius:var(--r-m);background:#fff;margin-top:32px}
+
+/* clienti */
+.clienti{padding-bottom:var(--aria)}
+.clienti ul{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(28px,4vw,56px);margin-top:44px}
+.clienti li{border-top:2px solid var(--blu);padding-top:20px}
+.clienti h3{font-size:1.35rem}.clienti li p{margin-top:12px}
+
+/* domande */
+.domande{background:var(--nebbia);padding:var(--aria) 0}
+.domande .largo{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(32px,6vw,88px);align-items:start}
+.domande details{border-bottom:1px solid #cfd7e4}
+.domande summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:21px 0;font-weight:600;font-size:1.13rem;line-height:1.35;color:var(--blu);cursor:pointer;list-style:none}
+.domande summary::-webkit-details-marker{display:none}
+.domande summary::after{content:"";width:10px;height:10px;flex:none;margin-right:4px;border:solid var(--blu);border-width:0 2px 2px 0;rotate:45deg;translate:0 -3px;transition:rotate .2s}
+.domande details[open] summary::after{rotate:225deg;translate:0 3px}
+.domande details p{padding:0 40px 24px 0;max-width:42em}
+
+/* contatti */
+.contatti{padding:var(--aria) 0}
+.contatti .largo{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(40px,7vw,104px)}
+.contatti .guida{margin:20px 0 34px}
+.contatti dl div{padding:15px 0;border-top:1px solid var(--filo)}
+.contatti dt{font-weight:500;font-size:.95rem;color:var(--testo)}
+.contatti dd{color:var(--blu);font-weight:600;font-size:1.13rem}
+.contatti dd a{text-decoration:none;display:inline-block;padding:3px 0}.contatti dd a:hover{text-decoration:underline}
+form{background:var(--nebbia);border-radius:var(--r-g);padding:clamp(24px,3.5vw,44px);display:grid;gap:18px;align-content:start}
+label{font-weight:600;color:var(--blu);font-size:.97rem}
+input:not([type=checkbox]){display:block;width:100%;margin-top:7px;min-height:52px;border:1.5px solid #8792aa;border-radius:12px;padding:0 16px;font:400 1rem Onest,sans-serif;color:var(--blu);background:#fff}
+input:not([type=checkbox]):focus{outline:3px solid var(--oro);outline-offset:0;border-color:var(--blu);box-shadow:none}
+.err{display:block;font-weight:500;font-size:.9rem;color:var(--rosso);margin-top:6px}
+.ok-privacy{display:flex;gap:12px;font-weight:400;color:var(--testo);line-height:1.5}
+.ok-privacy input{width:22px;height:22px;margin:1px 0 0;flex:none;accent-color:var(--blu)}
+.esito{font-weight:600;color:var(--blu)}
+
+footer{background:var(--blu);color:#c3cbdf;padding:52px 0;font-size:.95rem}
+footer .largo{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center;justify-content:space-between}
+footer img{width:228px}footer nav{display:flex;gap:24px}footer nav a{padding:10px 0}
+.barra{display:none}
+
+@media(max-width:1120px){
+  .menu{position:absolute;inset:var(--testata) 0 auto;background:#fff;flex-direction:column;gap:0;padding:8px 20px 20px;border-bottom:1px solid var(--filo);display:none}
+  .menu.aperto{display:flex}.menu a{padding:14px 0;font-size:1.1rem;border-bottom:1px solid var(--filo)}
+  .apri{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;border:0;background:none;font:600 1rem Onest,sans-serif;color:var(--blu);cursor:pointer}
+  .testata .largo{gap:16px}
+  .apertura .largo,.scenario .largo,.lavori .largo,.vantaggi .largo,.domande .largo,.contatti .largo{grid-template-columns:minmax(0,1fr)}
+  .lavori .largo{gap:0}
+  .indice{display:contents}
+  .indice ol{position:sticky;top:var(--testata);z-index:5;display:flex;justify-content:space-between;background:#fff;border-bottom:1px solid var(--filo);margin:20px -20px 40px;padding:4px 20px}
+  .indice a{min-height:52px;min-width:52px;justify-content:center;gap:0}
+  .indice a .star{font-size:28px}
+  .indice a[aria-current] .star{scale:1.2}
+  .indice a span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .lavoro{scroll-margin-top:88px}
+}
+@media(max-width:680px){
+  :root{--testata:64px}
+  body{padding-bottom:76px}
+  .testata .btn{display:none}.testata .logo img{width:196px}
+  .facciamo{grid-template-columns:1fr}
+  .quadro{min-height:0}
+  .v1 .carta+.carta{translate:0}
+  .v4{gap:12px;align-items:start}.v4 .post{padding:15px}.v4 .post .star{font-size:14px}.v4 .post p{font-size:1rem}.v4 .s p{font-size:.95rem}.v4 .q{aspect-ratio:4/6}.v4 .s{aspect-ratio:4/6}
+  .vantaggi dl div{grid-template-columns:1fr}
+  .tabella,.tabella tbody,.tabella tr,.tabella th,.tabella td{display:block;width:auto!important}
+  .tabella thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .tabella tr{padding:22px 0;border-bottom:1px solid var(--filo)}
+  .tabella tbody th,.tabella tbody td{border:0;padding:0 0 8px}
+  .tabella .num{font-size:2.4rem}
+  .clienti ul{grid-template-columns:1fr}
+  .scheda{min-height:0}
+  .barra{position:fixed;inset:auto 0 0;z-index:20;display:grid;grid-template-columns:1fr 1.7fr;gap:10px;background:#fff;border-top:1px solid var(--filo);padding:11px 16px calc(11px + env(safe-area-inset-bottom))}
+  .barra .btn{padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="s" viewBox="0 0 24 24"><path d="M12 1.6l3.1 6.7 7.3.9-5.4 5 1.4 7.2L12 17.8l-6.4 3.6L7 14.2l-5.4-5 7.3-.9z"/></symbol></svg>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header class="testata"><div class="largo">
+  <a class="logo" href="#contenuto"><img src="img/logo-blu.png" width="904" height="143" alt="La Tua Reputazione"></a>
+  <button class="apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav class="menu" id="menu" aria-label="Principale">
+    <a href="#lavori">Cosa facciamo</a><a href="#esempio">Un esempio</a><a href="#demo">Prova la demo</a><a href="#clienti">Clienti</a><a href="#domande">Domande</a>
+  </nav>
+  <a class="btn btn-oro" href="#contatti">Richiedi un’analisi</a>
+</div></header>
+
+<main id="contenuto">
+
+<section class="apertura"><div class="largo">
+  <div>
+    <h1>Tu lavori.<br>Alla tua reputazione ci pensiamo noi.</h1>
+    <p class="guida">Seguiamo le tue recensioni, ascoltiamo chi non è rimasto contento e ti aiutiamo a farti trovare su Google, sui social e nelle risposte delle AI. Ogni mese, al posto tuo.</p>
+    <div class="azioni"><a class="btn btn-oro" href="#contatti">Richiedi un’analisi</a><a class="btn btn-filo" href="#lavori">Guarda cosa facciamo</a></div>
+  </div>
+  <div>
+    <div class="percorso"><img src="img/stella-bianca.png" alt="">
+      <ol>
+        <li><svg class="star" aria-hidden="true"><use href="#s"/></svg><p>Un cliente lascia una recensione</p>
+          <div class="carta"><b>Giulia</b><div class="voto" role="img" aria-label="5 stelle su 5"><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg></div>Personale gentilissimo, mi hanno seguita dall’inizio alla fine. Ci torno di sicuro.</div></li>
+        <li><svg class="star" aria-hidden="true"><use href="#s"/></svg><p>Prepariamo la risposta</p>
+          <div class="carta">Grazie Giulia! Riferiamo a tutto lo staff, farà piacere anche a loro. A presto.</div></li>
+        <li><svg class="star" aria-hidden="true"><use href="#s"/></svg><p>La trasformiamo in un post</p><p>Così la legge anche chi ti segue sui social.</p></li>
+        <li><svg class="star" aria-hidden="true"><use href="#s"/></svg><p>Finisce nel report del mese</p><p>Insieme a tutto quello che i clienti dicono di te.</p></li>
+      </ol>
+    </div>
+    <p class="nota">Le recensioni mostrate in questa pagina sono esempi.</p>
+  </div>
+</div></section>
+
+<section class="scenario"><div class="largo">
+  <div class="testo">
+    <h2>Lavori bene e i clienti sono contenti. Online si vede?</h2>
+    <p>Prima di venire da te, le persone cercano su Internet, leggono le recensioni e guardano cosa dicono gli altri. Se trovano recensioni senza risposta e poche informazioni, si fanno un’idea prima ancora di conoscerti.</p>
+    <p class="domanda">Secondo te, che idea si fanno?</p>
+  </div>
+  <div>
+    <div class="scelta" role="group" aria-label="Confronta la scheda"><button type="button" aria-pressed="true" data-v="prima">Senza cura</button><button type="button" aria-pressed="false" data-v="dopo">Seguita da noi</button></div>
+    <div class="scheda" aria-live="polite">
+      <h3>La tua attività</h3>
+      <div data-s="prima">
+        <dl><div><dt>Orari</dt><dd class="manca">Non aggiornati</dd></div><div><dt>Servizi</dt><dd class="manca">Non indicati</dd></div><div><dt>Risposte alle recensioni</dt><dd class="manca">Nessuna</dd></div></dl>
+        <p class="rec"><strong>Marco</strong><br>Bravi, ma ho aspettato quaranta minuti nonostante l’appuntamento.</p>
+        <p class="risp vuota">Nessuna risposta del titolare</p>
+      </div>
+      <div data-s="dopo" hidden>
+        <dl><div><dt>Orari</dt><dd class="ok">Aggiornati</dd></div><div><dt>Servizi</dt><dd class="ok">Descritti uno per uno</dd></div><div><dt>Risposte alle recensioni</dt><dd class="ok">A tutte</dd></div></dl>
+        <p class="rec"><strong>Marco</strong><br>Bravi, ma ho aspettato quaranta minuti nonostante l’appuntamento.</p>
+        <p class="risp"><strong>Risposta del titolare</strong><br>Ciao Marco, hai ragione e ci dispiace. Ci scrivi quando sei passato? Vogliamo capire cosa non ha funzionato.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="lavori" id="lavori"><div class="largo">
+  <div class="indice">
+    <h2>Cinque stelle, cinque lavori che facciamo noi</h2>
+    <ol>
+      <li><a href="#risposte"><svg class="star" aria-hidden="true"><use href="#s"/></svg><span>Risposte alle recensioni</span></a></li>
+      <li><a href="#ascolto"><svg class="star" aria-hidden="true"><use href="#s"/></svg><span>Ascolto degli scontenti</span></a></li>
+      <li><a href="#ricerche"><svg class="star" aria-hidden="true"><use href="#s"/></svg><span>Google e AI</span></a></li>
+      <li><a href="#social"><svg class="star" aria-hidden="true"><use href="#s"/></svg><span>Social</span></a></li>
+      <li><a href="#report"><svg class="star" aria-hidden="true"><use href="#s"/></svg><span>Report mensile</span></a></li>
+    </ol>
+  </div>
+  <div>
+    <article class="lavoro" id="risposte">
+      <h3>Chi risponde ai tuoi clienti quando lasciano una recensione?</h3>
+      <p>Chi scrive ti sta dedicando del tempo. Rispondere gli fa capire che la sua opinione conta, e chi sta scegliendo un’attività come la tua guarda se rispondi.</p>
+      <div class="quadro v1">
+        <div class="carta"><b>Paola</b><div class="voto" role="img" aria-label="4 stelle su 5"><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star no"><use href="#s"/></svg></div>Ottimo lavoro e prezzi onesti. Peccato per il parcheggio, non è stato facile trovare posto.</div>
+        <div class="carta"><b>La tua attività</b><br>Grazie Paola! Per la prossima volta: dietro l’edificio c’è un altro parcheggio, di solito più libero.</div>
+      </div>
+      <div class="facciamo"><strong>Cosa facciamo</strong><p>Seguiamo le nuove recensioni e prepariamo risposte curate, adatte a quello che ogni cliente ha scritto. Nessuno viene lasciato indietro.</p></div>
+    </article>
+
+    <article class="lavoro" id="ascolto">
+      <h3>Quanti clienti scontenti non ti hanno mai dato la possibilità di rimediare?</h3>
+      <p>Qualcuno scrive una recensione negativa, altri non dicono nulla e non tornano più. Con un feedback privato la segnalazione arriva direttamente a te: capisci cosa è successo, contatti il cliente e cerchi una soluzione.</p>
+      <div class="quadro v2"><div class="carta">
+        <b>Com’è andata da noi?</b><br>Se qualcosa non ha funzionato, scrivilo al titolare.
+        <div class="campo">Mi aspettavo di essere richiamato, ma…</div>
+        <div class="finto">Invia al titolare</div><div class="finto">Scrivi una recensione su Google</div>
+      </div></div>
+      <div class="facciamo"><strong>Cosa facciamo</strong><p>Mettiamo a disposizione un canale di feedback privato e raccogliamo le segnalazioni. È un canale in più: chi vuole lasciare una recensione pubblica può sempre farlo.</p></div>
+    </article>
+
+    <article class="lavoro" id="ricerche">
+      <h3>Quando qualcuno cerca un’attività come la tua, trova anche te?</h3>
+      <p>Sempre più persone chiedono a ChatGPT o Gemini quale attività scegliere nella loro zona. Il tuo nome viene fuori? E con quali informazioni?</p>
+      <div class="quadro v3">
+        <p class="chiede">Mi consigli un buon parrucchiere in zona?</p>
+        <div class="carta">Puoi provare <mark>La tua attività</mark>. Nelle recensioni i clienti parlano spesso di personale gentile e consigli su misura. È in centro e riceve su appuntamento.</div>
+      </div>
+      <div class="facciamo"><strong>Cosa facciamo</strong><p>Controlliamo periodicamente se e come le AI ti menzionano, pubblichiamo ogni mese articoli sulla tua attività e sulla tua zona, e teniamo in ordine le informazioni che parlano di te.</p></div>
+    </article>
+
+    <article class="lavoro" id="social">
+      <h3>I tuoi clienti lasciano belle recensioni. Chi ti segue sui social lo sa?</h3>
+      <p>Se una bella recensione rimane solo su Google, la legge solo chi va a cercarla. Sui social la vede anche chi sta ancora pensando di sceglierti.</p>
+      <div class="quadro v4">
+        <figure><div class="post q"><span class="st" aria-hidden="true"><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg><svg class="star"><use href="#s"/></svg></span><p>«Mi hanno seguita dall’inizio alla fine. Ci torno di sicuro.»</p><small>Giulia, recensione su Google</small></div><figcaption>Post</figcaption></figure>
+        <figure><div class="post s"><svg class="star" aria-hidden="true"><use href="#s"/></svg><p>«Personale gentilissimo»</p><small>Grazie, Giulia</small></div><figcaption>Storia</figcaption></figure>
+      </div>
+      <div class="facciamo"><strong>Cosa facciamo</strong><p>Scegliamo le recensioni più significative e le trasformiamo in post e storie, con grafiche e testi pronti. Niente più screenshot né testi da inventare.</p></div>
+    </article>
+
+    <article class="lavoro" id="report">
+      <h3>I tuoi clienti ti stanno dicendo come migliorare. Li ascolti?</h3>
+      <p>Leggere una recensione alla volta non basta: conta ciò che si ripete. È lì che capisci cosa fai bene e dove intervenire.</p>
+      <div class="quadro v5"><div class="carta"><b>Cosa dicono i clienti questo mese</b>
+        <ul><li><span>Gentilezza del personale</span><span class="ok">Lodata spesso</span></li><li><span>Qualità del lavoro</span><span class="ok">Lodata spesso</span></li><li><span>Tempi di attesa</span><span class="manca">Segnalati più volte</span></li></ul></div></div>
+      <div class="facciamo"><strong>Cosa facciamo</strong><p>Analizziamo recensioni e feedback e prepariamo un report ogni mese: cosa piace, quali problemi tornano più spesso e dove intervenire.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="vantaggi"><div class="largo">
+  <div class="testo"><h2>Ci affidi un lavoro, non compri un programma</h2>
+    <p>Potresti fare tutto da solo. Ma tra clienti, appuntamenti e lavoro quotidiano, quanto tempo riusciresti davvero a dedicarci?</p></div>
+  <dl>
+    <div><dt>Meno lavoro</dt><dd>Non devi occuparti di persona di ogni attività online.</dd></div>
+    <div><dt>Più fiducia</dt><dd>Diamo valore alle esperienze positive dei tuoi clienti.</dd></div>
+    <div><dt>Più ascolto</dt><dd>Conosci anche le insoddisfazioni, e puoi intervenire.</dd></div>
+    <div><dt>Più visibilità</dt><dd>Lavoriamo sulla tua presenza nelle ricerche e sui contenuti.</dd></div>
+    <div><dt>Più controllo</dt><dd>Ti mostriamo cosa succede e cosa può migliorare.</dd></div>
+  </dl>
+</div></section>
+
+<section class="esempio" id="esempio"><div class="largo">
+  <div class="testa"><h2>Prima guardiamo dove sei. Poi decidiamo su cosa lavorare.</h2>
+  <p class="guida">Questi sono i dati di partenza di un’attività locale vera, dal report del 1°&nbsp;dicembre&nbsp;2026.</p></div>
+  <table class="tabella">
+    <thead><tr><th scope="col">Cosa misuriamo</th><th scope="col">Risultato</th><th scope="col">Cosa significa</th><th scope="col">Come ci lavoriamo</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Valutazione media</th><td class="num">3,9 / 5</td><td>Calcolata su 62 recensioni.</td><td>Rispondiamo a chi scrive e offriamo un feedback privato a chi ha avuto un problema.</td></tr>
+      <tr><th scope="row">Posizione media su Maps</th><td class="num">8,5</td><td>L’attività compare in 2 dei 9 punti controllati. Qui c’è più margine.</td><td>Controlliamo scheda, servizi, categorie, descrizioni e foto.</td></tr>
+      <tr><th scope="row">Assistenti AI che la citano</th><td class="num">4 su 4</td><td>Prima su ChatGPT, Gemini e Grok, seconda su Perplexity.</td><td>Prepariamo contenuti su servizi e zona, e ripetiamo le ricerche.</td></tr>
+      <tr><th scope="row">Confronto con la zona</th><td class="num">2ª su 19</td><td>Con un Review Score di 6,4.</td><td>Manteniamo ciò che funziona e ci concentriamo su Maps.</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="demo" id="demo"><div class="largo"><div class="riquadro">
+  <div class="sopra"><div><h2>Dai un’occhiata alla piattaforma</h2><p>È quella vera, con i dati di un bar di esempio. Puoi cliccare ovunque.</p></div>
+  <button class="btn btn-blu" type="button" id="apri-demo">Apri la demo</button></div>
+  <div id="posto-demo"></div>
+</div></div></section>
+
+<section class="clienti" id="clienti"><div class="largo">
+  <h2>Chi ha scelto di lavorare con noi</h2>
+  <ul>
+    <li><h3>Azienda Agricola Ontaneta</h3><p>Voleva rafforzare la presenza online e far conoscere di più il marchio. Abbiamo lavorato su identità, immagine sul web e reputazione.</p></li>
+    <li><h3>Giuseppe Barbaro, avvocato</h3><p>Lo studio cercava una presenza più solida sul territorio. Abbiamo curato immagine professionale, reputazione e visibilità nelle ricerche locali.</p></li>
+    <li><h3>Bolsena Yachting</h3><p>Voleva raggiungere più appassionati di nautica e pesca. Abbiamo valorizzato prodotti e servizi e reso il marchio più riconoscibile.</p></li>
+  </ul>
+</div></section>
+
+<section class="domande" id="domande"><div class="largo">
+  <h2>Domande e risposte</h2>
+  <div>
+    <details open><summary>Devo imparare a usare un programma?</summary><p>No. Ci occupiamo noi della gestione continuativa delle attività concordate. A te arrivano il report del mese e le segnalazioni dei clienti che chiedono attenzione.</p></details>
+    <details><summary>Potete far sparire le recensioni negative?</summary><p>No, e diffida di chi lo promette. Possiamo rispondere bene, darti modo di risolvere il problema e aiutarti a capire se si ripete.</p></details>
+    <details><summary>Chi lascia un feedback privato può comunque scrivere su Google?</summary><p>Sì, sempre. Il feedback privato è un canale in più per parlare con te, non sostituisce la recensione pubblica.</p></details>
+    <details><summary>Potete garantirmi il primo posto su Google o su ChatGPT?</summary><p>No, nessuno può garantirlo. Lavoriamo su quello che conta: informazioni corrette, contenuti utili, recensioni seguite. E ogni mese ti mostriamo com’è cambiata la situazione.</p></details>
+    <details><summary>Chi c’è dietro La Tua Reputazione?</summary><p>Easy Media, agenzia di marketing online con sede a Orvieto Scalo. Puoi chiamarci o venire a trovarci in ufficio.</p></details>
+  </div>
+</div></section>
+
+<section class="contatti" id="contatti"><div class="largo">
+  <div><h2>Scopri cosa trova chi ti cerca</h2>
+    <p class="guida">Dicci come si chiama la tua attività. La cerchiamo come farebbe un cliente e ti raccontiamo cosa abbiamo visto.</p>
+    <dl>
+      <div><dt>Telefono</dt><dd><a href="tel:+390763393024">0763 393024</a></dd></div>
+      <div><dt>Email</dt><dd><a href="mailto:info@easy-media.it">info@easy-media.it</a></dd></div>
+      <div><dt>Ufficio</dt><dd><a href="https://www.google.com/maps/search/?api=1&query=Via+Angelo+Costanzi+98+Orvieto" target="_blank" rel="noopener">Via Angelo Costanzi 98, Orvieto Scalo</a></dd></div>
+      <div><dt>Orari</dt><dd>Lun–ven, 9–13 e 15–18</dd></div>
+    </dl></div>
+  <form novalidate>
+    <label>Nome della tua attività<input name="attivita" autocomplete="organization" required data-e="Scrivi il nome della tua attività."></label>
+    <label>Città<input name="citta" autocomplete="address-level2" required data-e="Scrivi la città: ci serve per cercarti."></label>
+    <label>Il tuo nome<input name="nome" autocomplete="name" required data-e="Scrivi il tuo nome."></label>
+    <label>Telefono<input name="telefono" type="tel" autocomplete="tel" required data-e="Scrivi un numero a cui richiamarti."></label>
+    <div><label class="ok-privacy"><input type="checkbox" name="privacy" required data-e="Per inviare serve il consenso."><span>Ho letto l’<a href="https://easy-media.it/private-policy/" target="_blank" rel="noopener">informativa sulla privacy</a> e accetto di essere ricontattato.</span></label></div>
+    <button class="btn btn-oro" type="submit">Richiedi un’analisi</button>
+    <p class="esito" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="largo"><img src="img/logo-bianco.png" width="904" height="143" alt="La Tua Reputazione"><p>Un servizio di EasyMedia srl, P. IVA 01269920557</p><nav aria-label="Informazioni legali"><a href="https://easy-media.it/private-policy/">Privacy</a></nav></div></footer>
+<div class="barra"><a class="btn btn-filo" href="tel:+390763393024">Chiama</a><a class="btn btn-oro" href="#contatti">Richiedi un’analisi</a></div>
+
+<script>
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+// menu
+const apri=$('.apri'),menu=$('#menu'),chiudi=v=>{menu.classList.toggle('aperto',v);apri.setAttribute('aria-expanded',v);apri.textContent=v?'Chiudi':'Menu'};
+apri.onclick=()=>chiudi(!menu.classList.contains('aperto'));
+menu.onclick=e=>{if(e.target.closest('a'))chiudi(false)};
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('aperto')){chiudi(false);apri.focus()}});
+// confronto
+$$('.scelta button').forEach(b=>b.onclick=()=>{$$('.scelta button').forEach(x=>x.setAttribute('aria-pressed',x===b));$$('[data-s]').forEach(x=>x.hidden=x.dataset.s!==b.dataset.v)});
+// le stelle si riempiono scorrendo i cinque lavori
+const lav=$$('.lavoro'),voci=$$('.indice a');
+const stelle=()=>{let n=0;lav.forEach((l,i)=>{if(l.getBoundingClientRect().top<innerHeight*.5)n=i+1});voci.forEach((v,i)=>{v.classList.toggle('fatto',i<n);i===n-1?v.setAttribute('aria-current','true'):v.removeAttribute('aria-current')})};
+let att=false;addEventListener('scroll',()=>{if(!att){att=true;requestAnimationFrame(()=>{stelle();att=false})}},{passive:true});stelle();
+// demo: si carica solo su richiesta
+$('#apri-demo').onclick=e=>{const f=document.createElement('iframe');f.src='https://app.latuareputazione.it/try/#/home';f.title='Demo della piattaforma La Tua Reputazione';$('#posto-demo').append(f);const a=document.createElement('a');a.className='btn btn-blu';a.href=f.src;a.target='_blank';a.rel='noopener';a.textContent='Apri a tutto schermo';e.target.replaceWith(a);a.focus()};
+// modulo (anteprima: non invia)
+const f=$('form'),segna=i=>{const p=i.closest(i.type==='checkbox'?'div':'label'),ok=i.checkValidity();$('.err',p)?.remove();i.setAttribute('aria-invalid',!ok);if(!ok){const s=document.createElement('span');s.className='err';s.id='e-'+i.name;s.textContent=i.dataset.e;p.append(s);i.setAttribute('aria-describedby',s.id)}else i.removeAttribute('aria-describedby');return ok};
+f.addEventListener('input',e=>{if(e.target.getAttribute('aria-invalid')==='true')segna(e.target)});
+f.onsubmit=e=>{e.preventDefault();const no=$$('input',f).filter(i=>!segna(i));$('.esito').textContent=no.length?'':'Questa è un’anteprima: il modulo funziona, ma non ha inviato nulla.';no[0]?.focus()};
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<p><label>Nome della tua attività
+[text* attivita autocomplete:organization]</label></p>
+
+<p><label>Città
+[text* citta autocomplete:address-level2]</label></p>
+
+<p><label>Il tuo nome
+[text* nome autocomplete:name]</label></p>
+
+<p><label>Telefono
+[tel* telefono autocomplete:tel]</label></p>
+
+<p class="officina-modulo__privacy">[acceptance privacy] Ho letto l'<a href="/privacy-policy/" target="_blank">informativa sulla privacy</a> e accetto di essere ricontattato. [/acceptance]</p>
+
+<p>[submit "Richiedi un’analisi"]</p>
+
+<p class="officina-hp" aria-hidden="true"><label>Lascia vuoto questo campo <input type="text" name="officina_hp" value="" tabindex="-1" autocomplete="off"></label></p>

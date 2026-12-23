@@ -1,0 +1,73 @@
+{
+  "nome": "La Tua Reputazione",
+  "tipo": "ProfessionalService",
+  "descrizione": "Gestione continuativa della reputazione online per le attività locali: recensioni, feedback, ricerche su Google e AI, social e report mensile. Un servizio di Easy Media.",
+  "indirizzo": {
+    "via": "Via Angelo Costanzi 98, Orvieto Scalo",
+    "cap": "05018",
+    "citta": "Orvieto",
+    "provincia": "TR",
+    "paese": "IT"
+  },
+  "telefono": "0763 393024",
+  "email": "info@easy-media.it",
+  "orari": {
+    "lun": {
+      "stato": "aperto",
+      "dalle1": "09:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "18:00"
+    },
+    "mar": {
+      "stato": "aperto",
+      "dalle1": "09:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "18:00"
+    },
+    "mer": {
+      "stato": "aperto",
+      "dalle1": "09:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "18:00"
+    },
+    "gio": {
+      "stato": "aperto",
+      "dalle1": "09:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "18:00"
+    },
+    "ven": {
+      "stato": "aperto",
+      "dalle1": "09:00",
+      "alle1": "13:00",
+      "dalle2": "15:00",
+      "alle2": "18:00"
+    },
+    "sab": {
+      "stato": "chiuso"
+    },
+    "dom": {
+      "stato": "chiuso"
+    }
+  },
+  "social": {},
+  "gtm_id": "",
+  "legale": {
+    "ragione_sociale": "EasyMedia srl",
+    "piva": "01269920557",
+    "codice_fiscale": "",
+    "sede_legale": "",
+    "pec": "",
+    "email_privacy": "",
+    "rea": "",
+    "conservazione_richieste": "12 mesi",
+    "gestore_sito": "Easy Media",
+    "hosting": "SiteGround",
+    "pubblicita": [],
+    "servizi_esterni": []
+  }
+}
